@@ -41,22 +41,22 @@ document.addEventListener('DOMContentLoaded', () => {
         const content = item.querySelector('.faq-content');
 
         header.addEventListener('click', () => {
-            const isActive = item.classList.contains('active');
+            const isOpen = item.classList.contains('open');
 
             // Fecha outros FAQs abertos para foco visual limpo
             faqItems.forEach(otherItem => {
-                if (otherItem !== item && otherItem.classList.contains('active')) {
-                    otherItem.classList.remove('active');
+                if (otherItem !== item && otherItem.classList.contains('open')) {
+                    otherItem.classList.remove('open');
                     otherItem.querySelector('.faq-content').style.maxHeight = null;
                 }
             });
 
             // Alterna estado do FAQ clicado
-            if (isActive) {
-                item.classList.remove('active');
+            if (isOpen) {
+                item.classList.remove('open');
                 content.style.maxHeight = null;
             } else {
-                item.classList.add('active');
+                item.classList.add('open');
                 // Atribuição de maxHeight dinâmica baseada no scrollHeight real do conteúdo interno
                 content.style.maxHeight = content.scrollHeight + 'px';
             }

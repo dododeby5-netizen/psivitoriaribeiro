@@ -988,12 +988,12 @@ em {
     line-height: 1.65;
 }
 
-.faq-item.active {
+.faq-item.open {
     border-color: rgba(61, 36, 62, 0.15);
     box-shadow: var(--shadow-md);
 }
 
-.faq-item.active .faq-icon {
+.faq-item.open .faq-icon {
     transform: rotate(180deg);
     background-color: var(--color-primary-dark);
     color: var(--color-white);
@@ -1177,11 +1177,17 @@ footer {
 
 @media (max-width: 767px) {
     :root {
-        font-size: 15px; /* Compacta suavemente a escala em celulares */
+        font-size: 15px;
+    }
+
+    body, html {
+        max-width: 100vw;
+        overflow-x: hidden;
     }
 
     .navbar {
-        padding: 0.95rem 6%;
+        padding: 0.8rem 5%;
+        max-width: 100vw;
     }
 
     .nav-links {
@@ -1237,8 +1243,14 @@ footer {
     }
 
     .logo {
-        margin: 0; /* Tira o margin 0 auto para não brigar com o botão */
-        transform: translateX(0); /* Remove compensação visual, o flexbox cuida */
+        margin: 0;
+        transform: translateX(0);
+        max-width: 70%; /* Evita que a logo empurre o menu */
+    }
+    
+    .lotus-icon {
+        width: 60px; height: 60px;
+        margin: -10px -10px -10px -15px;
     }
 
     .logo-text {
