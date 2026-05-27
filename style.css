@@ -801,18 +801,23 @@ em {
     padding: 1.35rem 1.5rem;
     border-radius: 24px;
     border: 1px solid rgba(61, 36, 62, 0.05);
-    display: flex;
+    display: grid;
+    grid-template-columns: 2rem 1fr 2rem;
     align-items: center;
-    justify-content: center;
     text-align: center;
-    position: relative;
     box-shadow: var(--shadow-sm);
 }
 
 .sobre-badge span {
     font-size: 1.6rem;
-    position: absolute;
-    left: 1.5rem;
+    grid-column: 1;
+}
+
+.sobre-badge div {
+    grid-column: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 
 .sobre-badge h5 {
