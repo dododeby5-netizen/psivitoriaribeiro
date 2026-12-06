@@ -16,7 +16,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   gtag('js', new Date());
   gtag('config', 'AW-16981874277');
 </script>
-
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
@@ -628,6 +627,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       .about-quote svg{ width:52px; height:52px; margin:0 auto 16px; }
       .about-quote p{ font-family:"Cormorant Garamond", Georgia, serif; font-style:italic; font-size:1.55rem; line-height:1.35; }
       .about-quote span{ display:block; margin-top:14px; font-size:.88rem; color:var(--muted); letter-spacing:.04em; }
+      .about-photo{ background:var(--card); border:1px solid var(--line); border-radius:18px; box-shadow:var(--shadow); overflow:hidden; line-height:0; }
+      .about-photo img{ display:block; width:100%; height:auto; aspect-ratio:1198/1313; object-fit:cover; object-position:center center; }
       .about-facts{ display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:26px; }
       @media (max-width:480px){ .about-facts{ grid-template-columns:1fr; } }
       .fact{ border-left:2px solid var(--gold); padding:4px 0 4px 16px; }
@@ -762,6 +763,39 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .marquee-track{ animation:none; }
         .btn-white{ animation:none; }
       }
+
+      /* ---------- ajustes de espaçamento da página inicial: somente desktop ---------- */
+      @media (min-width:901px){
+        /* hero: respiro menor entre o cabeçalho e o selo, parecido com o do selo para o título */
+        .hero{ padding-top:96px; padding-bottom:20px; }
+        /* hero -> como posso te ajudar: transição na mesma faixa das outras */
+        #ajuda{ padding-top:20px; }
+        /* mini-cards do hero: cada um termina logo após o próprio texto, sem esticar */
+        .trust{ align-items:start; }
+        /* como posso te ajudar -> programa: transição mais enxuta */
+        #ajuda{ padding-bottom:22px; }
+        #programa{ padding-top:22px; }
+        /* programa: o botão Ver mais perguntas fica logo abaixo do texto,
+           na coluna da esquerda, sem o vão criado pela altura da imagem */
+        #programa .wrap{ display:grid; grid-template-columns:1fr 340px; column-gap:36px; row-gap:20px; }
+        #programa .prog-top{ display:contents; }
+        #programa .prog-photo{ grid-column:2; grid-row:1 / span 2; align-self:start; }
+        #programa .prog-more{ grid-column:1; grid-row:2; align-self:start; margin-top:0; }
+        /* sobre mim: as duas colunas terminam juntas e o vão para os depoimentos encurta */
+        #sobre{ padding-bottom:24px; }
+        #sobre .about-grid{ align-items:stretch; }
+        #sobre .about-grid > div:last-child{ display:flex; flex-direction:column; }
+        #sobre .about-facts{ margin-top:auto; padding-top:26px; }
+        #depoimentos{ padding-top:28px; }
+        /* depoimentos: carrossel com respiro nas laterais, sem cortar os cartões nas bordas da janela */
+        .depo .marquee{ max-width:1160px; margin-left:auto; margin-right:auto; padding-left:22px; padding-right:22px; box-sizing:border-box; }
+        /* agenda -> perguntas frequentes: transição mais enxuta */
+        #agenda{ padding-bottom:18px; }
+        /* perguntas frequentes -> CTA: vão perto do espaçamento entre as perguntas */
+        #faq{ padding-top:22px; padding-bottom:34px; }
+        /* CTA final: respiro equilibrado acima do título e abaixo do botão */
+        .final{ padding-top:46px; padding-bottom:46px; }
+      }
     </style>
   </head>
   <body>
@@ -769,7 +803,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5MCX99JB"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-
 
     <header>
       <div class="header-in">
@@ -785,7 +818,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </button>
         <nav class="main" id="mainNav" aria-label="Navegação principal">
           <a class="nl" href="#ajuda">Como ajudo</a>
-          <a class="nl" href="#programa">Programa</a>
           <a class="nl" href="#perguntas" data-blog>Blog</a>
           <a class="nl" href="#sobre">Sobre mim</a>
           <a class="nl" href="#depoimentos">Depoimentos</a>
@@ -825,13 +857,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </div>
               <div class="tcard">
                 <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5C7 16.6 3.5 13.3 3.5 9.4 3.5 6.9 5.4 5 7.8 5c1.7 0 3.3.9 4.2 2.4C12.9 5.9 14.5 5 16.2 5c2.4 0 4.3 1.9 4.3 4.4 0 3.9-3.5 7.2-8.5 11.1Z"/></svg>
-                <div><b>Escuta que acolhe, sem julgamentos</b><span>Um lugar para dizer em voz alta o que você vem engolindo há tanto tempo, inclusive o que dá medo de admitir. Aqui, a sua história é recebida com cuidado, e tudo o que você confia a mim fica protegido pelo sigilo profissional.</span></div>
+                <div><b>Escuta que acolhe, sem julgamentos</b><span>Aqui, a sua história é recebida com cuidado e sigilo profissional.</span></div>
               </div>
             </div>
           </div>
           <div class="hero-photo">
             <div class="arch">
-              <img src="assets/img-000-5603a181ac92.jpg" alt="Vitória Ribeiro, psicóloga, sorrindo para a câmera" style="object-position:center 20%" />
+              <img src="assets/img-001-711c261aa356.jpg" alt="Vitória Ribeiro, psicóloga, sorrindo para a câmera" style="object-position:center 20%" />
             </div>
             <div class="photo-note">
               <b>Psi. Vitória Ribeiro</b>
@@ -905,7 +937,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <p style="color:var(--muted); font-size:1.05rem;">Explore seus sentimentos, reconheça suas emoções e compreenda melhor o que acontece dentro de você. No nosso blog, você encontra reflexões sobre dependência emocional, ansiedade, relacionamentos, autoestima e outros aspectos da vida emocional, com o olhar da Psicologia para ajudar você a se conhecer melhor.</p>
             </div>
             <a class="prog-photo" href="#perguntas" data-blog aria-label="Ir para o blog com as 95 perguntas">
-              <img src="assets/img-001-f932d4db2e0d.png" alt="Arte de Vitória Ribeiro para o programa de reflexão: “Quantas das suas decisões de hoje foram tomadas pensando na reação de outra pessoa? Você merece ser prioridade. Conheça meu blog”, Psicóloga Vitória Ribeiro, CRP 11/22075" />
+              <img src="assets/img-002-50113d8c461a.png" alt="Arte de Vitória Ribeiro para o programa de reflexão: “Quantas das suas decisões de hoje foram tomadas pensando na reação de outra pessoa? Você merece ser prioridade. Conheça meu blog”, Psicóloga Vitória Ribeiro, CRP 11/22075" />
             </a>
           </div>
 
@@ -931,10 +963,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <p class="sign">Vitória Ribeiro</p>
           </div>
           <div>
-            <div class="about-quote">
-              <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M24 40c-5.5-4.2-8.4-9.3-8.4-15.2 0-3.4 1.2-6.9 3.4-9.8 1.6 2.9 3.3 4.9 5 6 1.7-1.1 3.4-3.1 5-6 2.2 2.9 3.4 6.4 3.4 9.8 0 5.9-2.9 11-8.4 15.2Z" stroke="#8FA998" stroke-width="2" stroke-linejoin="round"/><path d="M24 40c-6.8-.6-12.3-3.6-15.7-8.7 3.4-.6 6.6-.3 9.4.9M24 40c6.8-.6 12.3-3.6 15.7-8.7-3.4-.6-6.6-.3-9.4.9" stroke="#9D84C2" stroke-width="2" stroke-linecap="round"/></svg>
-              <p>“Um espaço de acolhimento para você se fortalecer, reconhecer seu valor e voltar a ser prioridade.”</p>
-              <span>É assim que eu recebo cada mulher que chega até mim.</span>
+            <div class="about-photo">
+              <img src="assets/img-003-68b344e7e106.jpg" alt="Vitória Ribeiro, psicóloga, de blusa bege, com a mão no rosto, em frente a uma estante com livros e planta" />
             </div>
             <div class="about-facts">
               <div class="fact"><b>Psicóloga clínica</b><span>Abordagem TCC · CRP 11/22075</span></div>
@@ -1126,7 +1156,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
             <div class="bc-track" id="bcTrack">
               <article class="bc-slide" data-tema="1" data-nome="Ansiedade no relacionamento">
-                <div class="bc-media"><img src="assets/img-002-67860b38aa16.jpg" alt="Ilustração em aquarela de uma mulher junto à janela olhando o celular, com redemoinhos lilás de pensamentos ao redor da cabeça" /></div>
+                <div class="bc-media"><img src="assets/img-004-17c5a589a34f.jpg" alt="Ilustração em aquarela de uma mulher junto à janela olhando o celular, com redemoinhos lilás de pensamentos ao redor da cabeça" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema 1 de 17 · 11 perguntas</span>
                   <h3>Ansiedade no relacionamento</h3>
@@ -1136,7 +1166,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
               </article>
               <article class="bc-slide" data-tema="dep" data-nome="Depressão">
-                <div class="bc-media"><img src="assets/img-003-1de3980616a7.jpg" alt="Ilustração em aquarela de uma mulher descansando no sofá sob uma manta verde, ao lado de uma janela com a luz suave da manhã" /></div>
+                <div class="bc-media"><img src="assets/img-005-0cb0685cbc7b.jpg" alt="Ilustração em aquarela de uma mulher descansando no sofá sob uma manta verde, ao lado de uma janela com a luz suave da manhã" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema 2 de 17 · 9 perguntas</span>
                   <h3>Depressão</h3>
@@ -1146,7 +1176,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
               </article>
               <article class="bc-slide" data-tema="0" data-nome="Reconhecer a dependência">
-                <div class="bc-media"><img src="assets/img-004-2544586f0ba4.jpg" alt="Ilustração em aquarela de uma mulher olhando o celular com um fio lilás em forma de coração enrolado nas mãos" /></div>
+                <div class="bc-media"><img src="assets/img-006-ba7fbc222c91.jpg" alt="Ilustração em aquarela de uma mulher olhando o celular com um fio lilás em forma de coração enrolado nas mãos" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema 3 de 17 · 10 perguntas</span>
                   <h3>Reconhecer a dependência</h3>
@@ -1156,7 +1186,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
               </article>
               <article class="bc-slide" data-tema="2" data-nome="Medo de ficar sozinha">
-                <div class="bc-media"><img src="assets/img-005-e679133d0ffb.jpg" alt="Ilustração em aquarela de uma mulher enrolada em uma manta lilás no sofá, olhando a noite pela janela, com a lua crescente no céu roxo" loading="lazy" /></div>
+                <div class="bc-media"><img src="assets/img-007-3030b7dbfd53.jpg" alt="Ilustração em aquarela de uma mulher enrolada em uma manta lilás no sofá, olhando a noite pela janela, com a lua crescente no céu roxo" loading="lazy" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema 4 de 17 · 9 perguntas</span>
                   <h3>Medo de ficar sozinha</h3>
@@ -1166,7 +1196,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
               </article>
               <article class="bc-slide" data-tema="3" data-nome="Limites e o medo de dizer não">
-                <div class="bc-media"><img src="assets/img-006-91ad3394b4dc.jpg" alt="Ilustração em aquarela de uma mulher de vestido lilás junto a um portão de jardim florido, com a mão levantada em um gesto calmo de limite" loading="lazy" /></div>
+                <div class="bc-media"><img src="assets/img-008-8d70bd095dbe.jpg" alt="Ilustração em aquarela de uma mulher de vestido lilás junto a um portão de jardim florido, com a mão levantada em um gesto calmo de limite" loading="lazy" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema 5 de 17 · 10 perguntas</span>
                   <h3>Limites e o medo de dizer não</h3>
@@ -1176,7 +1206,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
               </article>
               <article class="bc-slide" data-tema="4" data-nome="Autoestima e valor próprio">
-                <div class="bc-media"><img src="assets/img-007-8f666121b497.jpg" alt="Ilustração em aquarela de uma mulher sorrindo com carinho para o próprio reflexo em um espelho oval, com flores lilás ao lado" loading="lazy" /></div>
+                <div class="bc-media"><img src="assets/img-009-bb3d3f0c24a8.jpg" alt="Ilustração em aquarela de uma mulher sorrindo com carinho para o próprio reflexo em um espelho oval, com flores lilás ao lado" loading="lazy" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema 6 de 17 · 10 perguntas</span>
                   <h3>Autoestima e valor próprio</h3>
@@ -1186,7 +1216,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
               </article>
               <article class="bc-slide" data-tema="5" data-nome="Busca por aprovação">
-                <div class="bc-media"><img src="assets/img-008-d28e43a094ca.jpg" alt="Ilustração em aquarela de uma mulher de blusa lilás com as mãos juntas, olhando para corações e sinais de aprovação em redemoinhos lilás ao redor" loading="lazy" /></div>
+                <div class="bc-media"><img src="assets/img-010-dff4ab6f63ad.jpg" alt="Ilustração em aquarela de uma mulher de blusa lilás com as mãos juntas, olhando para corações e sinais de aprovação em redemoinhos lilás ao redor" loading="lazy" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema 7 de 17 · 9 perguntas</span>
                   <h3>Busca por aprovação</h3>
@@ -1196,7 +1226,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
               </article>
               <article class="bc-slide" data-tema="6" data-nome="Ciúme e insegurança">
-                <div class="bc-media"><img src="assets/img-009-0ddc614037c1.jpg" alt="Ilustração em aquarela de uma mulher em uma mesa de café olhando o celular com expressão preocupada, cercada por redemoinhos lilás" loading="lazy" /></div>
+                <div class="bc-media"><img src="assets/img-011-461bd67a8973.jpg" alt="Ilustração em aquarela de uma mulher em uma mesa de café olhando o celular com expressão preocupada, cercada por redemoinhos lilás" loading="lazy" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema 8 de 17 · 9 perguntas</span>
                   <h3>Ciúme e insegurança</h3>
@@ -1206,7 +1236,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
               </article>
               <article class="bc-slide" data-tema="7" data-nome="Comunicação sem medo">
-                <div class="bc-media"><img src="assets/img-010-506d7fd834b9.jpg" alt="Ilustração em aquarela de uma mulher de blusa verde conversando com calma à mesa, com balões de fala lilás com corações entre ela e o parceiro" loading="lazy" /></div>
+                <div class="bc-media"><img src="assets/img-012-091b87788e98.jpg" alt="Ilustração em aquarela de uma mulher de blusa verde conversando com calma à mesa, com balões de fala lilás com corações entre ela e o parceiro" loading="lazy" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema 9 de 17 · 9 perguntas</span>
                   <h3>Comunicação sem medo</h3>
@@ -1216,7 +1246,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
               </article>
               <article class="bc-slide" data-tema="8" data-nome="Encerrar ciclos e o término">
-                <div class="bc-media"><img src="assets/img-011-89fbe81c4c6a.jpg" alt="Ilustração em aquarela de uma mulher de vestido lilás fechando uma porta de madeira e olhando para um jardim florido de lilás ao pôr do sol, com uma borboleta" loading="lazy" /></div>
+                <div class="bc-media"><img src="assets/img-013-51c0a0f3a287.jpg" alt="Ilustração em aquarela de uma mulher de vestido lilás fechando uma porta de madeira e olhando para um jardim florido de lilás ao pôr do sol, com uma borboleta" loading="lazy" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema 10 de 17 · 9 perguntas</span>
                   <h3>Encerrar ciclos e o término</h3>
@@ -1226,7 +1256,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
               </article>
               <article class="bc-slide" data-tema="9" data-nome="Escolher a si mesma">
-                <div class="bc-media"><img src="assets/img-012-a6a020c7f7ea.jpg" alt="Ilustração em aquarela de uma mulher em um jardim florido de lilás ao amanhecer, segurando uma xícara, com expressão calma e confiante" loading="lazy" /></div>
+                <div class="bc-media"><img src="assets/img-014-f4a674b3fde3.jpg" alt="Ilustração em aquarela de uma mulher em um jardim florido de lilás ao amanhecer, segurando uma xícara, com expressão calma e confiante" loading="lazy" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema 11 de 17 · 9 perguntas</span>
                   <h3>Escolher a si mesma</h3>
@@ -1235,58 +1265,64 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                   <button class="btn small bc-cta" type="button" data-ver-perguntas>Ir a fundo: ver as perguntas <span class="arr" aria-hidden="true">↓</span></button>
                 </div>
               </article>
-              <article class="bc-slide" data-tema="info:rel" data-nome="Relacionamentos e conflitos afetivos">
-                <div class="bc-media"><img src="assets/img-013-58a942c5e00a.jpg" alt="Ilustração em aquarela de uma mulher e seu parceiro no sofá verde desenrolando juntos um fio lilás em forma de coração, com duas xícaras na mesa" loading="lazy" /></div>
+              <article class="bc-slide" data-tema="10" data-nome="Relacionamentos e conflitos afetivos">
+                <div class="bc-media"><img src="assets/img-015-36533ad4a240.jpg" alt="Ilustração em aquarela de uma mulher e seu parceiro no sofá verde desenrolando juntos um fio lilás em forma de coração, com duas xícaras na mesa" loading="lazy" /></div>
                 <div class="bc-body">
-                  <span class="bc-kicker">Tema 12 de 17 · Trabalhado em terapia</span>
+                  <span class="bc-kicker">Tema 12 de 17 · 10 perguntas</span>
                   <h3>Relacionamentos e conflitos afetivos</h3>
-                  <p>Brigas que se repetem, silêncios que machucam e a sensação de falar línguas diferentes dentro da mesma relação. Este tema é trabalhado em terapia, com calma e sem julgamentos, e não tem perguntas próprias no blog.</p>
-                  <a class="btn small bc-cta" href="https://wa.me/554796203867?text=Ol%C3%A1%2C%20Vit%C3%B3ria!%20Vi%20o%20tema%20Relacionamentos%20e%20conflitos%20afetivos%20no%20seu%20blog%20e%20quero%20conversar%20sobre%20terapia." target="_blank" rel="noopener">Conversar sobre este tema</a>
+                  <p>Brigas que se repetem, silêncios que pesam e a sensação de falar línguas diferentes dentro da mesma relação. Nas perguntas deste tema, você olha para os conflitos sem procurar um culpado, entende o que se repete nas discussões e descobre formas mais calmas de pedir, ouvir e reparar.</p>
+                  <div class="bc-ref" data-ref="10"><span class="bc-ref-txt"></span><span class="bc-ref-bar"><i></i></span></div>
+                  <button class="btn small bc-cta" type="button" data-ver-perguntas>Ir a fundo: ver as perguntas <span class="arr" aria-hidden="true">↓</span></button>
                 </div>
               </article>
-              <article class="bc-slide" data-tema="info:tdah" data-nome="TDAH em mulheres">
-                <div class="bc-media"><img src="assets/img-014-3c1ef1837634.jpg" alt="Ilustração em aquarela de uma mulher à mesa com notebook, relógio e muitos papéis coloridos, com redemoinhos lilás de pensamentos ao redor da cabeça" loading="lazy" /></div>
+              <article class="bc-slide" data-tema="11" data-nome="TDAH em mulheres">
+                <div class="bc-media"><img src="assets/img-016-9586dc33def1.jpg" alt="Ilustração em aquarela de uma mulher à mesa com notebook, relógio e muitos papéis coloridos, com redemoinhos lilás de pensamentos ao redor da cabeça" loading="lazy" /></div>
                 <div class="bc-body">
-                  <span class="bc-kicker">Tema 13 de 17 · Trabalhado em terapia</span>
+                  <span class="bc-kicker">Tema 13 de 17 · 10 perguntas</span>
                   <h3>TDAH em mulheres</h3>
-                  <p>Distração, esquecimentos, mil abas abertas na cabeça e a culpa de não dar conta como as outras parecem dar. O TDAH em mulheres costuma passar despercebido por anos. Este tema é trabalhado em terapia e não tem perguntas próprias no blog.</p>
-                  <a class="btn small bc-cta" href="https://wa.me/554796203867?text=Ol%C3%A1%2C%20Vit%C3%B3ria!%20Vi%20o%20tema%20TDAH%20em%20mulheres%20no%20seu%20blog%20e%20quero%20conversar%20sobre%20terapia." target="_blank" rel="noopener">Conversar sobre este tema</a>
+                  <p>Distração, esquecimentos, mil abas abertas na cabeça e a culpa de não dar conta como as outras parecem dar. Nas perguntas deste tema, você olha para o seu funcionamento sem se culpar, entende o esforço invisível do dia a dia e encontra caminhos de organização que respeitam o seu ritmo.</p>
+                  <div class="bc-ref" data-ref="11"><span class="bc-ref-txt"></span><span class="bc-ref-bar"><i></i></span></div>
+                  <button class="btn small bc-cta" type="button" data-ver-perguntas>Ir a fundo: ver as perguntas <span class="arr" aria-hidden="true">↓</span></button>
                 </div>
               </article>
-              <article class="bc-slide" data-tema="info:burnout" data-nome="Burnout e esgotamento emocional">
-                <div class="bc-media"><img src="assets/img-015-2417a4358ba2.jpg" alt="Ilustração em aquarela de uma mulher descansando no sofá verde sob uma manta lilás, com vela acesa e lua crescente na janela" loading="lazy" /></div>
+              <article class="bc-slide" data-tema="12" data-nome="Burnout e esgotamento emocional">
+                <div class="bc-media"><img src="assets/img-017-2e7524f634a9.jpg" alt="Ilustração em aquarela de uma mulher descansando no sofá verde sob uma manta lilás, com vela acesa e lua crescente na janela" loading="lazy" /></div>
                 <div class="bc-body">
-                  <span class="bc-kicker">Tema 14 de 17 · Trabalhado em terapia</span>
+                  <span class="bc-kicker">Tema 14 de 17 · 10 perguntas</span>
                   <h3>Burnout e esgotamento emocional</h3>
-                  <p>Exaustão que não passa com o fim de semana, choro fácil, vontade de sumir de tudo. O esgotamento emocional é um sinal do corpo e da mente pedindo pausa e cuidado. Este tema é trabalhado em terapia e não tem perguntas próprias no blog.</p>
-                  <a class="btn small bc-cta" href="https://wa.me/554796203867?text=Ol%C3%A1%2C%20Vit%C3%B3ria!%20Vi%20o%20tema%20Burnout%20e%20esgotamento%20emocional%20no%20seu%20blog%20e%20quero%20conversar%20sobre%20terapia." target="_blank" rel="noopener">Conversar sobre este tema</a>
+                  <p>Exaustão que não passa com o fim de semana, choro fácil e vontade de sumir de tudo por uns dias. Nas perguntas deste tema, você reconhece os sinais do esgotamento antes do limite, entende o que vem te drenando e começa a reconstruir pausas, limites e descanso de verdade.</p>
+                  <div class="bc-ref" data-ref="12"><span class="bc-ref-txt"></span><span class="bc-ref-bar"><i></i></span></div>
+                  <button class="btn small bc-cta" type="button" data-ver-perguntas>Ir a fundo: ver as perguntas <span class="arr" aria-hidden="true">↓</span></button>
                 </div>
               </article>
-              <article class="bc-slide" data-tema="info:insonia" data-nome="Insônia e qualidade do sono">
-                <div class="bc-media"><img src="assets/img-016-e9f53beecc6d.jpg" alt="Ilustração em aquarela de uma mulher acordada na cama sob coberta lilás, olhando a lua crescente pela janela, com chá de camomila na mesinha" loading="lazy" /></div>
+              <article class="bc-slide" data-tema="13" data-nome="Insônia e qualidade do sono">
+                <div class="bc-media"><img src="assets/img-018-9139df729b69.jpg" alt="Ilustração em aquarela de uma mulher acordada na cama sob coberta lilás, olhando a lua crescente pela janela, com chá de camomila na mesinha" loading="lazy" /></div>
                 <div class="bc-body">
-                  <span class="bc-kicker">Tema 15 de 17 · Trabalhado em terapia</span>
+                  <span class="bc-kicker">Tema 15 de 17 · 10 perguntas</span>
                   <h3>Insônia e qualidade do sono</h3>
-                  <p>A mente que não desliga à noite, o corpo cansado e o dia seguinte arrastado. A qualidade do sono conversa com a ansiedade e com as emoções do dia. Este tema é trabalhado em terapia e não tem perguntas próprias no blog.</p>
-                  <a class="btn small bc-cta" href="https://wa.me/554796203867?text=Ol%C3%A1%2C%20Vit%C3%B3ria!%20Vi%20o%20tema%20Ins%C3%B4nia%20e%20qualidade%20do%20sono%20no%20seu%20blog%20e%20quero%20conversar%20sobre%20terapia." target="_blank" rel="noopener">Conversar sobre este tema</a>
+                  <p>A mente que não desliga à noite, o corpo cansado e o dia seguinte arrastado, em um ciclo que se repete. Nas perguntas deste tema, você entende a ligação entre sono, ansiedade e emoções do dia, e descobre o que pode acalmar as suas noites, uma de cada vez.</p>
+                  <div class="bc-ref" data-ref="13"><span class="bc-ref-txt"></span><span class="bc-ref-bar"><i></i></span></div>
+                  <button class="btn small bc-cta" type="button" data-ver-perguntas>Ir a fundo: ver as perguntas <span class="arr" aria-hidden="true">↓</span></button>
                 </div>
               </article>
-              <article class="bc-slide" data-tema="info:luto" data-nome="Luto e recomeços">
-                <div class="bc-media"><img src="assets/img-017-e6232a4ea2cc.jpg" alt="Ilustração em aquarela de uma mulher de vestido lilás caminhando por um caminho no campo ao nascer do sol, segurando uma pequena flor lilás" loading="lazy" /></div>
+              <article class="bc-slide" data-tema="14" data-nome="Luto e recomeços">
+                <div class="bc-media"><img src="assets/img-019-677817e4f81b.jpg" alt="Ilustração em aquarela de uma mulher de vestido lilás caminhando por um caminho no campo ao nascer do sol, segurando uma pequena flor lilás" loading="lazy" /></div>
                 <div class="bc-body">
-                  <span class="bc-kicker">Tema 16 de 17 · Trabalhado em terapia</span>
+                  <span class="bc-kicker">Tema 16 de 17 · 10 perguntas</span>
                   <h3>Luto e recomeços</h3>
-                  <p>O fim de uma relação, a perda de alguém, a vida que mudou de forma. O luto pede tempo, acolhimento e um lugar para a dor ser dita. Este tema é trabalhado em terapia e não tem perguntas próprias no blog.</p>
-                  <a class="btn small bc-cta" href="https://wa.me/554796203867?text=Ol%C3%A1%2C%20Vit%C3%B3ria!%20Vi%20o%20tema%20Luto%20e%20recome%C3%A7os%20no%20seu%20blog%20e%20quero%20conversar%20sobre%20terapia." target="_blank" rel="noopener">Conversar sobre este tema</a>
+                  <p>O fim de uma relação, a perda de alguém querido, a vida que mudou de forma e não volta a ser como era. Nas perguntas deste tema, você encontra um lugar para a sua dor ser dita sem pressa, honra o que foi vivido e, no seu tempo, abre espaço para recomeçar.</p>
+                  <div class="bc-ref" data-ref="14"><span class="bc-ref-txt"></span><span class="bc-ref-bar"><i></i></span></div>
+                  <button class="btn small bc-cta" type="button" data-ver-perguntas>Ir a fundo: ver as perguntas <span class="arr" aria-hidden="true">↓</span></button>
                 </div>
               </article>
-              <article class="bc-slide" data-tema="info:sex" data-nome="Sexualidade, menopausa e mudanças do corpo">
-                <div class="bc-media"><img src="assets/img-018-cfdc8838cf46.jpg" alt="Ilustração em aquarela de uma mulher madura de blusa verde sorrindo em um jardim, tocando com carinho uma flor lilás, com borboletas ao redor" loading="lazy" /></div>
+              <article class="bc-slide" data-tema="15" data-nome="Sexualidade, menopausa e mudanças do corpo">
+                <div class="bc-media"><img src="assets/img-020-2d96b761e754.jpg" alt="Ilustração em aquarela de uma mulher madura de blusa verde sorrindo em um jardim, tocando com carinho uma flor lilás, com borboletas ao redor" loading="lazy" /></div>
                 <div class="bc-body">
-                  <span class="bc-kicker">Tema 17 de 17 · Trabalhado em terapia</span>
+                  <span class="bc-kicker">Tema 17 de 17 · 10 perguntas</span>
                   <h3>Sexualidade, menopausa e mudanças do corpo</h3>
-                  <p>Desejo que muda, intimidade, menopausa e um corpo em transformação. Falar sobre isso sem vergonha é parte do cuidado com você. Este tema é trabalhado em terapia e não tem perguntas próprias no blog.</p>
-                  <a class="btn small bc-cta" href="https://wa.me/554796203867?text=Ol%C3%A1%2C%20Vit%C3%B3ria!%20Vi%20o%20tema%20Sexualidade%2C%20menopausa%20e%20mudan%C3%A7as%20do%20corpo%20no%20seu%20blog%20e%20quero%20conversar%20sobre%20terapia." target="_blank" rel="noopener">Conversar sobre este tema</a>
+                  <p>Desejo que muda, intimidade que pede conversa, menopausa e um corpo em transformação que você ainda está aprendendo a reconhecer. Nas perguntas deste tema, você fala sobre prazer, limites e mudanças do corpo sem vergonha, e volta a se relacionar com você mesma com mais carinho.</p>
+                  <div class="bc-ref" data-ref="15"><span class="bc-ref-txt"></span><span class="bc-ref-bar"><i></i></span></div>
+                  <button class="btn small bc-cta" type="button" data-ver-perguntas>Ir a fundo: ver as perguntas <span class="arr" aria-hidden="true">↓</span></button>
                 </div>
               </article>
             </div>
@@ -1297,13 +1333,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
 
           <div class="q-grid" id="qGrid"></div>
-          <div class="tema-info" id="temaInfo" hidden>
-            <b id="temaInfoTitle"></b>
-            <p>Este tema é trabalhado em terapia e não tem perguntas próprias no blog, que é dedicado à dependência emocional e à ansiedade no relacionamento, dores que costumam atravessar todos os outros temas. Se ele é o seu, você não precisa atravessar isso sozinha.</p>
-          </div>
           <div class="empty" id="emptyState" hidden>
             <b>Nenhuma pergunta por aqui</b>
-            Nenhuma das 95 perguntas, nem o olhar da Psi sobre elas, traz essa palavra. O blog é dedicado à dependência emocional e à ansiedade no relacionamento; outros temas, como TDAH, insônia e burnout, são trabalhados em terapia. Tente outra palavra, escolha um tema acima, ou fale comigo sobre o que você está vivendo.
+            Nenhuma pergunta do blog, nem o olhar da Psi sobre ela, traz essa palavra. Tente outra palavra, escolha um tema acima, ou fale comigo sobre o que você está vivendo.
             <br />
             <a class="btn small" href="https://wa.me/554796203867?text=Ol%C3%A1%2C%20Vit%C3%B3ria!%20Procurei%20um%20tema%20no%20blog%20e%20quero%20conversar%20sobre%20terapia." target="_blank" rel="noopener">Conversar sobre isso no WhatsApp</a>
           </div>
@@ -1371,7 +1403,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="saiba-overlay" id="saibaModal" role="dialog" aria-modal="true" aria-labelledby="saibaTitle" hidden>
       <div class="saiba-dialog">
         <button class="saiba-close" type="button" id="saibaCloseBtn" aria-label="Fechar">&times;</button>
-        <img class="saiba-photo" src="assets/img-000-5603a181ac92.jpg" alt="Vitória Ribeiro, psicóloga, sorrindo para a câmera" />
+        <img class="saiba-photo" src="assets/img-001-711c261aa356.jpg" alt="Vitória Ribeiro, psicóloga, sorrindo para a câmera" />
         <span class="label center" id="saibaTemaLabel">Depressão</span>
         <h2 id="saibaTitle">Quer conversar com a Psicóloga Vitória?</h2>
         <p>Você pode falar comigo agora no WhatsApp, com acolhimento, sem julgamentos e sem compromisso, ou, se preferir, começar explorando o que está sentindo nas perguntas do blog, no seu tempo.</p>
@@ -1587,6 +1619,78 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           "Que compromisso você quer fazer consigo mesma a partir de hoje?",
           "Se pudesse escrever uma carta para você de um ano atrás, o que diria?",
           "Daqui a um ano, como você quer se lembrar deste momento da sua vida?"
+        ]},
+        { nome: "Relacionamentos e conflitos afetivos", perguntas: [
+          "Nas brigas com ele, vocês discutem sobre o assunto do dia ou acabam sempre voltando às mesmas mágoas antigas?",
+          "Depois de uma discussão, quanto tempo vocês ficam sem se falar, e quem costuma dar o primeiro passo para voltar?",
+          "Você sente que pode discordar dele sem que a conversa vire uma ameaça de término?",
+          "Qual pedido seu ele mais costuma ouvir como cobrança, mesmo quando você só queria ser cuidada?",
+          "Quando ele fica em silêncio, você interpreta esse silêncio como distância, castigo ou apenas cansaço dele?",
+          "Vocês conseguem pedir desculpas um ao outro, ou o orgulho costuma falar mais alto depois do conflito?",
+          "O que você mais evita falar para não começar uma briga, e quanto esse silêncio tem te custado?",
+          "Nas discussões, você se sente ouvida de verdade ou só espera a sua vez de se defender?",
+          "Que padrão de briga da sua família de origem você percebe se repetindo na sua relação hoje?",
+          "Se vocês pudessem conversar sobre o conflito sem medo de perder um ao outro, qual seria a primeira verdade que você diria?"
+        ]},
+        { nome: "TDAH em mulheres", perguntas: [
+          "Quantas tarefas você começa no mesmo dia e quantas consegue terminar sem se sentir esgotada?",
+          "Você se cobra por esquecer compromissos e detalhes, mesmo se esforçando mais do que todo mundo ao seu redor?",
+          "A sua mente fica mais acelerada nos dias em que você mais precisa de foco e calma?",
+          "Quantas abas, listas e lembretes você mantém abertos para não deixar nada cair, e quanto isso te cansa?",
+          "Você já foi chamada de desorganizada, distraída ou preguiçosa por coisas que, por dentro, te custam um esforço enorme?",
+          "O que acontece com a sua autoestima nos dias em que a bagunça e os atrasos parecem vencer você?",
+          "Você consegue descansar sem culpa, ou a lista do que ficou pendente continua rodando na sua cabeça?",
+          "Em quais momentos o hiperfoco aparece para você, e o que ele te ajuda e te atrapalha na mesma medida?",
+          "Você esconde o seu funcionamento das pessoas, fingindo dar conta de tudo, e quanto esse disfarce te esgota?",
+          "Se você parasse de se medir pela régua de quem não vive com esse funcionamento, o que você reconheceria sobre o seu esforço e o seu valor?"
+        ]},
+        { nome: "Burnout e esgotamento emocional", perguntas: [
+          "O seu cansaço melhora com uma noite de sono ou um fim de semana, ou ele volta igual na segunda de manhã?",
+          "Você tem chorado, perdido a paciência ou sentido vontade de sumir por coisas que antes você dava conta sem esforço?",
+          "Quanto do seu dia é ocupado cuidando de tudo e de todos, e quanto sobra de verdade para você?",
+          "Você sente culpa quando descansa, como se precisasse merecer a pausa depois de produzir mais um pouco?",
+          "O seu corpo tem dado sinais que você vem ignorando, como dores, tensão, insônia ou esquecimentos frequentes?",
+          "Você continua funcionando por fora, cumprindo tudo, enquanto por dentro sente que está no limite há meses?",
+          "O que na sua rotina mais te drena hoje: o volume de tarefas, a cobrança, a falta de reconhecimento ou a impossibilidade de parar?",
+          "Quando foi a última vez que você fez algo só por prazer, sem transformar esse momento em mais uma obrigação?",
+          "Você tem conseguido dizer não para novas demandas, ou aceita tudo com medo de decepcionar alguém?",
+          "Se o seu corpo pudesse pedir uma mudança concreta na sua vida hoje, qual seria esse pedido e o que te impede de atendê-lo?"
+        ]},
+        { nome: "Insônia e qualidade do sono", perguntas: [
+          "Quando você deita, quanto tempo a sua mente continua repassando o dia e antecipando o amanhã?",
+          "Você acorda no meio da noite com o coração acelerado ou com um pensamento que não te deixa voltar a dormir?",
+          "O medo de não dormir tem te deixado ansiosa já no fim da tarde, antes mesmo de ir para a cama?",
+          "Quanto do seu dia é afetado pela noite anterior: humor, paciência, memória, vontade de fazer as coisas?",
+          "Você usa o celular na cama para se distrair do silêncio, e percebe que isso te deixa ainda mais acordada?",
+          "Quais preocupações mais aparecem quando a casa silencia: a relação, o trabalho, a família, o futuro?",
+          "O seu corpo chega cansado à noite, mas a sua mente parece ligar justamente na hora de desligar?",
+          "Você tem tentado compensar o sono perdido com café, cochilos longos ou fim de semana inteiro na cama?",
+          "Como a falta de sono tem mexido com as suas emoções e com a forma como você se relaciona com quem você ama?",
+          "Se as suas noites pudessem te devolver uma coisa que a insônia roubou de você, o que seria e como isso mudaria os seus dias?"
+        ]},
+        { nome: "Luto e recomeços", perguntas: [
+          "Do que você mais sente falta quando pensa no que perdeu: da presença, da rotina, dos planos que não vão mais acontecer?",
+          "Você tem se cobrado por ainda sofrer, como se o seu luto tivesse um prazo para acabar?",
+          "Em quais momentos a saudade aperta mais: datas, lugares, músicas, ou no silêncio do fim do dia?",
+          "Você consegue falar sobre a sua perda com alguém, ou tem guardado a dor para não preocupar ninguém?",
+          "O que mudou em você e na sua rotina desde a perda, e o que você ainda não conseguiu reorganizar?",
+          "Você sente culpa por rir, descansar ou ter um dia bom, como se estar bem fosse uma traição à sua dor?",
+          "Quais objetos, fotos ou lembranças você ainda não consegue mexer, e o que eles representam para você?",
+          "O seu corpo tem sentido o luto também, em forma de cansaço, insônia, falta de apetite ou um aperto constante no peito?",
+          "Quem era você antes dessa perda, e quais partes suas você sente que ficaram pelo caminho junto com ela?",
+          "Se um recomeço não significasse esquecer nem substituir o que você perdeu, como ele poderia começar a aparecer, bem devagar, na sua vida?"
+        ]},
+        { nome: "Sexualidade, menopausa e mudanças do corpo", perguntas: [
+          "O seu desejo mudou nos últimos tempos, e como você tem se sentido com essa mudança: tranquila, culpada ou assustada?",
+          "Você consegue falar sobre o que te dá prazer e sobre o que não te faz bem, ou esse assunto ainda é um silêncio entre você e o seu parceiro?",
+          "Quanto da sua vida íntima acontece por vontade sua, e quanto acontece para não decepcionar, não gerar conflito ou não se sentir rejeitada?",
+          "Como as mudanças do seu corpo, como peso, pele, cabelo e energia, têm afetado a forma como você se enxerga e se permite ser desejada?",
+          "Os sintomas da menopausa ou do climatério, como ondas de calor, insônia e alterações de humor, têm mexido com o seu desejo e com a sua paciência para a intimidade?",
+          "Você sente dor, desconforto ou insegurança na hora da intimidade e tem tratado isso como algo normal da idade, sem buscar ajuda?",
+          "Que mensagens sobre sexo, prazer e corpo de mulher você aprendeu ao longo da vida e ainda carrega como verdade hoje?",
+          "Você se permite sentir prazer sozinha, sem culpa, ou esse ainda é um território cercado de vergonha para você?",
+          "Depois de tantos papéis, mãe, profissional, cuidadora, esposa, quanto espaço sobra em você para ser mulher e desejar?",
+          "Se o seu corpo em transformação não fosse um problema a ser corrigido, mas uma nova fase a ser conhecida, o que você gostaria de descobrir sobre você nessa etapa da vida?"
         ]}
       ];
 
@@ -1706,6 +1810,78 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           "Revela a aliança interna que sustenta qualquer mudança: um compromisso consigo mesma, assumido em voz alta, é o que te segura nos dias em que a saudade ou o medo apertam.",
           "Revela autocompaixão pela própria história: escrever para quem você foi é reconhecer que ela fez o melhor que podia com o que sabia. Você não precisa se culpar para mudar.",
           "Revela perspectiva: olhar para hoje a partir de um ano no futuro diminui o tamanho do medo e aumenta o da esperança. Este momento é um capítulo, não é o livro inteiro."
+        ],
+        [
+          "Revela que muitos conflitos de casal não são sobre o fato do dia, e sim sobre feridas que nunca foram reparadas. Quando a mesma mágoa volta em toda briga, é sinal de que a conversa parou no meio e o ressentimento ficou guardado, esperando uma nova chance de aparecer.",
+          "Revela como o casal lida com a distância depois do conflito. O silêncio prolongado pode virar uma forma de punição, mesmo sem intenção, e quem sempre cede para fazer as pazes acaba aprendendo que o próprio incômodo importa menos do que a reconciliação.",
+          "Revela o nível de segurança da relação. Discordar é parte de qualquer vínculo saudável. Quando cada divergência parece colocar o amor em risco, vocês deixam de conversar sobre o problema e passam a conversar com medo um do outro.",
+          "Revela uma falha de tradução entre vocês: o que nasce como pedido de cuidado chega ao outro como acusação. Isso não significa que o seu pedido é exagerado. Significa que a forma de pedir e o momento de ouvir precisam ser cuidados juntos.",
+          "Revela como a sua história interpreta o silêncio. Para quem já viveu abandono ou frieza, o silêncio do outro raramente é neutro: ele acorda medos antigos. Separar o que ele está fazendo do que você está temendo muda completamente a conversa.",
+          "Revela a capacidade de reparo do casal. Pedir desculpas não é perder a discussão, é cuidar do vínculo depois dela. Casais que reparam não são os que nunca brigam, são os que sabem voltar um para o outro sem deixar a mágoa criar raiz.",
+          "Revela o preço do conflito evitado. O assunto que você engole para manter a paz não desaparece: ele volta em forma de distância, irritação ou choro sem motivo aparente. Paz construída com silêncio forçado cobra caro de quem silencia.",
+          "Revela se a conversa de vocês é encontro ou disputa. Quando os dois só se defendem, ninguém se sente compreendido, e o mesmo assunto volta na próxima semana. Ser ouvida não exige que ele concorde com tudo, exige que ele escute até o fim.",
+          "Revela que parte do jeito de brigar foi aprendida antes dessa relação, em casa, vendo como os adultos ao seu redor lidavam com raiva, silêncio e perdão. Reconhecer essa herança não é culpar a sua família, é ganhar a chance de fazer diferente.",
+          "Revela a conversa central que o medo vem adiando. Quase sempre, a primeira verdade não é um ataque: é um pedido de cuidado que nunca encontrou palavras seguras para ser dito. É dessa conversa, feita com calma, que uma relação pode começar a mudar de verdade."
+        ],
+        [
+          "Revela um funcionamento em que começar é mais fácil do que sustentar e concluir, porque a atenção se move rápido para o próximo estímulo. Isso não é falta de vontade: é um cérebro que precisa de estrutura externa, pausas e estratégias pensadas para o seu ritmo.",
+          "Revela a diferença entre esforço e resultado no TDAH. Quando o esquecimento acontece apesar do esforço, a culpa costuma ser injusta: você não esqueceu por desleixo, esqueceu porque a memória de trabalho ficou sobrecarregada. Culpa não organiza ninguém, estratégia sim.",
+          "Revela que, no TDAH em mulheres, a hiperatividade muitas vezes mora na mente, e não no corpo. Pensamentos em sequência, preocupação com tudo ao mesmo tempo e dificuldade de desligar são formas comuns dessa agitação interna aparecer.",
+          "Revela o trabalho invisível de compensação: listas, alarmes, lembretes e revisões constantes para que nada desabe. Esse esforço mantém a sua vida de pé, mas cobra um preço alto em cansaço mental que quase ninguém enxerga.",
+          "Revela o peso dos rótulos que você ouviu ao longo da vida. Quando um funcionamento neurológico é lido como defeito de caráter, a vergonha se instala. Trocar o rótulo pela compreensão é um dos passos mais libertadores desse processo.",
+          "Revela como a autoestima ficou atrelada à produtividade. Nos dias em que a desorganização aparece, você pode se sentir incapaz como pessoa, quando na verdade teve apenas um dia em que o seu cérebro precisou de mais apoio e menos cobrança.",
+          "Revela a sobrecarga mental que não desliga junto com o corpo. Para muitas mulheres com TDAH, descansar exige aprender a fechar o dia por fora e por dentro, porque a mente continua cobrando o que ficou aberto mesmo na hora da pausa.",
+          "Revela o outro lado do mesmo funcionamento: a atenção que se perde fácil também pode mergulhar fundo quando algo desperta interesse de verdade. O hiperfoco é recurso e armadilha ao mesmo tempo, porque entrega muito e cobra em esquecimento de todo o resto.",
+          "Revela o esforço de parecer organizada e tranquila por fora enquanto por dentro tudo pede socorro. Sustentar esse disfarce por anos gera exaustão, ansiedade e a sensação solitária de que ninguém conhece o seu esforço real.",
+          "Revela que o seu valor nunca esteve na sua capacidade de funcionar como os outros. Reconhecer o esforço que você faz todos os dias, com um cérebro que exige o dobro de energia para o básico, muda a conversa interna de acusação para respeito."
+        ],
+        [
+          "Revela a diferença entre cansaço comum e esgotamento. O cansaço se resolve com descanso; o burnout persiste porque a fonte da drenagem continua igual. Se dormir não restaura você há semanas, o problema não é a sua força de vontade, é o modo como a sua vida está organizada.",
+          "Revela que a sua regulação emocional está sobrecarregada. Choro fácil e irritação em quem sempre deu conta não são fraqueza nem drama: são sinais clássicos de um sistema que passou tempo demais operando acima do limite.",
+          "Revela a sobrecarga invisível de quem sustenta a casa, o trabalho e as emoções de todos. Quando cuidar dos outros ocupa o dia inteiro, o seu próprio cuidado vira resto, e resto nenhum sustenta uma pessoa por muito tempo.",
+          "Revela uma crença perigosa aprendida ao longo da vida: a de que descanso se conquista com exaustão. Quem só se permite parar quando desaba transforma o corpo em moeda de troca, e a conta sempre chega.",
+          "Revela que o esgotamento raramente começa na mente: ele costuma aparecer no corpo bem antes de você admitir que não dá mais. Dor, tensão e insônia são recados, e ignorar recados repetidos costuma transformar sinal em adoecimento.",
+          "Revela o funcionamento de alto custo que muitas mulheres sustentam: por fora, entrega; por dentro, esgotamento. Continuar funcionando não significa estar bem, significa apenas que você aprendeu a esconder o limite, até de você mesma.",
+          "Revela que nem sempre é a quantidade de tarefas que esgota, e sim a combinação de cobrança sem reconhecimento, responsabilidade sem pausa e a sensação de que parar não é uma opção. Nomear a maior fonte de drenagem é o que permite mexer nela.",
+          "Revela quanto o prazer foi sendo expulso da sua rotina. No esgotamento, até o lazer vira tarefa ou some da agenda. Resgatar momentos sem utilidade não é luxo: é parte do tratamento de uma vida que só sabe produzir.",
+          "Revela que os seus limites ruíram junto com a sua energia. Dizer sim para tudo com medo de decepcionar mantém a engrenagem que te esgotou funcionando, e cada sim forçado adia a sua recuperação mais um pouco.",
+          "Revela que, no fundo, você já sabe o que precisa mudar: menos carga, mais pausa, ajuda, um limite, uma conversa difícil. O pedido do corpo costuma ser claro. O que falta, quase sempre, não é saber: é se autorizar a atender."
+        ],
+        [
+          "Revela a ruminação noturna, um dos motores mais comuns da insônia. A mente trata a cama como o único momento livre do dia para pensar, e transforma o travesseiro em mesa de reunião com todas as preocupações adiadas.",
+          "Revela que a ansiedade não tirou folga à noite: ela acorda junto com você, com o corpo em alerta. Despertares com o coração acelerado costumam estar ligados ao estresse acumulado, e merecem ser olhados com calma, não com mais cobrança para dormir.",
+          "Revela a ansiedade antecipatória do sono: o medo de não dormir vira, ele mesmo, um motivo para não dormir. Quanto mais você monitora o relógio e cobra o sono, mais acordada a sua mente entende que precisa ficar.",
+          "Revela que a insônia nunca fica só na noite: ela cobra no dia seguinte em irritação, esquecimento, choro fácil e uma sensação de funcionar no automático. Dormir mal de forma repetida não é um detalhe da rotina, é uma questão de saúde.",
+          "Revela uma troca que parece ajudar e atrapalha: a tela distrai da preocupação por alguns minutos, mas mantém o cérebro estimulado, recebendo luz, informação e comparação justamente quando ele precisava desacelerar.",
+          "Revela o conteúdo real da sua vigília. As preocupações que aparecem no silêncio costumam ser as mesmas que você empurra durante o dia por falta de tempo para senti-las. A noite só entrega o que o dia não deixou você processar.",
+          "Revela o desencontro clássico da insônia por ansiedade: corpo exausto e mente em alerta ao mesmo tempo. Não é que você não queira dormir: é que o seu sistema de alerta ainda não recebeu o sinal de que o dia acabou e está tudo seguro.",
+          "Revela as compensações que mantêm o ciclo: café demais atrasa o sono da noite seguinte, cochilo longo rouba o sono da noite, e o fim de semana na cama bagunça o relógio interno. O corpo gosta de ritmo, e ritmo se reconstrói aos poucos.",
+          "Revela que dormir mal muda quem você é durante o dia: menos paciência, mais sensibilidade, vontade de se isolar e dificuldade de aproveitar o que você ama. Muitas brigas e lágrimas atribuídas ao humor são, na verdade, exaustão acumulada.",
+          "Revela o tamanho do que está em jogo: paz, leveza, memória, desejo, presença. A insônia rouba devagar, uma noite de cada vez, e é justamente por isso que ela merece cuidado antes de virar o seu normal."
+        ],
+        [
+          "Revela que o luto nunca é por uma coisa só: perde-se a pessoa ou a relação, e junto vão a rotina, os planos e a versão do futuro que você tinha desenhado. Cada camada dessa perda pede o seu próprio tempo de despedida.",
+          "Revela uma cobrança que não vem do luto, e sim de uma cultura com pressa de ver todo mundo bem. Luto não tem prazo nem linha de chegada: ele muda de forma com o tempo, e comparar a sua dor com um calendário só aumenta o sofrimento.",
+          "Revela os gatilhos da saudade, que costumam morar nos detalhes: um cheiro, uma data, uma música, a hora em que a casa fica quieta. Conhecer esses momentos não apaga a dor, mas tira dela o efeito de emboscada e devolve a você algum preparo.",
+          "Revela o luto solitário de quem protege todo mundo da própria dor. Guardar o choro para não preocupar ninguém costuma isolar justamente quando o apoio mais faria diferença. Dor compartilhada não diminui o amor, ela divide o peso.",
+          "Revela o tamanho prático da perda: o luto também é reorganizar contas, rotinas, papéis e uma casa inteira que funcionava de outro jeito. Parte do cansaço que você sente não é só tristeza, é o trabalho enorme de reconstruir a vida ao redor de uma ausência.",
+          "Revela um dos conflitos mais comuns e mais injustos do luto: a sensação de que viver bem seria desrespeitar quem se foi ou o que se viveu. Rir de novo não apaga a história. Alegria e saudade podem morar na mesma pessoa, no mesmo dia.",
+          "Revela que objetos guardam vínculos, não coisas. Não conseguir mexer neles ainda não é fraqueza nem apego exagerado: é o seu tempo interno dizendo que aquela despedida ainda não pode ser feita. Ela pode esperar, e pode ser feita aos poucos, quando você estiver pronta.",
+          "Revela que o luto é também um processo do corpo. O estresse da perda mexe com sono, apetite, energia e imunidade, e tratar esses sinais como parte do luto, e não como frescura, é uma forma concreta de se cuidar nesse período.",
+          "Revela o luto pela própria identidade, que acompanha quase toda grande perda. Você não perdeu só alguém ou uma relação: perdeu o papel que ocupava, a rotina que te definia e a certeza de quem você era naquela história.",
+          "Revela a diferença entre esquecer e integrar. Recomeçar não exige apagar o que foi vivido: exige que a perda encontre um lugar na sua história que não ocupe a casa inteira. O recomeço costuma começar pequeno, quase sem você perceber."
+        ],
+        [
+          "Revela que o desejo não é uma linha reta ao longo da vida: ele responde a hormônios, rotina, estresse, relação e à fase que você está vivendo. Mudança de desejo não é defeito nem fim da sua vida afetiva, é uma informação sobre o seu momento.",
+          "Revela o tamanho do silêncio que ainda cerca o prazer feminino. Muitas mulheres passam anos em relações sem nunca dizer o que gostam, por vergonha ou por medo da reação. Sem essa conversa, a intimidade vai sendo vivida no escuro, para os dois lados.",
+          "Revela a diferença entre desejar e corresponder. Quando a intimidade vira uma forma de evitar conflito ou garantir o vínculo, o corpo até participa, mas o desejo vai se afastando. Consentir não é o mesmo que querer, e perceber isso muda tudo.",
+          "Revela como a relação com o espelho entra na vida íntima. Quem se sente inadequada no próprio corpo tende a se esconder, evitar luz, toque e presença. O desejo precisa de uma mulher que se sinta em casa em si mesma, e essa casa pode ser reconstruída.",
+          "Revela que menopausa e climatério não são só uma questão hormonal: ondas de calor, noites mal dormidas e humor oscilando drenam a energia que o desejo também usa. Tratar os sintomas é cuidar da sua qualidade de vida inteira, e não vaidade.",
+          "Revela como a dor feminina foi normalizada por gerações. Dor na relação não é preço da idade nem obrigação do casamento: é um sintoma que merece investigação e cuidado, com profissionais que levem a sua queixa a sério.",
+          "Revela a origem de muita culpa atual: mensagens de que prazer era feio, de que mulher direita não deseja, de que o corpo é para agradar aos outros. Essas frases foram aprendidas, e tudo o que foi aprendido pode ser questionado e ressignificado.",
+          "Revela a sua relação mais íntima com o próprio prazer, aquela que não depende de ninguém. Conhecer o próprio corpo sem vergonha é parte da autonomia de uma mulher, em qualquer idade, e nenhuma fase da vida aposenta esse direito.",
+          "Revela como o desejo é o primeiro a ser sacrificado quando a agenda vira só função e cuidado com os outros. A mulher que deseja não desapareceu: ela foi ficando sem tempo, sem energia e sem permissão, e pode ser resgatada.",
+          "Revela a possibilidade de trocar a luta contra o corpo por curiosidade sobre ele. Cada fase pede um novo conhecimento de si: novos ritmos, novos cuidados, novas formas de prazer. Essa descoberta não tem prazo de validade."
         ]
       ];
 
@@ -1825,6 +2001,78 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           "Escreva esse compromisso em uma frase curta e deixe-o visível. Nos dias em que a saudade, a culpa ou o medo apertarem, ele será a sua própria voz te chamando de volta para si.",
           "Talvez você dissesse: “vai doer, mas você vai se reencontrar” ou “não era amor tudo aquilo”. Escrever com compaixão para quem você foi é também prometer, para quem você será, um cuidado que não se negocia mais.",
           "Como o começo da virada, como o capítulo difícil que te ensinou a se escolher. Essa memória futura não apaga a dor de hoje, ela dá sentido a ela, e força para atravessá-la sem se abandonar."
+        ],
+        [
+          "Na terapia, a gente aprende a separar o gatilho da história: o assunto pequeno de hoje pode ser só ele, mas a sensação de não ser ouvida há meses é uma história inteira. Quando você nomeia a história, a briga diminui de tamanho e a conversa ganha chance de resolver.",
+          "Observe o que acontece com você nesses intervalos: ansiedade, vontade de pedir desculpas por tudo, medo de que ele vá embora. Aprender a atravessar esse tempo sem se anular para encurtar o silêncio é parte importante do cuidado com você dentro da relação.",
+          "Um exercício simples é perceber o seu corpo quando discorda: se o coração dispara e a voz some, o seu sistema entendeu a divergência como perigo. Com prática e segurança, discordar pode voltar a ser só discordar, sem virar ameaça para o vínculo.",
+          "Muitas vezes, trocar a acusação pelo pedido muda tudo: em vez de dizer que ele nunca está presente, dizer que você sentiu falta dele naquela semana. Pedido claro não garante que o outro atenda, mas dá à relação uma chance real de responder.",
+          "Perguntar, em vez de concluir, pode ser um começo: saber se ele está calado porque está cansado ou porque está magoado evita horas de interpretação solitária. A pergunta direta, feita com calma, costuma doer menos do que a certeza imaginada.",
+          "Reparar também é combinar como vocês querem brigar daqui para a frente: sem gritos, sem sumiços, sem trazer o passado inteiro para a mesa. Acordos feitos fora da briga protegem os dois quando a próxima tensão chegar.",
+          "Anote, só para você, os temas que você mais evita. Essa lista costuma mostrar exatamente onde a relação precisa de conversa e onde você mais precisa de apoio para sustentar o que sente, sem transformar cada fala em um risco.",
+          "Na próxima conversa, experimente resumir o que ele disse antes de responder. Esse gesto pequeno sinaliza escuta de verdade e costuma baixar a defensividade dos dois lados, porque ninguém precisa gritar para provar que existe.",
+          "Você pode honrar o que aprendeu em casa e, ao mesmo tempo, escolher outro caminho: pausar antes de explodir, falar antes de guardar, reparar antes de virar as costas. Padrões aprendidos podem ser desaprendidos, um conflito de cada vez.",
+          "Guarde essa verdade com carinho: ela não precisa ser dita hoje, nem de uma vez. Na terapia, a gente prepara essa conversa com calma, fortalecendo a sua segurança para que você consiga dizer o que sente sem se perder no medo da resposta."
+        ],
+        [
+          "Dividir uma tarefa grande em passos pequenos, com começo visível e recompensa curta, costuma funcionar melhor do que confiar na força de vontade. Na terapia, a gente monta essas estratégias a partir da sua rotina real, e não de um ideal de organização que nunca coube em você.",
+          "Um esquecimento não resume quem você é. Registrar o que importa fora da cabeça, em um único lugar confiável, alivia a memória e devolve energia para o que só você pode fazer. O objetivo não é virar outra pessoa, é sofrer menos com o seu funcionamento.",
+          "Perceber os sinais cedo ajuda: inquietação, vontade de chorar, dificuldade de escolher por onde começar. Pausas curtas, movimento e redução de estímulos podem evitar que a aceleração vire uma crise de exaustão no fim do dia.",
+          "Simplificar também é cuidado: menos sistemas competindo entre si e um método só, mesmo imperfeito, costuma ajudar mais do que dez aplicativos abandonados. A organização que funciona para você é a que você consegue manter nos seus piores dias.",
+          "Se esses rótulos começaram na infância, eles podem ter moldado a forma como você se enxerga até hoje. Na terapia, a gente revisita essas frases com um olhar novo, separando quem você é do que disseram sobre o seu jeito de funcionar.",
+          "Nos dias difíceis, experimente trocar a pergunta: em vez de se perguntar por que você não dá conta, pergunte do que o seu cérebro está precisando hoje. Sono, pausa, ajuda e menos estímulos também são respostas legítimas.",
+          "Criar um ritual de encerramento do dia, anotando o que ficou para amanhã em um lugar só, pode ensinar à sua mente que ela pode soltar. Descanso sem culpa não é prêmio por produtividade: é necessidade básica de qualquer cérebro.",
+          "Você pode aprender a usar o hiperfoco a seu favor, com alarmes para comer, pausar e encerrar, sem perder a profundidade que ele te dá. Conhecer o próprio ritmo é o que transforma um traço difícil em uma ferramenta conhecida.",
+          "Falar sobre isso com pessoas seguras, e buscar avaliação profissional quando a suspeita se repete, tira você do lugar solitário do disfarce. Você não precisa provar sofrimento para merecer compreensão e cuidado.",
+          "Guarde essa resposta: ela é o começo de uma relação mais justa com você mesma. Compreender o seu funcionamento não apaga os desafios, mas devolve a eles o tamanho real, e a você, o direito de se tratar com a gentileza que sempre mereceu."
+        ],
+        [
+          "Anote como você acorda por uma semana, sem tentar resolver nada. Esse registro simples ajuda a enxergar o padrão e tira a discussão do campo da impressão: você não está exagerando, está esgotada de forma mensurável.",
+          "Trate esses sinais como trataria os de uma amiga querida: com preocupação e cuidado, não com cobrança. Na terapia, a gente investiga há quanto tempo eles estão aí e o que mudou na sua vida até eles aparecerem.",
+          "Faça as contas sem se culpar: horas de trabalho, de cuidado com a casa, com filhos, com a família, com as emoções dos outros. Ver o tamanho real da sua carga ajuda a parar de chamar de incapacidade o que, na verdade, é excesso.",
+          "Experimente pausas pequenas e programadas, antes da exaustão, como compromisso inegociável do dia. Descansar por prevenção é muito diferente de descansar por colapso, e o seu corpo aprende essa diferença com a repetição.",
+          "Esses sinais merecem atenção e, quando persistem, avaliação de saúde. Cuidar do corpo e da mente ao mesmo tempo não é exagero: é o caminho mais curto para não transformar esgotamento em um problema maior.",
+          "Se ninguém percebe o seu limite porque você não deixa transparecer, talvez seja hora de deixar alguém saber. Pedir ajuda quando ainda há alguma reserva é muito mais fácil do que pedir quando ela acaba.",
+          "Escolha uma fonte só para começar: delegar uma tarefa, renegociar um prazo, encerrar o dia em um horário firme. Recuperação de burnout não acontece com uma grande folga, e sim com mudanças sustentáveis na rotina que te adoeceu.",
+          "Comece pequeno e sem meta: uma caminhada sem celular, uma música, um café sem pressa. O prazer precisa voltar sem precisar justificar a própria existência, porque uma vida só de obrigações não se sustenta.",
+          "Cada não que você sustenta protege a sua recuperação. No começo ele vem com culpa e desconforto, depois vira respeito por você. Quem se beneficia do seu sim infinito pode estranhar, mas a sua saúde não é negociável.",
+          "Guarde esse pedido como um compromisso: ele pode ser o primeiro passo de uma reorganização inteira. Na terapia, a gente transforma esse pedido em plano, com calma e apoio, para você não precisar chegar ao limite de novo para ser ouvida por você mesma."
+        ],
+        [
+          "Criar um momento de descarrego antes da cama, anotando em um papel o que ficou pendente e o que preocupa, pode ensinar à mente que ela não precisa guardar tudo para a madrugada. O papel segura o que a sua cabeça pode soltar.",
+          "Quando acordar no meio da noite, evite transformar a cama em lugar de luta com o sono: luz baixa, nada de relógio, nada de celular. Se o sono não volta em algum tempo, levantar por alguns minutos e voltar com o corpo mais calmo costuma ajudar mais do que insistir tensa.",
+          "Trocar a cobrança por curiosidade ajuda: em vez de calcular quantas horas restam, observe a respiração e o peso do corpo na cama. O sono não responde bem a ordens, ele chega quando o sistema entende que não há perigo.",
+          "Leve esse impacto a sério ao organizar o seu dia depois de uma noite ruim: menos cobrança, pausas reais e, se possível, luz natural pela manhã. Um dia mais gentil depois de uma noite difícil também faz parte do cuidado com o sono.",
+          "Experimente uma última hora do dia sem telas, com luz mais baixa e um ritual repetido: banho, chá, leitura leve. O cérebro aprende por repetição, e um ritual constante vira, com o tempo, um sinal de que é hora de desligar.",
+          "Escolha uma dessas preocupações para olhar durante o dia, com calma e, se precisar, com apoio. Quando um tema ganha espaço acordado, ele costuma perder força na madrugada, porque já não precisa gritar para ser ouvido.",
+          "Desacelerar precisa começar antes da cama: diminuir o ritmo no fim da tarde, encerrar pendências possíveis e avisar ao corpo, com gestos repetidos, que o expediente interno acabou. Sono bom se prepara ao longo do dia, não só na última hora.",
+          "Ajustes pequenos e constantes funcionam melhor do que soluções radicais: horário regular para levantar, cochilos curtos e cedo, café só até o começo da tarde. Se a insônia persistir por semanas, buscar avaliação profissional é cuidado, não exagero.",
+          "Avise a quem convive com você que as suas noites têm sido difíceis. Ser compreendida nos dias de exaustão diminui a culpa e evita que o cansaço vire conflito com quem você mais quer bem.",
+          "Guarde essa resposta como motivação concreta: recuperar o sono não é só dormir mais horas, é recuperar a sua vida acordada. Na terapia, a gente olha para a ansiedade e para as emoções que alimentam as suas noites, para o descanso voltar a ser seu."
+        ],
+        [
+          "Nomear cada camada ajuda a não se cobrar por uma dor que parece maior do que o esperado: ela é maior mesmo, porque são várias despedidas ao mesmo tempo. Na terapia, a gente olha para cada uma no seu ritmo, sem pressa de fechar o que ainda está aberto.",
+          "Desconfie de frases como já era para você estar melhor. Quem diz isso geralmente quer ajudar, mas o efeito é silenciar a sua dor. O seu luto não precisa de permissão para durar o tempo que ele durar.",
+          "Nos dias de data difícil, planejar algum cuidado pode ajudar: companhia, um ritual simples, um momento reservado para lembrar. Antecipar o dia com carinho não evita a saudade, mas impede que ela te encontre totalmente desprotegida.",
+          "Escolha uma pessoa segura para começar, nem que seja com uma frase curta sobre como você realmente está. Se falar for difícil demais por agora, escrever também é uma forma de tirar a dor do peito e colocar em palavras.",
+          "Liste o que ainda está desorganizado sem tentar resolver tudo de uma vez. Uma gaveta, uma conta, um compromisso por semana. Reconstrução de vida depois de uma perda é trabalho de formiga, e cada passo pequeno conta.",
+          "Quando a culpa aparecer em um momento bom, lembre-se do que você desejaria para alguém que você ama na sua situação: você não chamaria a alegria dela de traição. Aplique a você a mesma generosidade que você teria com qualquer pessoa enlutada.",
+          "Não há pressa nem obrigação de decidir o destino de nada agora. Quando e se você quiser mexer, pode fazer acompanhada, um item de cada vez, parando quando a dor apertar. Despedidas materiais também merecem o seu tempo.",
+          "Sono, comida e descanso viram prioridade real nesse período, não detalhe. Se os sintomas persistirem ou piorarem, buscar apoio profissional é cuidado básico. Você não precisa atravessar a fase mais dura do luto sem suporte.",
+          "Essa pergunta não é sobre voltar a ser quem você era: aquela versão pertencia a outra vida. É sobre descobrir, aos poucos, quem você está se tornando depois de tudo, com a sua história inteira incluída, e não apesar dela.",
+          "Guarde essa ideia: recomeçar pode ser um café com uma amiga, um plano pequeno para o mês que vem, uma manhã em que a dor pesou um pouco menos. Na terapia, a gente cuida da despedida e do recomeço ao mesmo tempo, no ritmo que o seu coração aguenta."
+        ],
+        [
+          "Observe o contexto da mudança antes de se culpar: sono, estresse, medicação, relação, saúde. Na terapia, a gente separa essas camadas com calma, porque cada uma pede um cuidado diferente, e nenhuma delas faz de você menos mulher.",
+          "A conversa pode começar pequena e fora da cama, em um momento tranquilo, falando do que você sente falta e do que gostaria de experimentar. Falar de desejo com naturalidade é uma construção, e ela começa com uma frase dita sem pedir desculpas.",
+          "Perceber esse padrão já é um passo enorme: o próximo é recuperar a sua voz dentro da intimidade, podendo dizer hoje não, hoje sim, hoje de outro jeito. Limite dito com carinho não afasta quem te respeita, aproxima a relação da verdade.",
+          "O trabalho aqui não é voltar ao corpo de antes: é fazer as pazes com o corpo de agora, que carrega a sua história inteira. Roupas que te abraçam, movimento que te dá prazer e um olhar menos cruel no espelho fazem parte desse caminho.",
+          "Buscar acompanhamento médico para os sintomas e conversar sobre as opções de cuidado é um direito seu. Com sono melhor, menos desconforto e energia de volta, o desejo costuma encontrar espaço para reaparecer no seu ritmo.",
+          "Anote quando a dor aparece, como ela é e o que você sente depois. Levar essa informação organizada a uma consulta ajuda você a ser ouvida. E, na terapia, a gente cuida da parte emocional que anos de dor silenciosa deixam em uma mulher.",
+          "Pergunte-se de quem é cada frase que você repete sobre si: da sua família, da sua criação, de relações antigas? Devolver o que não é seu e ficar só com o que faz sentido hoje é um dos trabalhos mais libertadores dessa fase.",
+          "Se a vergonha aparecer, trate-a como uma visitante antiga, não como uma verdade. O seu corpo é seu, a sua história é sua, e se conhecer com respeito é uma forma de cuidado que ninguém pode fazer por você.",
+          "Resgatar esse espaço pode começar fora da vida íntima: um tempo só seu, algo que te devolva a sensação de ser mulher além das funções. Desejo floresce onde existe uma pessoa inteira, e não só uma lista de tarefas cumpridas.",
+          "Guarde essa pergunta como um convite aberto: a sua vida afetiva e o seu prazer não terminaram em nenhuma idade. Na terapia, esse tema é recebido com sigilo, respeito e nenhum julgamento, para você se conhecer de novo, no seu tempo."
         ]
       ];
 
@@ -1839,15 +2087,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         TODAS.forEach(function(q){ if (q.temaIdx === ti) ult = q; });
         if (ult) ULTIMAS.add(ult.n);
       });
-      /* temas do carrossel trabalhados em terapia, sem perguntas próprias no blog */
-      var INFO_TEMAS = {
-        'info:rel': { nome: 'Relacionamentos e conflitos afetivos', wa: 'https://wa.me/554796203867?text=Ol%C3%A1%2C%20Vit%C3%B3ria!%20Vi%20o%20tema%20Relacionamentos%20e%20conflitos%20afetivos%20no%20seu%20blog%20e%20quero%20conversar%20sobre%20terapia.' },
-        'info:tdah': { nome: 'TDAH em mulheres', wa: 'https://wa.me/554796203867?text=Ol%C3%A1%2C%20Vit%C3%B3ria!%20Vi%20o%20tema%20TDAH%20em%20mulheres%20no%20seu%20blog%20e%20quero%20conversar%20sobre%20terapia.' },
-        'info:burnout': { nome: 'Burnout e esgotamento emocional', wa: 'https://wa.me/554796203867?text=Ol%C3%A1%2C%20Vit%C3%B3ria!%20Vi%20o%20tema%20Burnout%20e%20esgotamento%20emocional%20no%20seu%20blog%20e%20quero%20conversar%20sobre%20terapia.' },
-        'info:insonia': { nome: 'Insônia e qualidade do sono', wa: 'https://wa.me/554796203867?text=Ol%C3%A1%2C%20Vit%C3%B3ria!%20Vi%20o%20tema%20Ins%C3%B4nia%20e%20qualidade%20do%20sono%20no%20seu%20blog%20e%20quero%20conversar%20sobre%20terapia.' },
-        'info:luto': { nome: 'Luto e recomeços', wa: 'https://wa.me/554796203867?text=Ol%C3%A1%2C%20Vit%C3%B3ria!%20Vi%20o%20tema%20Luto%20e%20recome%C3%A7os%20no%20seu%20blog%20e%20quero%20conversar%20sobre%20terapia.' },
-        'info:sex': { nome: 'Sexualidade, menopausa e mudanças do corpo', wa: 'https://wa.me/554796203867?text=Ol%C3%A1%2C%20Vit%C3%B3ria!%20Vi%20o%20tema%20Sexualidade%2C%20menopausa%20e%20mudan%C3%A7as%20do%20corpo%20no%20seu%20blog%20e%20quero%20conversar%20sobre%20terapia.' }
-      };
+      /* os temas 12 a 17 do carrossel têm perguntas próprias em TEMAS,
+         nos índices 10 a 15, como os demais temas principais */
 
       var STORAGE_KEY_REFLETIDAS = 'vitoria-refletidas-v1';
       function carregarRefletidas(){
@@ -1856,7 +2097,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           if (!raw) return new Set();
           var arr = JSON.parse(raw);
           if (!Array.isArray(arr)) return new Set();
-          return new Set(arr.filter(function(n){ return typeof n === 'number' && isFinite(n) && Math.floor(n) === n && n >= 1 && n <= 95; }));
+          return new Set(arr.filter(function(n){ return typeof n === 'number' && isFinite(n) && Math.floor(n) === n && n >= 1 && n <= TODAS.length; }));
         } catch (e) { return new Set(); }
       }
       function salvarRefletidas(){
@@ -1881,9 +2122,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       function visiveis(){
         return TODAS.filter(function(q){
-          /* temas trabalhados em terapia não têm perguntas: a lista fica vazia
-             e o painel do tema aparece no lugar */
-          if (!busca && typeof temaAtivo === 'string' && temaAtivo.indexOf('info:') === 0) return false;
           /* temas dos 300 (deep:) nao usam a lista das 95: as perguntas deles
              sao montadas pelo script dos 300 temas, no mesmo #qGrid */
           if (!busca && typeof temaAtivo === 'string' && temaAtivo.indexOf('deep:') === 0) return false;
@@ -1946,7 +2184,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         var invite = document.createElement('div'); invite.className = 'invite';
         var invTop = document.createElement('div'); invTop.className = 'invite-top';
         var foto = document.createElement('img');
-        foto.className = 'invite-photo'; foto.src = 'assets/img-000-5603a181ac92.jpg'; foto.loading = 'lazy';
+        foto.className = 'invite-photo'; foto.src = 'assets/img-001-711c261aa356.jpg'; foto.loading = 'lazy';
         foto.alt = 'Vitória Ribeiro, psicóloga';
         var invTxt = document.createElement('div');
         var invB = document.createElement('b'); invB.textContent = 'Essa pergunta tocou em você?';
@@ -2028,7 +2266,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         lista.forEach(function(q){ grid.appendChild(cardPara(q)); });
         grid.style.display = '';
         if (depState) depState.hidden = true;
-        var ehInfo = !busca && typeof temaAtivo === 'string' && temaAtivo.indexOf('info:') === 0 && INFO_TEMAS[temaAtivo];
         var totalVis = lista.length;
         if (!busca && typeof temaAtivo === 'string' && temaAtivo.indexOf('deep:') === 0 && window.__renderDeepTema){
           totalVis += window.__renderDeepTema(temaAtivo.slice(5), grid);
@@ -2036,23 +2273,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         if (busca && window.__deepCardsParaBusca){
           totalVis += window.__deepCardsParaBusca(busca, grid);
         }
-        emptyState.hidden = totalVis > 0 || !!ehInfo;
+        emptyState.hidden = totalVis > 0;
         /* o indicador de reflexão fica só nos cartões do carrossel (.bc-ref),
            atualizado por atualizarIndicadoresTema() abaixo */
         var allBtn2 = document.getElementById('allQuestionsBtn');
         if (allBtn2) allBtn2.classList.toggle('on', temaAtivo === -1 && !busca);
-        var infoBox = document.getElementById('temaInfo');
-        if (infoBox){
-          if (ehInfo){
-            infoBox.hidden = false;
-            var it = document.getElementById('temaInfoTitle');
-            var iw = document.getElementById('temaInfoWa');
-            if (it) it.textContent = INFO_TEMAS[temaAtivo].nome;
-            if (iw) iw.href = INFO_TEMAS[temaAtivo].wa;
-          } else {
-            infoBox.hidden = true;
-          }
-        }
         atualizarIndicadoresTema();
         if (window.__atualizarRefsDeep) window.__atualizarRefsDeep();
         if (window.__syncTemasPanel) window.__syncTemasPanel();
@@ -2073,7 +2298,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       function temaDoSlide(i){
         var v = bcSlides[i].getAttribute('data-tema');
         if (v === 'dep') return 'dep';
-        if (v && v.indexOf('info:') === 0) return v;
         if (v && v.indexOf('deep:') === 0) return v;
         return parseInt(v, 10);
       }
@@ -2114,12 +2338,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           else if (temaAtivo === -1) bcCounter.textContent = 'Todas as 95 perguntas';
           else if (idx >= 0){
             var tSlide = temaDoSlide(idx);
-            if (typeof tSlide === 'string' && tSlide.indexOf('info:') === 0){
-              bcCounter.textContent = 'Tema ' + (idx + 1) + ' de ' + bcSlides.length + ' · trabalhado em terapia';
-            } else {
-              var nPerg = tSlide === 'dep' ? TEMAS[9].perguntas.length : (typeof tSlide === 'number' && TEMAS[tSlide] ? TEMAS[tSlide].perguntas.length : (typeof tSlide === 'string' && tSlide.indexOf('deep:') === 0 && window.__deepCount ? window.__deepCount(tSlide) : 0));
-              bcCounter.textContent = 'Tema ' + (idx + 1) + ' de ' + bcSlides.length + ' · ' + nPerg + ' perguntas abaixo';
-            }
+            var nPerg = tSlide === 'dep' ? TEMAS[9].perguntas.length : (typeof tSlide === 'number' && TEMAS[tSlide] ? TEMAS[tSlide].perguntas.length : (typeof tSlide === 'string' && tSlide.indexOf('deep:') === 0 && window.__deepCount ? window.__deepCount(tSlide) : 0));
+            bcCounter.textContent = 'Tema ' + (idx + 1) + ' de ' + bcSlides.length + ' · ' + nPerg + ' perguntas abaixo';
           }
           else bcCounter.textContent = '';
         }
@@ -2215,7 +2435,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
          foto da Vitória e o botão de WhatsApp. A última pergunta de cada tema
          é a mais profunda. As 95 perguntas originais não são tocadas. */
       var PILARES200 = [
-        { nome: "Decisão e busca por terapia", imgs: ["assets/img-019-ec79472e32d3.jpg", "assets/img-020-2628624f46ba.jpg"],
+        { nome: "Decisão e busca por terapia", imgs: ["assets/img-021-da74cdb35a0a.jpg", "assets/img-022-5f258e4835b9.jpg"],
           contexto: "Decidir buscar terapia costuma ser um passo cercado de dúvidas práticas e de um receio silencioso de não saber por onde começar.",
           fecha: "Nas perguntas a fundo deste tema, você vai olhar para o que te aproxima e para o que te afasta desse cuidado, para decidir com mais clareza e menos medo.",
           qEsp: "O que você espera, de verdade, que mude na sua vida se você começar a terapia? E o que mais te impede de dar esse passo hoje?",
@@ -2223,7 +2443,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           qProf: "Se você pudesse conversar com a mulher que você será daqui a um ano, depois de ter se cuidado, o que ela te agradeceria por ter começado hoje?",
           olharProf: "Revela perspectiva: olhar para hoje a partir do futuro diminui o tamanho do medo e aumenta o da esperança. Começar a terapia não resolve tudo de uma vez, mas muda a direção. E direção, para quem se sente parada há muito tempo, já é movimento.",
           temas: ["Psicóloga perto de mim","Psicóloga online valor","Psicóloga para mulheres qual a diferença","Por que buscar um psicólogo","Psicoterapia online funciona mesmo","Vantagens e desvantagens da terapia online","Quando saber que preciso de terapia","Psicóloga especialista em autoestima feminina","Terapia online ou presencial qual o melhor","Quanto custa uma sessão de psicoterapia","Psicóloga que atende pelo plano de saúde","Terapia online é segura e sigilosa","Como escolher uma boa psicóloga","O que falar na primeira sessão de terapia","Tenho vergonha de fazer terapia como superar","Psicóloga abordagem TCC ou psicanálise qual escolher","Quanto tempo dura um tratamento psicológico","Terapia online funciona para ansiedade grave","Psicóloga especialista em dependência emocional","Como saber se a psicóloga é boa mesmo","Diferença entre psicólogo e psiquiatra","Preciso de encaminhamento médico para ir ao psicólogo","Terapia de casal ou individual o que fazer primeiro","Psicóloga mulher é melhor para falar de intimidade","O que o psicólogo não pode contar para ninguém","Fazer terapia pelo celular funciona","Como convencer meu marido a aceitar que eu faça terapia","Terapia muda mesmo a forma de pensar","Posso trocar de psicóloga se não me identificar","Psicóloga gratuita ou valor social online"] },
-        { nome: "Dependência emocional e relacionamentos", imgs: ["assets/img-004-2544586f0ba4.jpg", "assets/img-021-eb7912f2cdf6.jpg", "assets/img-009-0ddc614037c1.jpg", "assets/img-013-58a942c5e00a.jpg"],
+        { nome: "Dependência emocional e relacionamentos", imgs: ["assets/img-006-ba7fbc222c91.jpg", "assets/img-023-b9f262d95eff.jpg", "assets/img-011-461bd67a8973.jpg", "assets/img-015-36533ad4a240.jpg"],
           contexto: "Quando uma relação começa a custar a sua paz, o seu sono e a sua autoestima, a dor costuma aparecer primeiro como uma busca solitária por respostas.",
           fecha: "Nas perguntas a fundo deste tema, você vai olhar para esse vínculo com honestidade, separando o que é amor, o que é apego e o que é medo.",
           qEsp: "Se você olhar para essa relação com os olhos de quem te ama de verdade, o que essa pessoa enxergaria que você tem evitado ver?",
@@ -2231,7 +2451,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           qProf: "Se você se amasse com a mesma força com que tenta ser amada, o que mudaria nessa relação ainda hoje?",
           olharProf: "Revela o ponto de virada da dependência emocional: quando o amor por si deixa de ser ideia e vira critério, as escolhas mudam. Você não precisa deixar de amar ninguém para começar: precisa apenas parar de se abandonar no caminho.",
           temas: ["Ele me traiu o que fazer","Como superar uma traição e continuar junto","Descobri uma traição e não consigo parar de chorar","Como perdoar uma traição ou saber se devo terminar","Como diminuir o ciúme excessivo","Ciúme retroativo como curar","Sinais de dependência emocional no relacionamento","Como deixar de ser dependente emocional do marido","Por que não consigo terminar um relacionamento que me faz mal","Medo de ficar sozinha e não encontrar mais ninguém","Como saber se estou em um relacionamento tóxico","Meu namorado me manipula o que fazer","O que é gaslighting no relacionamento","Por que eu sempre atraio homens indisponíveis","Como parar de mendigar atenção de homem","Ele some e depois volta como agir","Como superar o fim de um relacionamento longo","Estou sofrendo muito pelo meu ex como esquecer","Por que sinto culpa quando digo não para o meu parceiro","Como colocar limites no casamento sem brigar","Relacionamento frio e distante tem volta","Como recuperar o amor próprio depois de um relacionamento abusivo","Sinto que sou a mãe do meu marido o que fazer","Como parar de vigiar as redes sociais dele","Por que tenho tanto medo de ser abandonada","Ele diz que sou louca e exagerada quando reclamo","Como lidar com a carência afetiva extrema","Vale a pena lutar por um casamento desgastado","Como reconstruir a confiança depois de uma mentira","Estou casada mas me sinto completamente sozinha","Como saber se é amor ou apego emocional","Por que aceito migalhas de afeto","Como parar de me anular pelos outros","Ele não me assume mas não me larga o que fazer","Como superar a dependência financeira e emocional juntas"] },
-        { nome: "Ansiedade, crises e esgotamento", imgs: ["assets/img-002-67860b38aa16.jpg", "assets/img-022-47637b72cb86.jpg", "assets/img-015-2417a4358ba2.jpg", "assets/img-016-e9f53beecc6d.jpg"],
+        { nome: "Ansiedade, crises e esgotamento", imgs: ["assets/img-004-17c5a589a34f.jpg", "assets/img-024-d02e599eb160.jpg", "assets/img-017-2e7524f634a9.jpg", "assets/img-018-9139df729b69.jpg"],
           contexto: "A ansiedade raramente aparece só na mente: ela aperta o peito, acelera o coração, rouba o sono e deixa o corpo em alerta o dia inteiro.",
           fecha: "Nas perguntas a fundo deste tema, você vai entender o que a sua ansiedade está tentando dizer e descobrir que ela pode ser cuidada, um passo de cada vez.",
           qEsp: "Nos momentos em que a ansiedade aperta, o que a sua mente mais repete para você? E quanto disso é fato, e quanto é medo?",
@@ -2239,7 +2459,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           qProf: "Se a sua ansiedade pudesse dizer em uma frase o que ela mais teme, qual seria essa frase? E o que você responderia a ela hoje?",
           olharProf: "Revela que, por trás da ansiedade, quase sempre existe um medo antigo pedindo cuidado, e não uma falha sua. Nomear esse medo tira ele do tamanho monstruoso que ele tem no escuro. Com acompanhamento, ele pode ficar menor, e você, maior do que ele.",
           temas: ["Sintomas de crise de ansiedade na mulher","Como acalmar uma crise de ansiedade sozinha agora","Coração acelerado e falta de ar pode ser ansiedade","Por que sinto uma angústia no peito sem motivo","Como parar de pensar demais antes de dormir","Insônia por ansiedade o que fazer","Sinto que vou enlouquecer ou perder o controle","O que é ansiedade de alta funcionalidade","Exaustão mental e física o tempo todo","Como lidar com a sobrecarga mental da mulher","Síndrome de burnout feminino sintomas","Por que choro por qualquer coisa ultimamente","Irritabilidade extrema antes e depois da menstruação","Como controlar o medo do futuro","Sensação de nó na garganta o dia inteiro","Formigamento nas mãos e tontura é ansiedade ou infarto","Como parar de se preocupar com o que os outros pensam","Ansiedade social medo de falar ou ser julgada","Por que me sinto culpada quando estou descansando","Como desacelerar a mente acelerada","Crise de pânico o que acontece no corpo","Medo de sair de casa sozinha agorafobia","Como lidar com a pressão de dar conta de tudo","Procrastinação por ansiedade como vencer","Sinto um vazio existencial mesmo tendo tudo","Falta de concentração e falha de memória por estresse","Como parar de roer unhas ou arrancar cabelo por ansiedade","Dores musculares e tensão no pescoço por estresse emocional","Medo constante de algo ruim acontecer com minha família","Como controlar a compulsão alimentar por ansiedade"] },
-        { nome: "Sexualidade, libido e intimidade", imgs: ["assets/img-018-cfdc8838cf46.jpg", "assets/img-023-62ee61f097cf.jpg"],
+        { nome: "Sexualidade, libido e intimidade", imgs: ["assets/img-020-2d96b761e754.jpg", "assets/img-025-60da18162aac.jpg"],
           contexto: "A sexualidade feminina ainda é cercada de silêncio, vergonha e culpa, e é justamente no silêncio que as dúvidas sobre desejo, prazer e intimidade crescem.",
           fecha: "Nas perguntas a fundo deste tema, você vai olhar para o seu desejo e para o seu corpo sem vergonha, no seu tempo e do seu jeito.",
           qEsp: "Quando o assunto é o seu desejo, o que você sente que pode dizer em voz alta, e o que ainda precisa esconder até de você mesma?",
@@ -2247,7 +2467,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           qProf: "Se nenhuma culpa, nenhuma regra e nenhum olhar de julgamento existissem, o que você se permitiria sentir e desejar?",
           olharProf: "Revela a distância entre a mulher que você é e a mulher que te ensinaram a ser. Essa distância não é um defeito: é o mapa do que pode ser ressignificado. Na terapia, esse tema é recebido com sigilo, respeito e nenhum julgamento.",
           temas: ["Falta de libido feminina causas psicológicas","Por que não sinto mais vontade de ter relação com meu marido","Vergonha do próprio corpo na hora H","Não consigo chegar ao orgasmo o que fazer","Dor na relação sexual pode ser psicológico vaginismo","Bloqueio emocional e sexual como destravar","Como lidar com traumas sexuais do passado","Medo de intimidade e entrega emocional","Como falar sobre fantasias e desejos sem vergonha","Culpa religiosa em relação ao sexo como superar","Descobri atração por mulheres depois de casada","Como saber se sou bissexual ou lésbica","Medo de assumir minha sexualidade para a família","Libido baixa depois da maternidade é normal","Por que me sinto suja ou culpada depois do sexo","Falta de desejo sexual mas amo meu parceiro","Como recuperar a autoestima sexual após engordar","Trauma de abuso na infância afeta o casamento hoje","Por que fico travada quando o clima esquenta","Diferença de desejo sexual no casal como resolver","Como vencer a insegurança na cama","Sexo por obrigação no casamento faz mal","Por que perdi o interesse sexual tão jovem","Como se reconectar com a própria sensualidade","Vício em pornografia feminina tem tratamento"] },
-        { nome: "Autoestima, identidade e autoconhecimento", imgs: ["assets/img-007-8f666121b497.jpg", "assets/img-020-2628624f46ba.jpg", "assets/img-008-d28e43a094ca.jpg"],
+        { nome: "Autoestima, identidade e autoconhecimento", imgs: ["assets/img-009-bb3d3f0c24a8.jpg", "assets/img-022-5f258e4835b9.jpg", "assets/img-010-dff4ab6f63ad.jpg"],
           contexto: "A autoestima não nasce pronta: ela se constrói, e também se desgasta, nas comparações, nas críticas guardadas e nas vezes em que você se colocou em último lugar.",
           fecha: "Nas perguntas a fundo deste tema, você vai olhar para a forma como se enxerga e começar a reconstruir, por dentro, o seu valor.",
           qEsp: "De quem é a voz que mais critica você por dentro? Ela se parece com a voz de quem, na sua história?",
@@ -2255,7 +2475,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           qProf: "Se você soubesse, com certeza absoluta, que já é suficiente exatamente como é, o que você faria de diferente a partir de hoje?",
           olharProf: "Revela quanto do seu comportamento é tentativa de provar valor: agradar, render, não errar, não incomodar. Quem sabe que já é suficiente descansa, e é desse descanso que nascem escolhas mais leves e relações mais saudáveis.",
           temas: ["Como aumentar a autoestima feminina rápido","Me olho no espelho e não gosto do que vejo","Como parar de me comparar com outras mulheres no Instagram","O que é síndrome da impostora na mulher","Sinto que não sou boa o suficiente em nada","Por que preciso tanto da aprovação das pessoas","Como descobrir quem eu realmente sou","Perdi minha identidade depois que casei e tive filhos","Como lidar com a insegurança com a aparência","Por que tenho tanta dificuldade em aceitar elogios","Como parar de me sabotar no trabalho e no amor","Medo de rejeição como superar na vida adulta","Como desenvolver amor próprio na prática","Sinto que estou vivendo a vida que os outros escolheram para mim","Como lidar com críticas sem desmoronar","Por que sou tão perfeccionista e me cobro tanto","Crise dos 30 anos na mulher o que fazer","Como lidar com o envelhecimento e mudanças no corpo","Dificuldade de tomar decisões sozinha","Como ter mais autoconfiança para falar em público"] },
-        { nome: "Maternidade, família e relações", imgs: ["assets/img-024-dc54ad62c3dc.jpg", "assets/img-013-58a942c5e00a.jpg", "assets/img-017-e6232a4ea2cc.jpg"],
+        { nome: "Maternidade, família e relações", imgs: ["assets/img-026-9bd8448707bc.jpg", "assets/img-015-36533ad4a240.jpg", "assets/img-019-677817e4f81b.jpg"],
           contexto: "Família é onde aprendemos o que é amor, e também onde muitas feridas começam: na culpa materna, nos limites que faltaram e nos papéis que assumimos cedo demais.",
           fecha: "Nas perguntas a fundo deste tema, você vai olhar para esses vínculos com carinho e firmeza, separando o que é seu do que você vem carregando pelos outros.",
           qEsp: "Qual papel você assumiu na sua família que ninguém te pediu em palavras, mas que você sente que não pode abandonar?",
@@ -2263,7 +2483,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           qProf: "Se você pudesse cuidar da sua família sem se abandonar no caminho, o que você faria diferente a partir de hoje?",
           olharProf: "Revela que cuidar e se anular foram misturados na sua história, como se amar fosse sinônimo de se sacrificar. Não é. Existe um cuidado que inclui você, e ele se aprende: com limites, com descanso e com a coragem de não carregar sozinha o que é de todos.",
           temas: ["Culpa materna como lidar com o sentimento de ser má mãe","Depressão pós-parto ou baby blues qual a diferença","Não sinto aquela felicidade toda com a maternidade é normal","Exaustão materna vontade de sumir por um dia","Como lidar com uma mãe narcisista ou controladora","Feridas emocionais da infância causadas pela mãe","Como impor limites para a sogra e família sem brigas","Medo de repetir os erros dos meus pais com meus filhos","Arrependimento da maternidade existe tratamento","Como lidar com o luto de um aborto espontâneo","Dificuldade para engravidar impacto psicológico","Como equilibrar carreira e maternidade sem surtar","Relação difícil com a mãe na vida adulta","Como parar de tentar salvar toda a minha família","Síndrome do ninho vazio quando os filhos crescem","Como lidar com irmã invejosa ou competitiva","Trauma de abandono paterno na mulher adulta","Por que me sinto responsável pela felicidade dos meus pais","Como lidar com o luto pela perda da mãe","Divórcio com filhos como minimizar o trauma"] },
-        { nome: "Depressão, traumas e saúde mental", imgs: ["assets/img-003-1de3980616a7.jpg", "assets/img-025-a9b5177a7cb8.jpg", "assets/img-012-a6a020c7f7ea.jpg"],
+        { nome: "Depressão, traumas e saúde mental", imgs: ["assets/img-005-0cb0685cbc7b.jpg", "assets/img-027-ae3032ff75d5.jpg", "assets/img-014-f4a674b3fde3.jpg"],
           contexto: "Há dores que não aparecem de uma vez: elas vão apagando a vontade, o brilho e a esperança, até que levantar da cama vira um esforço que ninguém vê.",
           fecha: "Nas perguntas a fundo deste tema, você vai olhar para essa dor sem romantizar e sem se culpar, entendendo que pedir ajuda também é um ato de força.",
           qEsp: "Há quanto tempo você sente que está apenas funcionando, e não vivendo? E o que você mais sente falta na mulher que você era antes disso?",
@@ -2271,7 +2491,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           qProf: "Se existisse um primeiro passo bem pequeno, possível mesmo nos dias mais difíceis, qual seria o seu? E quem poderia caminhar ao seu lado nele?",
           olharProf: "Revela que a saída raramente começa com uma grande virada: começa com um passo pequeno e acompanhado. Em momentos de muita dor, o cuidado precisa ser concreto e próximo. Se em algum momento você sentir que não dá conta, procure ajuda imediata: no Brasil, o CVV atende pelo 188, de forma gratuita, 24 horas.",
           temas: ["Sintomas de depressão feminina silenciosa","Falta de vontade de fazer coisas que eu gostava","Por que sinto um cansaço que não passa nem dormindo","Apatia emocional não sinto alegria nem tristeza","Como sair do fundo do poço emocional sozinha","Traumas de infância que afetam a vida adulta","O que é criança interior ferida e como curar","Crise de choro sem motivo aparente","Como lidar com a solidão mesmo rodeada de pessoas","Transtorno de personalidade borderline sintomas em mulheres","TDAH feminino sintomas na vida adulta","Autismo leve em mulheres como identificar","Bipolaridade feminina sinais e mudanças de humor","Como superar um trauma emocional antigo","Sensação de estar desconectada da realidade despersonalização","Falta de perspectiva de futuro o que fazer","Como lidar com pensamentos intrusivos ruins","Por que guardo tanta mágoa e ressentimento","Dificuldade de perdoar pessoas que me machucaram","Como lidar com a perda de um emprego e crise financeira"] },
-        { nome: "Trabalho, comportamento e vida social", imgs: ["assets/img-026-1a7cda5ba558.jpg", "assets/img-010-506d7fd834b9.jpg", "assets/img-014-3c1ef1837634.jpg"],
+        { nome: "Trabalho, comportamento e vida social", imgs: ["assets/img-028-33869aa9b91d.jpg", "assets/img-012-091b87788e98.jpg", "assets/img-016-9586dc33def1.jpg"],
           contexto: "Trabalho, amizades e vida social ocupam a maior parte dos nossos dias, e é neles que padrões como não saber dizer não, absorver tudo e se cobrar sem pausa mais aparecem.",
           fecha: "Nas perguntas a fundo deste tema, você vai olhar para a forma como se posiciona no mundo e descobrir que existe um jeito mais leve de ocupar o seu lugar.",
           qEsp: "Em quais situações você mais se abandona para manter a paz com os outros: no trabalho, nas amizades ou em casa?",
@@ -2279,7 +2499,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           qProf: "Qual é o primeiro passo, pequeno e possível, que você pode dar nesta semana em direção à mulher que você quer ser?",
           olharProf: "Revela que transformação não exige uma vida nova de uma vez: exige um primeiro passo repetido com constância. Escolher esse passo, e se comprometer com ele, é a forma mais concreta de dizer a si mesma que a sua saúde mental virou prioridade.",
           temas: ["Como lidar com chefe tóxico e assédio moral","Medo de mudar de carreira depois dos 30","Como falar não no trabalho sem parecer grossa","Insegurança profissional mesmo tendo competência","Como lidar com colegas de trabalho competitivas","Falta de propósito profissional como encontrar","Por que não consigo manter amizades duradouras","Como superar o fim de uma amizade de anos","Sinto que as pessoas só me procuram quando precisam de algo","Como desenvolver inteligência emocional no dia a dia","Como controlar a raiva e explosões emocionais","Por que fico na defensiva o tempo todo","Como lidar com a inveja e fofoca ao meu redor","Dificuldade de confiar nas pessoas","Como parar de absorver a energia negativa dos outros","Timidez excessiva na vida adulta tem cura","Como lidar com mudanças bruscas na vida","Por que tenho medo do sucesso e de crescer","Como organizar a rotina quando a mente está bagunçada","Qual o primeiro passo para transformar minha saúde mental"] },
-        { nome: "Relacionamentos modernos e apego digital", imgs: ["assets/img-004-2544586f0ba4.jpg", "assets/img-013-58a942c5e00a.jpg", "assets/img-009-0ddc614037c1.jpg", "assets/img-010-506d7fd834b9.jpg"],
+        { nome: "Relacionamentos modernos e apego digital", imgs: ["assets/img-006-ba7fbc222c91.jpg", "assets/img-015-36533ad4a240.jpg", "assets/img-011-461bd67a8973.jpg", "assets/img-012-091b87788e98.jpg"],
           contexto: "Relacionamento hoje começa numa conversa de aplicativo, vive de visualizações, stories e respostas que demoram, e pode terminar sem nenhuma explicação. Nesse meio, o coração fica em alerta o tempo todo.",
           fecha: "Nas perguntas a fundo deste tema, você vai olhar para essa dinâmica com honestidade, separando o que é interesse de verdade, o que é jogo e o que é o seu apego pedindo atenção.",
           qEsp: "Quando a pessoa some, demora ou aparece só de vez em quando, o que acontece dentro de você: saudade, ansiedade ou a sensação de que precisa fazer mais para ser escolhida?",
@@ -2287,7 +2507,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           qProf: "Se você pudesse se relacionar sem medo de ser deixada no vácuo, o que você faria diferente desde a primeira conversa?",
           olharProf: "Revela que muito do que você chama de jeito de amar é, na verdade, estratégia de defesa: testar, agradar, se adiantar, sumir antes de ser deixada. Existe um jeito de se relacionar em que você não precisa se proteger o tempo todo, e ele se constrói.",
           temas: ["O que é situationship e por que estou presa nisso","Ele visualizou e não respondeu o que significa na terapia","O que é love bombing e como identificar rápido","Por que fico obcecada por quem me dá pouca atenção","Como superar um ghosting sem perder a cabeça","O que é breadcrumbing em relacionamento","Por que sinto ansiedade quando a pessoa demora a responder","Diferença entre estar apaixonada e estar viciada na dopamina","Como parar de stalkear ex e ficante todos os dias","Por que tenho medo de namorar sério com a minha idade","O que é orbiting nas redes sociais","Como lidar com relacionamento aberto sem sentir ciúme","Por que só me interesso por gente emocionalmente indisponível","O que é pocket dialing ou soft launching no namoro","Como saber se estou sendo iludida ou se é coisa da minha cabeça","Por que sinto enjoo ou ansiedade quando alguém gosta de mim de verdade","Como parar de romantizar red flags","O que significa apego evitativo em quem você gosta","Como sair do ciclo de ficar e terminar toda semana","Por que me apego tão rápido a quem mal me conhece"] },
-        { nome: "Redes sociais, comparação e estética", imgs: ["assets/img-008-d28e43a094ca.jpg", "assets/img-007-8f666121b497.jpg", "assets/img-020-2628624f46ba.jpg"],
+        { nome: "Redes sociais, comparação e estética", imgs: ["assets/img-010-dff4ab6f63ad.jpg", "assets/img-009-bb3d3f0c24a8.jpg", "assets/img-022-5f258e4835b9.jpg"],
           contexto: "Você abre o celular para passar o tempo e fecha se sentindo menor: o feed mostra corpos editados, viagens, rotinas perfeitas e vidas que parecem sempre um passo à frente da sua.",
           fecha: "Nas perguntas a fundo deste tema, você vai olhar para o que as redes fazem com a sua autoestima e começar a separar quem você é da imagem que o algoritmo te devolve.",
           qEsp: "Depois de um tempo rolando o feed, o que sobra em você: inspiração ou a sensação de que a sua vida é a única sem graça?",
@@ -2295,7 +2515,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           qProf: "Se likes, visualizações e comentários não existissem, o que você postaria, vestiria e escolheria só porque te faz bem?",
           olharProf: "Revela quanto do seu gosto foi moldado pelo olhar dos outros, e quanto é seu de verdade. Recuperar o próprio critério é um dos trabalhos mais bonitos da terapia com mulheres jovens: voltar a se reconhecer sem precisar de plateia.",
           temas: ["Como parar de se sentir feia depois de abrir o TikTok","O que é dismorfia de filtro e de imagem","Por que sinto que estou atrasada na vida aos 20 e poucos anos","Como lidar com a pressão estética das redes sociais","Por que sinto inveja de meninas da minha idade que viajam muito","Como fazer detox de dopamina e redes sociais funciona","O que é síndrome do personagem principal","Por que mudo minha personalidade dependendo de quem estou perto","Como parar de medir meu valor por likes e visualizações","Por que sinto que minha vida não tem estética ou graça","Como lidar com o FOMO medo de estar perdendo algo","O que é JOMO alegria de ficar de fora funciona mesmo","Por que me sinto mal quando vejo casais perfeitos online","Como parar de se comparar com corpos editados","Por que tenho vergonha de postar foto minha sem filtro","O que significa viver no modo automático nas redes","Como lidar com cancelamento ou julgamento na internet","Por que sinto que preciso ter uma rotina produtiva perfeita","Como parar de se cobrar para ser estética o tempo todo","Por que sinto vazio depois de horas rolando o feed"] },
-        { nome: "Saúde mental e neurodivergência jovem", imgs: ["assets/img-014-3c1ef1837634.jpg", "assets/img-002-67860b38aa16.jpg", "assets/img-015-2417a4358ba2.jpg", "assets/img-022-47637b72cb86.jpg"],
+        { nome: "Saúde mental e neurodivergência jovem", imgs: ["assets/img-016-9586dc33def1.jpg", "assets/img-004-17c5a589a34f.jpg", "assets/img-017-2e7524f634a9.jpg", "assets/img-024-d02e599eb160.jpg"],
           contexto: "Termos como TDAH, masking, hiperfoco e dissociação circulam nas redes e, de repente, muita coisa na sua cabeça começa a fazer sentido, junto com a dúvida: será que isso é sobre mim?",
           fecha: "Nas perguntas a fundo deste tema, você vai organizar o que sente com informação e sem autodiagnóstico apressado, entendendo quando é hora de buscar uma avaliação de verdade.",
           qEsp: "Quando você se reconhece em um vídeo sobre um diagnóstico, o que sente primeiro: alívio por ter um nome, ou medo do que esse nome significa?",
@@ -2303,7 +2523,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           qProf: "Se um diagnóstico viesse, ou não viesse, o que você continuaria precisando cuidar em você do mesmo jeito?",
           olharProf: "Revela que, diagnóstico ou não, a sua dor e o seu funcionamento merecem cuidado agora. O rótulo pode ajudar a explicar o passado, mas quem muda o futuro é o trabalho feito a partir do que você sente, e esse trabalho não precisa esperar um laudo para começar.",
           temas: ["Como saber se tenho TDAH feminino sem hiperatividade física","Sintomas de autismo nível 1 em garotas jovens","O que é masking em mulheres neurodivergentes","Por que eu começo mil coisas e não termino nenhuma","O que é hiperfoco e como sei se é TDAH ou ansiedade","Por que sinto que estou dissociando quando fico estressada","O que é paralisia por análise e como destravar","Burnout aos 20 anos é normal o que fazer","Por que sinto que preciso de um diagnóstico para me entender","O que é overstimulation e como lidar com barulho e gente","Por que sinto tanta preguiça ou é exaustão mental","Como saber se estou tendo ataque de pânico ou crise de choro","O que é ruminação mental e como parar","Por que sinto que estou fingindo ser adulta","Diferença entre tristeza normal e episódio depressivo","O que é hipermobilidade emocional ou sensibilidade alta","Por que sinto dor física quando fico muito triste ou ansiosa","O que significa ter gatilho emocional na prática","Por que minha mente não desliga nem na hora do lazer","Como lidar com crises existenciais frequentes na juventude"] },
-        { nome: "Carreira, dinheiro e futuro", imgs: ["assets/img-026-1a7cda5ba558.jpg", "assets/img-020-2628624f46ba.jpg"],
+        { nome: "Carreira, dinheiro e futuro", imgs: ["assets/img-028-33869aa9b91d.jpg", "assets/img-022-5f258e4835b9.jpg"],
           contexto: "Primeiro emprego, salário que não acompanha, família cobrando resultado e a sensação de que todo mundo já deu certo, menos você: o começo da vida adulta pesa mais do que te contaram.",
           fecha: "Nas perguntas a fundo deste tema, você vai olhar para essa pressão com calma, separando o que é cobrança externa, o que é medo e o que é o seu próprio ritmo pedindo respeito.",
           qEsp: "Quando você pensa no seu futuro profissional, o que aperta mais: o medo de escolher errado, o dinheiro que falta ou a comparação com quem parece já ter chegado lá?",
@@ -2311,7 +2531,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           qProf: "Se ninguém fosse ficar sabendo do seu salário, do seu cargo e da sua profissão, o que você escolheria fazer da vida?",
           olharProf: "Revela a distância entre a vida que impressiona e a vida que sustenta. Muita mulher jovem está exausta não de trabalhar, mas de performar sucesso. Reconstruir o próprio critério de dar certo é o que devolve leveza ao caminho.",
           temas: ["Por que odeio meu trabalho logo no começo da carreira","Ansiedade por causa de dinheiro e desemprego o que fazer","Como lidar com a frustração de não ganhar bem ainda","Síndrome da impostora no primeiro emprego como lidar","Por que sinto que não sirvo para trabalhar CLT","Como escolher profissão sem surtar de dúvida","Por que tenho medo de crescer e assumir responsabilidades","Como lidar com a pressão da família para ter sucesso rápido","Ansiedade de domingo à noite o que fazer para aliviar","Por que sinto que estou desperdiçando minha juventude","Como lidar com a sensação de fracasso antes dos 25 anos","Por que fico travada na hora de mandar currículo ou fazer entrevista","Como equilibrar faculdade, trabalho e saúde mental","Por que sinto culpa quando gasto dinheiro comigo mesma","Como lidar com a incerteza do futuro profissional"] },
-        { nome: "Sexualidade, corpo e autonomia", imgs: ["assets/img-018-cfdc8838cf46.jpg", "assets/img-023-62ee61f097cf.jpg"],
+        { nome: "Sexualidade, corpo e autonomia", imgs: ["assets/img-020-2d96b761e754.jpg", "assets/img-025-60da18162aac.jpg"],
           contexto: "A sua geração fala de sexo com mais liberdade, mas liberdade no discurso não significa leveza na prática: pressão para performar, culpa depois do casual e dificuldade de dizer o que quer continuam aí.",
           fecha: "Nas perguntas a fundo deste tema, você vai olhar para o seu desejo, os seus limites e a sua relação com o próprio corpo sem vergonha e sem roteiro imposto por ninguém.",
           qEsp: "Quando o assunto é a sua vida sexual, quanto do que você faz nasce do seu desejo, e quanto nasce do medo de perder a pessoa, de parecer travada ou de ficar para trás?",
@@ -2319,7 +2539,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           qProf: "Se o seu prazer fosse tão importante quanto o da outra pessoa, o que você pediria, recusaria ou faria no seu próprio tempo a partir de hoje?",
           olharProf: "Revela que autonomia sexual não é uma técnica: é uma relação nova com o próprio corpo e com a própria vontade. Quem se conhece passa a escolher, e não apenas a corresponder. Esse caminho pode ser construído com calma, um limite de cada vez.",
           temas: ["Por que sinto pressão para transar logo no começo","Como descobrir o que eu realmente gosto na cama","Por que sinto culpa depois de ficar com alguém casualmente","O que é demissexualidade e como saber se sou","O que é assexualidade na prática e como identificar","Por que sinto ansiedade de desempenho sexual","Como falar sobre limites sexuais sem parecer chata","Por que perdi o interesse por sexo casual","Como lidar com a sexualização do corpo feminino na internet","Por que me sinto desconectada do meu corpo na hora íntima","Como superar a vergonha de falar de sexualidade com a família","Por que sinto que preciso performar sensualidade","Como lidar com insegurança sobre o próprio corpo nua","Por que sinto bloqueio para me envolver afetivamente mas quero sexo","Como reconstruir a relação com o próprio prazer sem culpa"] },
-        { nome: "A Geração Z e a terapia", imgs: ["assets/img-019-ec79472e32d3.jpg", "assets/img-020-2628624f46ba.jpg"],
+        { nome: "A Geração Z e a terapia", imgs: ["assets/img-021-da74cdb35a0a.jpg", "assets/img-022-5f258e4835b9.jpg"],
           contexto: "Você cresceu ouvindo falar de saúde mental, segue psicólogas nas redes e sabe dar nome ao que sente. Mesmo assim, marcar a primeira sessão continua parecendo um passo enorme.",
           fecha: "Nas perguntas a fundo deste tema, você vai tirar as dúvidas práticas e emocionais sobre começar a terapia do seu jeito, no seu formato e no seu tempo.",
           qEsp: "Você já sabe nomear o que sente por causa das redes. O que você imagina que a terapia te daria que um vídeo, um texto ou uma conversa com amiga não dão?",
@@ -4202,13 +4422,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       }
       /* texto curto proprio de temas ja refeitos um a um (chave: pilar-indice) */
       var DEV_PROPRIO = {
+        "1-0": "\"Ele me traiu, o que fazer?\" A descoberta de uma traição vira o mundo de cabeça para baixo, e a primeira pergunta que surge é o que fazer agora. Entre a dor, a raiva e a dúvida sobre perdoar ou terminar, é difícil pensar com clareza quando o coração está em pedaços. Aqui você encontra perguntas a fundo para entender o que essa traição revelou sobre a relação, sobre os seus limites e sobre o que você realmente quer daqui para frente.",
+        "1-1": "\"Como superar uma traição e continuar junto\" é a pergunta de quem decidiu ficar, mas não sabe por onde recomeçar. A dor da traição não some com um pedido de desculpas, ela volta nas lembranças, na desconfiança e no medo de passar por isso de novo. Continuar pede conversa honesta, limites claros e atitudes constantes, dia após dia, não só promessas. As perguntas a fundo deste tema ajudam você a olhar para o que quebrou, para o que ainda vale a pena e para o que precisa mudar de verdade, para reconstruir com mais segurança.",
+        "1-2": "\"Descobri uma traição e não consigo parar de chorar\" é a pergunta de quem acabou de descobrir e sente que o choro não tem fim. A descoberta chega como um choque, e depois dele cada lembrança, cada mensagem e cada detalhe parecem doer de novo, como se a traição acontecesse outra vez. Chorar sem parar não é fraqueza, é o corpo tentando dar conta de uma dor grande demais para caber num só dia. As perguntas a fundo deste tema ajudam você a entender o que esse choro está dizendo, a separar o que foi a descoberta do que vem depois dela, e a encontrar um primeiro passo para respirar e se cuidar.",
+        "1-3": "\"Como perdoar uma traição ou saber se devo terminar\" é a pergunta que fica girando na cabeça depois que a confiança quebra. Perdoar não é apagar o que aconteceu, é decidir com calma se ainda existe verdade, arrependimento e espaço para reconstruir. Quando a dúvida entre ficar e ir embora pesa todos os dias, vale olhar para os sinais, para as atitudes dele e para o que você precisa para se sentir segura de novo. As perguntas a fundo deste tema ajudam você a separar o amor do medo de perder e a escolher o próximo passo com clareza.",
+        "1-26": "Quem busca “como lidar com a carência afetiva extrema” conhece bem essa sensação de vazio que pede atenção o tempo todo, como se nenhuma demonstração de afeto fosse suficiente para acalmar o peito. A carência extrema não é fraqueza, é um sinal de que algo dentro de você pede cuidado e escuta, e que viver esperando migalhas de atenção cansa e machuca. Aqui, as perguntas a fundo ajudam você a entender de onde vem essa fome de afeto e a construir, passo a passo, uma segurança que não dependa da resposta de ninguém.",
+        "1-25": "Quando você tenta falar do que te machucou e ouve que é louca, exagerada ou dramática demais, a conversa morre antes de começar. Aos poucos, você passa a duvidar da própria percepção, a engolir o incômodo e a pedir desculpas por sentir. Aqui, as perguntas a fundo ajudam você a nomear essa invalidação, a confiar de novo no que sente e a entender quando reclamar é, na verdade, se proteger.",
+        "1-20": "O silêncio dentro de casa pesa mais do que qualquer briga: respostas curtas, olhares que desviam, dois estranhos dividindo o mesmo teto e a mesma cama. Quem busca por “relacionamento frio e distante tem volta” vive entre a esperança de reencontrar o calor de antes e o medo de estar insistindo em algo que já acabou. Nas perguntas a fundo deste tema, você vai olhar com honestidade para o que esfriou, o que ainda pode ser reaquecido e o que precisa de uma decisão, não de mais espera.",
         "1-27": "\"Vale a pena lutar por um casamento desgastado\" é a pergunta de quem ainda ama, mas já não reconhece a relação que vive. Quando o carinho virou rotina fria, as conversas sumiram e o cansaço pesa mais que a saudade, fica difícil saber se o que acabou foi o amor ou só o cuidado de todos os dias. Aqui você reflete sobre o que ainda existe entre vocês, o que depende só de você e o que só muda a dois, para decidir com clareza se vale insistir ou se é hora de soltar.",
         "2-12": "Nos dias antes da menstruação, tudo irrita: um comentário bobo vira briga, o barulho incomoda, a paciência some e o corpo fica em alerta, com o peito apertado e o sono roubado. Depois que a menstruação passa, vem a culpa por ter explodido à toa e a sensação de não se reconhecer. Quem busca por \"irritabilidade extrema antes e depois da menstruação\" quer entender o que o ciclo faz com o humor e parar de se culpar por isso. Nas perguntas a fundo deste tema, você vai olhar para essa irritabilidade com mais carinho e descobrir como cuidar dela, um passo de cada vez.",
         "1-28": "Uma mentira descoberta não quebra só a confiança, ela faz você duvidar da própria percepção, do que viveu e do que ainda pode acreditar. Quem busca por \"como reconstruir a confiança depois de uma mentira\" geralmente está dividida entre perdoar e se proteger, sem saber se a relação ainda tem base para recomeçar. Nas perguntas a fundo deste tema, você vai olhar com calma para o que foi quebrado, o que precisa mudar de verdade e o que só o tempo e atitudes consistentes podem reconstruir.",
-        "1-33": "Ele não te assume, não te apresenta, não fala de futuro, mas também não te deixa ir. Cada vez que você tenta se afastar, ele volta com uma mensagem, um carinho, uma promessa, e você fica presa nesse meio-termo que dói. Quando a busca é 'ele não me assume mas não me larga o que fazer', a pergunta por trás é se existe amor aí ou só apego e medo de perder. As perguntas a fundo deste tema ajudam você a olhar para esse vai e vem com clareza e a decidir o que fazer com ele."
+        "1-33": "Ele não te assume, não te apresenta, não fala de futuro, mas também não te deixa ir. Cada vez que você tenta se afastar, ele volta com uma mensagem, um carinho, uma promessa, e você fica presa nesse meio-termo que dói. Quando a busca é 'ele não me assume mas não me larga o que fazer', a pergunta por trás é se existe amor aí ou só apego e medo de perder. As perguntas a fundo deste tema ajudam você a olhar para esse vai e vem com clareza e a decidir o que fazer com ele.",
+        "1-29": "\"Estou casada mas me sinto completamente sozinha\" é uma das buscas que mais chegam aqui, e ela carrega uma dor silenciosa: dividir a casa, a cama e a rotina com alguém e, ainda assim, sentir que ninguém te vê de verdade. Não é falta de companhia, é falta de vínculo, de conversa que acolhe, de presença que escuta. Quando o silêncio vira rotina e a solidão mora dentro do casamento, olhar para isso com calma é o primeiro passo. Abaixo, perguntas a fundo para entender o que essa solidão está dizendo sobre você e sobre a relação.",
+        "1-30": "Quem busca 'como saber se é amor ou apego emocional' sente que o coração confunde carinho com medo de perder. No amor, há leveza e escolha. No apego, há a sensação de que sem aquela pessoa você não se sustenta, e qualquer distância vira ameaça. Nas perguntas a fundo, você vai olhar para essa dúvida com calma e entender o que o seu sentimento revela."
       };
 
-      var IMG_T200 = ["assets/img-027-21e184c21c92.jpg", "assets/img-028-89d49eda5290.jpg", "assets/img-029-8adfc80b8755.jpg", "assets/img-030-c82d595da66d.jpg", "assets/img-031-0957747c7474.jpg", "assets/img-032-39860e82beb9.jpg", "assets/img-033-0ad5a106ca42.jpg", "assets/img-034-77b54deb7ec7.jpg", "assets/img-035-43248db8e4c4.jpg", "assets/img-036-db7eec46adea.jpg", "assets/img-037-9991ee31a1fb.jpg", "assets/img-038-1585b4922e64.jpg", "assets/img-039-f50e8db02165.jpg", "assets/img-040-9bd02ab0179c.jpg", "assets/img-041-7197df9ef2f8.jpg", "assets/img-042-47f2fc509c94.jpg", "assets/img-043-b10fef720872.jpg", "assets/img-044-4c7acca758d4.jpg", "assets/img-045-dba7c9d468a2.jpg", "assets/img-046-26f784909c81.jpg", "assets/img-047-13167bd2f7a4.jpg", "assets/img-048-5090d95a780e.jpg", "assets/img-049-13d09d639274.jpg", "assets/img-050-f80bdfa9acb9.jpg", "assets/img-051-d072a172589b.jpg", "assets/img-052-49cee5fcba3f.jpg", "assets/img-053-cdd5514b2d67.jpg", "assets/img-054-e9fd7952aab8.jpg", "assets/img-055-9a59e89abdab.jpg", "assets/img-056-f1187389383f.jpg", "assets/img-057-925600498a81.jpg", "assets/img-058-360d8d91d01f.jpg", "assets/img-059-c87d961b2288.jpg", "assets/img-060-a1f4c654ac95.jpg", "assets/img-061-0525d7266aef.jpg", "assets/img-062-c0ed4af6ff57.jpg", "assets/img-063-bdad932aa1d3.jpg", "assets/img-064-7c52949732f8.jpg", "assets/img-065-bcca23554856.jpg", "assets/img-066-3dcc4aec7aad.jpg", "assets/img-067-e95acbf6addf.jpg", "assets/img-068-6f7a5554d109.jpg", "assets/img-069-366052b726e3.jpg", "assets/img-070-5753d8fe71f1.jpg", "assets/img-071-8dd75667120c.jpg", "assets/img-072-d495485e1220.jpg", "assets/img-073-68af437e2d25.jpg", "assets/img-074-70337fd78562.jpg", "assets/img-075-f589b084a0ff.jpg", "assets/img-076-2b424312aedc.jpg", "assets/img-077-e1fa746cd5ac.jpg", "assets/img-078-514de7af6d88.jpg", "assets/img-079-43f80e8b18ef.jpg", "assets/img-080-ae213d341111.jpg", "assets/img-081-f7e6bfdc291a.jpg", "assets/img-082-80e3f3f2fcb3.jpg", "assets/img-083-745f3e92e67f.jpg", "assets/img-084-15bf4a6766b2.jpg", "assets/img-085-7c9d260288d5.jpg", "assets/img-086-d55c3f380990.jpg", "assets/img-087-7f42beca1b28.jpg", "assets/img-088-3edbc282a9b4.jpg", "assets/img-089-54ac88b5a5a8.jpg", "assets/img-090-b24fadceb0a3.jpg", "assets/img-091-c9001bfc4121.jpg", "assets/img-092-91b7d7c7d635.jpg", "assets/img-093-483af2ff75e2.jpg", "assets/img-094-7cdeb71d5f89.jpg", "assets/img-095-be13f0a2c740.jpg", "assets/img-096-112b4e681daa.jpg", "assets/img-097-737048322944.jpg", "assets/img-098-ef12bb3a4634.jpg", "assets/img-099-bd428e93d3e8.jpg", "assets/img-100-7f961c847c7b.jpg", "assets/img-101-35170404044d.jpg", "assets/img-102-eaa2583ec038.jpg", "assets/img-103-4507dfd00b38.jpg", "assets/img-104-02786e42ef47.jpg", "assets/img-105-2bc00d9bc6a5.jpg", "assets/img-106-c4ca4a7b9054.jpg", "assets/img-107-f0a9dff765cd.jpg", "assets/img-108-82ed91ede9fe.jpg", "assets/img-109-ec86d0104f16.jpg", "assets/img-110-5d2ba6af4709.jpg", "assets/img-111-87a98d25dff4.jpg", "assets/img-112-c09ad23f4ba9.jpg", "assets/img-113-d00e4e5fa29d.jpg", "assets/img-114-d48bcdfcdad8.jpg", "assets/img-115-f52e3d36687a.jpg", "assets/img-116-c09975f1d29d.jpg", "assets/img-117-53ec06aba848.jpg", "assets/img-118-ff3b32d4df19.jpg", "assets/img-119-72b592ec4815.jpg", "assets/img-120-c77361d63770.jpg", "assets/img-121-09f2c3e83fcb.jpg", "assets/img-122-9a39e14de72e.jpg", "assets/img-123-279ee78511fa.jpg", "assets/img-124-ba1385a7f74b.jpg", "assets/img-125-2cd5555c8f58.jpg", "assets/img-126-b03652a43a5f.jpg", "assets/img-127-6d2ddfd25a20.jpg", "assets/img-128-0050bb97eb4a.jpg", "assets/img-129-87a83f3b4bff.jpg", "assets/img-130-0f3b54483d18.jpg", "assets/img-131-c7391ae4efb3.jpg", "assets/img-132-a92a72a592d4.jpg", "assets/img-133-faada32e3707.jpg", "assets/img-134-807fb632be15.jpg", "assets/img-135-2f6ac2d314b8.jpg", "assets/img-136-1381db711a55.jpg", "assets/img-137-c5998bceccd7.jpg", "assets/img-138-d5f4f04e30ce.jpg", "assets/img-139-a44cb389c81e.jpg", "assets/img-140-a10ba9620935.jpg", "assets/img-141-9682879bff23.jpg", "assets/img-142-0980ed81ec04.jpg", "assets/img-143-32cd00f6aef3.jpg", "assets/img-144-da09e3b30a79.jpg", "assets/img-145-363f6923421b.jpg", "assets/img-146-d6172ff55f22.jpg", "assets/img-147-d803948a45bc.jpg", "assets/img-148-948329e2b8bb.jpg", "assets/img-149-983ee3950bcd.jpg", "assets/img-150-0739df1c6c30.jpg", "assets/img-151-a22bb1304030.jpg", "assets/img-152-0da63d16d950.jpg", "assets/img-153-eada4ffda080.jpg", "assets/img-154-df9a91951e9b.jpg", "assets/img-155-cf01b10ae574.jpg", "assets/img-156-fa9f2aa508fd.jpg", "assets/img-157-7065c907b325.jpg", "assets/img-158-139abd43a14c.jpg", "assets/img-159-d1ad604f26c5.jpg", "assets/img-160-429734c84938.jpg", "assets/img-161-9d6a2910d0dc.jpg", "assets/img-162-b431d0fb421e.jpg", "assets/img-163-c6c44d256a03.jpg", "assets/img-164-ace4147c1b70.jpg", "assets/img-165-94f8f42f2a3a.jpg", "assets/img-166-5dcf01ffff2c.jpg", "assets/img-167-9b595584f094.jpg", "assets/img-168-4fcf7c3642b5.jpg", "assets/img-169-af5d46627828.jpg", "assets/img-170-695caaa9414d.jpg", "assets/img-171-152d327a0925.jpg", "assets/img-172-f51f80751f72.jpg", "assets/img-173-94bd3c5a5c99.jpg", "assets/img-174-8eedfc0c9231.jpg", "assets/img-175-c6b3f3ceb198.jpg", "assets/img-176-c62849722c4f.jpg", "assets/img-177-6c6d23fd01b7.jpg", "assets/img-178-561a21a39d6a.jpg", "assets/img-179-7b663d1743a1.jpg", "assets/img-180-fb65071d8f77.jpg", "assets/img-181-f7a7c1703664.jpg", "assets/img-182-46676f070927.jpg", "assets/img-183-1c8274f3b001.jpg", "assets/img-184-adcf937a3e68.jpg", "assets/img-185-0d7edf546ac8.jpg", "assets/img-186-452e4564f53a.jpg", "assets/img-187-1d59c5c32ec8.jpg", "assets/img-188-2b947b8b42b9.jpg", "assets/img-189-9a70d152378b.jpg", "assets/img-190-12fd954972ff.jpg", "assets/img-191-c0f3697434e6.jpg", "assets/img-192-8876dc51f07d.jpg", "assets/img-193-739427a1f4c1.jpg", "assets/img-194-88894289a2f9.jpg", "assets/img-195-a7d169ad458d.jpg", "assets/img-196-3bd9a1d07ec9.jpg", "assets/img-197-7718f80386c8.jpg", "assets/img-198-0f18633edef2.jpg", "assets/img-199-dfaf7c420919.jpg", "assets/img-200-6c8b489b4365.jpg", "assets/img-201-a95ac42e36cc.jpg", "assets/img-202-78ae859052e7.jpg", "assets/img-203-34439ce4c2fd.jpg", "assets/img-204-4ca26363dffe.jpg", "assets/img-205-ffba32792bfb.jpg", "assets/img-206-c0bbe57ee09f.jpg", "assets/img-207-49affae60eea.jpg", "assets/img-208-dbf8336c93ad.jpg", "assets/img-209-c42822165743.jpg", "assets/img-210-9364cb30f3ab.jpg", "assets/img-211-7fab9f2d18aa.jpg", "assets/img-212-095d5b5488a7.jpg", "assets/img-213-925c701d4db2.jpg", "assets/img-214-5e694f7b5e96.jpg", "assets/img-215-250eb257f6a6.jpg", "assets/img-216-f0727dce1057.jpg", "assets/img-217-60835fd4926a.jpg", "assets/img-218-94602156e377.jpg", "assets/img-219-8a6ebb742f9b.jpg", "assets/img-220-97f8352560b0.jpg", "assets/img-221-6c382eea2868.jpg", "assets/img-222-58165f383bbd.jpg", "assets/img-223-cec96a46eefc.jpg", "assets/img-224-ad56790db839.jpg", "assets/img-225-d2fe995dcb04.jpg", "assets/img-226-0190347a7705.jpg", "assets/img-227-c11489aa7da3.jpg", "assets/img-228-d38e84ee03da.jpg", "assets/img-229-69b5d52e29eb.jpg", "assets/img-230-3eb26ded08bf.jpg", "assets/img-231-95dc4e029e49.jpg", "assets/img-232-bccb347ec6c4.jpg", "assets/img-233-01e1279a3377.jpg", "assets/img-234-051aeef2cc75.jpg", "assets/img-235-823684705f1e.jpg", "assets/img-236-d6142897de57.jpg", "assets/img-237-6ff250d90f15.jpg", "assets/img-238-f76f867d7c3a.jpg", "assets/img-239-fe0824e8247d.jpg", "assets/img-240-5f52eeb8d375.jpg", "assets/img-241-749403e95992.jpg", "assets/img-242-284ac99e25a6.jpg", "assets/img-243-1719e7a237a6.jpg", "assets/img-244-1e5253e629ae.jpg", "assets/img-245-79bede1225b7.jpg", "assets/img-246-985a4d1eba2a.jpg", "assets/img-247-50a60233265f.jpg", "assets/img-248-d04abf88e483.jpg", "assets/img-249-46f0a968e1db.jpg", "assets/img-250-c50efdac1f1d.jpg", "assets/img-251-1954a521460b.jpg", "assets/img-252-d07d38285ad7.jpg", "assets/img-253-6f4c8b248971.jpg", "assets/img-254-adf0c61dc794.jpg", "assets/img-255-9c212878c993.jpg", "assets/img-256-8f38832111bf.jpg", "assets/img-257-19ec88e6784a.jpg", "assets/img-258-4f89827015b1.jpg", "assets/img-259-9a4937077242.jpg", "assets/img-260-6cbd283fa588.jpg", "assets/img-261-56483e8260e2.jpg", "assets/img-262-41bf330a1b7d.jpg", "assets/img-263-eaabcc624262.jpg", "assets/img-264-8ed33692c6aa.jpg", "assets/img-265-83f18d65f8d6.jpg", "assets/img-266-de5d4fb8e31c.jpg", "assets/img-267-22b75b50f505.jpg", "assets/img-268-46e1cffca963.jpg", "assets/img-269-06df2fee2f95.jpg", "assets/img-270-9f912907fcb7.jpg", "assets/img-271-a39f70478f53.jpg", "assets/img-272-d8a8e8c125fd.jpg", "assets/img-273-d240ec73ac15.jpg", "assets/img-274-5e207b8918a5.jpg", "assets/img-275-4040297a6d18.jpg", "assets/img-276-405f5459f1d0.jpg", "assets/img-277-a5543cf7d59e.jpg", "assets/img-278-ca411d990b2f.jpg", "assets/img-279-9447d9fffde3.jpg", "assets/img-280-de04ee65ff67.jpg", "assets/img-281-ee7ce189a3f6.jpg", "assets/img-282-cf7b296682bc.jpg", "assets/img-283-97617d2215d8.jpg", "assets/img-284-a979fb035783.jpg", "assets/img-285-bd1c46995cea.jpg", "assets/img-286-1602eb84e053.jpg", "assets/img-287-ba64874a5741.jpg", "assets/img-288-3330d1a48e22.jpg", "assets/img-289-8ae5b4a99795.jpg", "assets/img-290-94e6d93a25f4.jpg", "assets/img-291-bad4a42653b6.jpg", "assets/img-292-367e5016d4b1.jpg", "assets/img-293-f3e9fac6fb0f.jpg", "assets/img-294-baacdce2061a.jpg", "assets/img-295-70a86db73d1a.jpg", "assets/img-296-92533dc42dba.jpg", "assets/img-297-c68236f44821.jpg", "assets/img-298-557b73b8ac85.jpg", "assets/img-299-f7389ba3b700.jpg", "assets/img-300-076025043e5a.jpg", "assets/img-301-8758fdb09481.jpg", "assets/img-302-5b33bad330e3.jpg", "assets/img-303-2a27e24ec442.jpg", "assets/img-304-c8af6ecfca04.jpg", "assets/img-305-ab1d543a6666.jpg", "assets/img-306-e9369318242f.jpg", "assets/img-307-0e0fe92ee2c0.jpg", "assets/img-308-1989db60f99b.jpg", "assets/img-309-8c5d16898362.jpg", "assets/img-310-677ccc4ee1dd.jpg", "assets/img-311-8d93c0780d04.jpg", "assets/img-312-07597bc87a7b.jpg", "assets/img-313-f80948c44f6b.jpg", "assets/img-314-5eed2d31c072.jpg", "assets/img-315-53e0339cfc53.jpg", "assets/img-316-46cc3548aa66.jpg", "assets/img-317-2368e8cda90e.jpg", "assets/img-318-e5037b52de86.jpg", "assets/img-319-d93e60f63bff.jpg", "assets/img-320-26bf6140557b.jpg", "assets/img-321-2efbe54053ac.jpg", "assets/img-322-da8e097e1e25.jpg", "assets/img-323-c8ca5186ea0c.jpg", "assets/img-324-892879c64210.jpg", "assets/img-325-c8bd6ccdbd45.jpg", "assets/img-326-af4815ae98d6.jpg"];
+      var IMG_T200 = ["assets/img-029-d13ba72ba530.jpg", "assets/img-030-231d7d168cb1.jpg", "assets/img-031-08c8acb2e21f.jpg", "assets/img-032-d833e6928c11.jpg", "assets/img-033-744eccfb7c15.jpg", "assets/img-034-8561ab839ebc.jpg", "assets/img-035-77c68655136a.jpg", "assets/img-036-52f2e2a21fa8.jpg", "assets/img-037-5c6df0943b13.jpg", "assets/img-038-27f580c8d6e0.jpg", "assets/img-039-bac85a9929f8.jpg", "assets/img-040-291bbe400ca9.jpg", "assets/img-041-8ed4ff5465ee.jpg", "assets/img-042-77d76408c9de.jpg", "assets/img-043-9466715a5db8.jpg", "assets/img-044-29ae0537e3f7.jpg", "assets/img-045-3eac6b3c51f3.jpg", "assets/img-046-78137d248ab4.jpg", "assets/img-047-ad59af1c6b3f.jpg", "assets/img-048-39002d0acbcb.jpg", "assets/img-049-a5b243b62111.jpg", "assets/img-050-538f018057b3.jpg", "assets/img-051-a34a781f0523.jpg", "assets/img-052-2f755b9e4bbe.jpg", "assets/img-053-ec9b7833ef54.jpg", "assets/img-054-1a39044e46dc.jpg", "assets/img-055-14d0eee4ac38.jpg", "assets/img-056-1ec72e78c81e.jpg", "assets/img-057-1ebd252b91ee.jpg", "assets/img-058-6151cd080ac0.jpg", "assets/img-059-18fae07cd6d4.jpg", "assets/img-060-349feacbe04e.jpg", "assets/img-061-98d7fc98ac83.jpg", "assets/img-062-e92bba1b1b1c.jpg", "assets/img-063-565c9361ce2c.jpg", "assets/img-064-41ea1c084d53.jpg", "assets/img-065-cdf59730d0f2.jpg", "assets/img-066-ba8e2a66f371.jpg", "assets/img-067-9b83a64e854a.jpg", "assets/img-068-98e29a43eeb6.jpg", "assets/img-069-d745f5f8c241.jpg", "assets/img-070-9f77d5a974d9.jpg", "assets/img-071-a2d4b382f825.jpg", "assets/img-072-43a8419898f3.jpg", "assets/img-073-5fae62999f0d.jpg", "assets/img-074-1b34e2b79bba.jpg", "assets/img-075-c7df4d7d8fd7.jpg", "assets/img-076-214e3620d92c.jpg", "assets/img-077-6d49d9f409ff.jpg", "assets/img-078-675a39701216.jpg", "assets/img-079-4361e79b1c36.jpg", "assets/img-080-4ad89956d395.jpg", "assets/img-081-0405f0ff3539.jpg", "assets/img-082-a0857f8c3c7d.jpg", "assets/img-083-b1e8cd740b82.jpg", "assets/img-084-830fa9ad99bb.jpg", "assets/img-085-d78f2fbe0c8c.jpg", "assets/img-086-e3b1b60a06d1.jpg", "assets/img-087-218cb13954f1.jpg", "assets/img-088-8ef6499dc535.jpg", "assets/img-089-bed1551a4e94.jpg", "assets/img-090-fc27375de10c.jpg", "assets/img-091-6cdd1bc4db2f.jpg", "assets/img-092-f008d582b6e8.jpg", "assets/img-093-de86ea40790e.jpg", "assets/img-094-d6f041cd253f.jpg", "assets/img-095-4424fdb2bb1d.jpg", "assets/img-096-ebdf55de2ac7.jpg", "assets/img-097-b2adc5c091fc.jpg", "assets/img-098-a2db93ab91a7.jpg", "assets/img-099-4bb7c2211e01.jpg", "assets/img-100-4a0e20ed0439.jpg", "assets/img-101-29037eabbb0f.jpg", "assets/img-102-3e73a915bca7.jpg", "assets/img-103-0fa7654e2a8c.jpg", "assets/img-104-49d11aa0dd4c.jpg", "assets/img-105-043b34f87fb1.jpg", "assets/img-106-40a5095cb450.jpg", "assets/img-107-971b0828a0c1.jpg", "assets/img-108-874588361585.jpg", "assets/img-109-15057a985d78.jpg", "assets/img-110-4d0a48bcbf58.jpg", "assets/img-111-27674fea6397.jpg", "assets/img-112-5f04173219a1.jpg", "assets/img-113-4a5e40e3fc3a.jpg", "assets/img-114-de4994a175ac.jpg", "assets/img-115-ebe9478c3353.jpg", "assets/img-116-6febec634585.jpg", "assets/img-117-977f514bff42.jpg", "assets/img-118-884e53ae1303.jpg", "assets/img-119-30fab51a334f.jpg", "assets/img-120-d5a00adf8d9f.jpg", "assets/img-121-68a759981843.jpg", "assets/img-122-8646f710dbf5.jpg", "assets/img-123-0fb034c25d07.jpg", "assets/img-124-f2fbedd09826.jpg", "assets/img-125-cacdf0422576.jpg", "assets/img-126-328195ef29d9.jpg", "assets/img-127-8ded0c570635.jpg", "assets/img-128-ccae33e21e7a.jpg", "assets/img-129-b21192d284c3.jpg", "assets/img-130-8f85fadde8a1.jpg", "assets/img-131-96b613a151df.jpg", "assets/img-132-d96947114e70.jpg", "assets/img-133-e0ce8fa1aa0a.jpg", "assets/img-134-55032eed4608.jpg", "assets/img-135-b05705283a17.jpg", "assets/img-136-d9eea73885a8.jpg", "assets/img-137-229de5dd9fc2.jpg", "assets/img-138-311acd1655a4.jpg", "assets/img-139-a2467d6c1f2a.jpg", "assets/img-140-cb34410876b2.jpg", "assets/img-141-3a60677a6b92.jpg", "assets/img-142-e874396f050c.jpg", "assets/img-143-d09c4359e597.jpg", "assets/img-144-e14e04540d50.jpg", "assets/img-145-d7368debfb74.jpg", "assets/img-146-7617a3bbc78c.jpg", "assets/img-147-28a6f212a8b2.jpg", "assets/img-148-40026e7e76f3.jpg", "assets/img-149-a7f286046596.jpg", "assets/img-150-13700a2eabc9.jpg", "assets/img-151-3b98d580d4e8.jpg", "assets/img-152-69e93cc7f035.jpg", "assets/img-153-9262b448550b.jpg", "assets/img-154-3db49c0f9aa2.jpg", "assets/img-155-f9b9463b56bf.jpg", "assets/img-156-d4a88c4b2115.jpg", "assets/img-157-75f17f3a082b.jpg", "assets/img-158-a90b6ec36e81.jpg", "assets/img-159-8f583432c2f7.jpg", "assets/img-160-49748ccc45cf.jpg", "assets/img-161-d180e6af779b.jpg", "assets/img-162-cff977e68024.jpg", "assets/img-163-6fdb23f413b9.jpg", "assets/img-164-ac3ec8bff32c.jpg", "assets/img-165-8847a63634cd.jpg", "assets/img-166-a9b07335e884.jpg", "assets/img-167-2d3bd57b25b0.jpg", "assets/img-168-30b013d08748.jpg", "assets/img-169-108cbd5cb98d.jpg", "assets/img-170-e579ae5d648c.jpg", "assets/img-171-06c33d2adc44.jpg", "assets/img-172-3ad3b7ba37d2.jpg", "assets/img-173-5d04fac5e481.jpg", "assets/img-174-b7c1b25f0309.jpg", "assets/img-175-5107b8e3b4df.jpg", "assets/img-176-1e3df52caadc.jpg", "assets/img-177-58697181b6e9.jpg", "assets/img-178-5f9dbd76d23d.jpg", "assets/img-179-857b83a59119.jpg", "assets/img-180-5d5550962fff.jpg", "assets/img-181-68bc20ea0a85.jpg", "assets/img-182-c83d0d7af2ed.jpg", "assets/img-183-03132f6e2ad1.jpg", "assets/img-184-bd55ef2a67ad.jpg", "assets/img-185-8797456cce09.jpg", "assets/img-186-09fc7d633e6c.jpg", "assets/img-187-bfff51cd59c1.jpg", "assets/img-188-9b2e12937ca3.jpg", "assets/img-189-18073344d369.jpg", "assets/img-190-6a3f274198d3.jpg", "assets/img-191-0585d75696fe.jpg", "assets/img-192-27a57f95037d.jpg", "assets/img-193-24bd49531147.jpg", "assets/img-194-db64a4535af7.jpg", "assets/img-195-b542912846b8.jpg", "assets/img-196-731571950363.jpg", "assets/img-197-41dcc28d3682.jpg", "assets/img-198-82b479129e6d.jpg", "assets/img-199-f0b23db709af.jpg", "assets/img-200-2b2b2b1cc631.jpg", "assets/img-201-df4a3215865a.jpg", "assets/img-202-f1b9d8e4f013.jpg", "assets/img-203-1f61f619ba9a.jpg", "assets/img-204-66caa9f4f788.jpg", "assets/img-205-0348b1390300.jpg", "assets/img-206-eb1e99f51453.jpg", "assets/img-207-f5716097972a.jpg", "assets/img-208-de637a14f022.jpg", "assets/img-209-2110ba70a937.jpg", "assets/img-210-6701f5ca445c.jpg", "assets/img-211-bcd2b10692c2.jpg", "assets/img-212-8239c2e50b0c.jpg", "assets/img-213-de91eaddfb43.jpg", "assets/img-214-60c1beb894bb.jpg", "assets/img-215-d18239f86c68.jpg", "assets/img-216-0be5efff025f.jpg", "assets/img-217-e28179c65752.jpg", "assets/img-218-586a444004c3.jpg", "assets/img-219-50c5ee44038a.jpg", "assets/img-220-b1548098617b.jpg", "assets/img-221-442400b27710.jpg", "assets/img-222-e4ce6f4c8f60.jpg", "assets/img-223-efddc717b55e.jpg", "assets/img-224-c2b34e47012d.jpg", "assets/img-225-cbb747135d4d.jpg", "assets/img-226-1834752743e8.jpg", "assets/img-227-16ca46419c13.jpg", "assets/img-228-9ad2c57a58d4.jpg", "assets/img-229-bfb76b000fb0.jpg", "assets/img-230-0d6214356c3b.jpg", "assets/img-231-f539a68f6289.jpg", "assets/img-232-388aa76dc4bb.jpg", "assets/img-233-3715a196ed65.jpg", "assets/img-234-5ce3edfed593.jpg", "assets/img-235-158e791ef600.jpg", "assets/img-236-0beb050b5796.jpg", "assets/img-237-7cc97ec41d0c.jpg", "assets/img-238-bb489d3d1dd8.jpg", "assets/img-239-a6af8bb938c2.jpg", "assets/img-240-ae4015085369.jpg", "assets/img-241-dda24612a97c.jpg", "assets/img-242-1475918ee43a.jpg", "assets/img-243-8aecff161530.jpg", "assets/img-244-5b11747bab88.jpg", "assets/img-245-fefbd2c07284.jpg", "assets/img-246-af7d4caf174a.jpg", "assets/img-247-6bb184b37489.jpg", "assets/img-248-6d115a3f5fde.jpg", "assets/img-249-cecf8dd893e4.jpg", "assets/img-250-e2e197de97b5.jpg", "assets/img-251-681a1f14f4bf.jpg", "assets/img-252-0e1003158138.jpg", "assets/img-253-6b9ab8bdc100.jpg", "assets/img-254-4b83b7c92600.jpg", "assets/img-255-e02836332409.jpg", "assets/img-256-8e612d63c82a.jpg", "assets/img-257-d2c3dd179234.jpg", "assets/img-258-bbec7ec502b4.jpg", "assets/img-259-1216804ae25b.jpg", "assets/img-260-fef9b787e0e6.jpg", "assets/img-261-9e10adf39bda.jpg", "assets/img-262-becaa537cb48.jpg", "assets/img-263-1359cba3cbcb.jpg", "assets/img-264-a43df2649eb4.jpg", "assets/img-265-22065a764fdc.jpg", "assets/img-266-908542371028.jpg", "assets/img-267-5b54ec0b6297.jpg", "assets/img-268-4286dc67b5e2.jpg", "assets/img-269-27eace0d0835.jpg", "assets/img-270-5e401ce501ce.jpg", "assets/img-271-bc8f35df0154.jpg", "assets/img-272-7353aae430ac.jpg", "assets/img-273-24effdaad446.jpg", "assets/img-274-6ec51dd32296.jpg", "assets/img-275-2b552497ccf6.jpg", "assets/img-276-56ffd6471279.jpg", "assets/img-277-9181cf13e0e4.jpg", "assets/img-278-42b9471d40ac.jpg", "assets/img-279-cdc330be73dd.jpg", "assets/img-280-180d0792e43f.jpg", "assets/img-281-e7e1965adcd7.jpg", "assets/img-282-69fd712bfcde.jpg", "assets/img-283-199081b454f8.jpg", "assets/img-284-ad681719766c.jpg", "assets/img-285-9295db70604d.jpg", "assets/img-286-721c59cd4887.jpg", "assets/img-287-fe5690caccd0.jpg", "assets/img-288-e862dc397ed2.jpg", "assets/img-289-275a45a862ba.jpg", "assets/img-290-889b695698ea.jpg", "assets/img-291-811b9f3489fa.jpg", "assets/img-292-99dd51e140b7.jpg", "assets/img-293-49d785b8a731.jpg", "assets/img-294-76f9c4e04cbe.jpg", "assets/img-295-f800b91bd51f.jpg", "assets/img-296-90ff8887aff8.jpg", "assets/img-297-e05f6bdee67d.jpg", "assets/img-298-8e03f69e3b80.jpg", "assets/img-299-a875202175fc.jpg", "assets/img-300-e9894afebd36.jpg", "assets/img-301-ed4d90ea8854.jpg", "assets/img-302-8445cf43a54f.jpg", "assets/img-303-499f8e6e8477.jpg", "assets/img-304-056c4d63bb10.jpg", "assets/img-305-7064c84a0390.jpg", "assets/img-306-9cd4bb22c7bd.jpg", "assets/img-307-818581724944.jpg", "assets/img-308-e8eca93cf9aa.jpg", "assets/img-309-eec85570c57c.jpg", "assets/img-310-c200c95bb326.jpg", "assets/img-311-46896edcc06f.jpg", "assets/img-312-a7e4947fd760.jpg", "assets/img-313-be0767738598.jpg", "assets/img-314-64d237813bf7.jpg", "assets/img-315-357fd44eb20b.jpg", "assets/img-316-fcd2091af0ff.jpg", "assets/img-317-b15a2dc5ea45.jpg", "assets/img-318-bae09b9e59a7.jpg", "assets/img-319-411fa78adab8.jpg", "assets/img-320-f21ef5e5e0dd.jpg", "assets/img-321-52ace6cfb337.jpg", "assets/img-322-ab3d93cea25f.jpg", "assets/img-323-ff2eb864f9f0.jpg", "assets/img-324-3782870e3a16.jpg", "assets/img-325-395367a074fc.jpg", "assets/img-326-23a8e3eb72f6.jpg", "assets/img-327-f5334309e746.jpg", "assets/img-328-2e9c07e4edd5.jpg"];
       /* ordem de exibicao dos pilares nos cards do carrossel: o pilar
          Decisao e busca por terapia (indice original 0) vai por ultimo,
          a pedido da Vitoria. O id, a imagem e as perguntas de cada tema
@@ -4322,7 +4551,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         var invite = document.createElement('div'); invite.className = 'invite';
         var invTop = document.createElement('div'); invTop.className = 'invite-top';
         var foto = document.createElement('img');
-        foto.className = 'invite-photo'; foto.src = 'assets/img-000-5603a181ac92.jpg'; foto.loading = 'lazy'; foto.alt = 'Vitória Ribeiro, psicóloga';
+        foto.className = 'invite-photo'; foto.src = 'assets/img-001-711c261aa356.jpg'; foto.loading = 'lazy'; foto.alt = 'Vitória Ribeiro, psicóloga';
         var invTxt = document.createElement('div');
         var invB = document.createElement('b'); invB.textContent = 'Essa pergunta tocou em você?';
         var invS = document.createElement('span'); invS.textContent = 'Na terapia, a gente olha para isso juntas, com calma e sem julgamentos. Sou a Vitória Ribeiro, psicóloga · CRP 11/22075.';
@@ -4532,7 +4761,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             var partes = kick.split('·').map(function(x){ return x.trim(); });
             var meta = 'Tema ' + (i + 1) + ' de ' + bcSlides.length;
             if (partes.length >= 3 && partes[1].toLowerCase().indexOf('pilar') === 0) meta += ' · ' + partes[2];
-            else if (partes.length >= 2 && partes[1].toLowerCase().indexOf('trabalhado') === 0) meta += ' · Trabalhado em terapia';
+            else if (partes.length >= 2) meta += ' · ' + partes[1];
             return { idx: i, titulo: titulo, meta: meta, alvo: normalizar(titulo + ' ' + kick + ' ' + dev) };
           });
         }
