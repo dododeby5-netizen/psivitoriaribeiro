@@ -18,7 +18,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="light" />
     <link rel="icon" href="data:," />
     <title>Vitória Ribeiro — Psicóloga Online</title>
     <meta name="description" content="Psicoterapia online para mulheres. Um espaço de acolhimento para você se fortalecer, reconhecer seu valor e voltar a ser prioridade. CRP 11/22075." />
@@ -47,28 +47,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         --shadow:0 18px 40px -18px rgba(79,67,104,.28);
         color-scheme:light;
       }
-      @media (prefers-color-scheme: dark){
-        :root{
-          --bg:#171320;
-          --bg-soft:#1E1830;
-          --card:#241C36;
-          --ink:#F0EBF8;
-          --muted:#B3A8C4;
-          --forest:#CDBFEA;
-          --forest-deep:#E4DBF5;
-          --sage:#A3BFA9;
-          --sage-soft:#2A2438;
-          --gold:#C2AEE6;
-          --gold-soft:#2C2342;
-          --line:#372C4E;
-          --cta:#CDBFEA;
-          --cta-ink:#1D1730;
-          --hero-veil:rgba(23,19,32,.45);
-          --shadow:0 18px 40px -18px rgba(0,0,0,.6);
-          color-scheme:dark;
-        }
-      }
-
       html{ scroll-behavior:smooth; }
       body{
         margin:0;
@@ -85,8 +63,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         content:""; position:fixed; inset:0; pointer-events:none; z-index:60; opacity:.05; mix-blend-mode:multiply;
         background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
       }
-      @media (prefers-color-scheme: dark){ body::before{ mix-blend-mode:screen; opacity:.04; } }
-
       h1,h2,h3{ font-family:"Cormorant Garamond", Georgia, serif; font-weight:500; line-height:1.12; margin:0; }
       p{ margin:0; }
       a{ color:inherit; }
@@ -276,11 +252,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       @media (max-width:560px){ .help-grid{ grid-template-columns:1fr; } }
       .help-card{ background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px 24px 24px; display:flex; flex-direction:column; gap:12px; }
       .help-card.featured{ grid-column:1 / -1; background:var(--forest); border-color:var(--forest); color:#F5F0FA; padding:34px 32px 30px; }
-      @media (prefers-color-scheme: dark){ .help-card.featured{ background:#2B2145; } }
       .help-card.featured .num{ color:var(--gold); }
       .help-card.featured h3{ font-size:1.9rem; }
       .help-card.featured p{ color:#E7DEF3; font-size:1.02rem; max-width:46rem; }
-      @media (prefers-color-scheme: dark){ .help-card.featured p{ color:#CFC4E4; } }
+      @media (min-width:1021px){
+        .help-card.featured p{ max-width:64rem; text-wrap:balance; }
+      }
       .help-card.featured a{ color:#D9CCF2; }
       .help-card .tag{ align-self:flex-start; font-size:.7rem; letter-spacing:.18em; text-transform:uppercase; font-weight:500; background:var(--gold-soft); color:var(--forest); border-radius:999px; padding:5px 12px; }
       .help-card .num{ font-family:"Cormorant Garamond", Georgia, serif; font-style:italic; font-size:1.05rem; color:var(--gold); }
@@ -304,7 +281,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       .today{
         background:var(--forest); color:#F5F0FA; border-radius:16px; padding:30px 30px 26px; margin-bottom:24px; position:relative; overflow:hidden;
       }
-      @media (prefers-color-scheme: dark){ .today{ background:#2B2145; } }
       .today .label{ color:var(--gold); }
       .today .label::before{ background:var(--gold); }
       .today blockquote{ margin:16px 0 20px; font-family:"Cormorant Garamond", Georgia, serif; font-size:clamp(1.6rem,3.4vw,2.3rem); line-height:1.25; font-weight:500; }
@@ -343,7 +319,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       .progress-box .ptext b{ color:var(--forest); }
       .bar{ flex:1; height:7px; border-radius:99px; background:var(--sage-soft); overflow:hidden; min-width:70px; }
       .bar i{ display:block; height:100%; width:0%; background:linear-gradient(90deg, var(--sage), var(--forest)); border-radius:99px; transition:width .5s ease; }
-      @media (prefers-color-scheme: dark){ .bar i{ background:linear-gradient(90deg, var(--sage), #DCE9DC); } }
       .chips{ display:flex; flex-wrap:wrap; gap:9px; }
       .chip{
         border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; cursor:pointer;
@@ -565,7 +540,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         align-self:flex-start; font-size:.68rem; letter-spacing:.16em; text-transform:uppercase; font-weight:600;
         background:var(--forest); color:#F5F0FA; border-radius:999px; padding:5px 12px;
       }
-      @media (prefers-color-scheme: dark){ .final-badge{ background:var(--gold); color:#241C36; } }
       .final-note{ font-family:"Cormorant Garamond", Georgia, serif; font-style:italic; font-size:1.08rem; color:var(--forest); line-height:1.45; }
       .tema-info{ max-width:820px; margin:0 auto; text-align:center; padding:40px 26px; border:1px dashed var(--line); border-radius:16px; color:var(--muted); }
       .tema-info[hidden]{ display:none; }
@@ -735,7 +709,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
       /* ---------- cta final / footer ---------- */
       .final{ background:var(--forest); color:#F5F0FA; padding:56px 0; text-align:center; }
-      @media (prefers-color-scheme: dark){ .final{ background:#2B2145; } }
       .final h2{ font-size:clamp(2.1rem,4.6vw,3.2rem); max-width:640px; margin:0 auto 16px; }
       .final h2 em{ color:var(--gold); }
       .final p{ opacity:.85; max-width:480px; margin:0 auto 30px; }
@@ -1138,7 +1111,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </div>
               <button class="tp-close" type="button" id="temasPanelClose" aria-label="Fechar o painel de temas">&times;</button>
             </div>
-            <p class="tp-sub">Os 17 temas principais e os 300 temas para ir a fundo estão no mesmo carrossel. Escolha um pilar e o carrossel vai direto para o primeiro tema dele.</p>
+            <p class="tp-sub">Os 17 temas principais, os 300 temas para ir a fundo e o pilar Tendências estão no mesmo carrossel. Escolha um pilar e o carrossel vai direto para o primeiro tema dele.</p>
             <p class="tp-group">Temas principais</p>
             <div class="tp-chips" id="tpChipsMain" role="group" aria-label="Temas principais do blog"></div>
             <p class="tp-group">Temas para ir a fundo, por pilar</p>
@@ -1327,7 +1300,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </article>
             </div>
             <div class="bc-foot">
-              <div class="bc-dots" id="bcDots"><span class="bc-progress" role="progressbar" aria-label="Progresso entre os 317 temas" aria-valuemin="1" aria-valuemax="317" aria-valuenow="1" id="bcProgress"><i id="bcProgressBar"></i></span></div>
+              <div class="bc-dots" id="bcDots"><span class="bc-progress" role="progressbar" aria-label="Progresso entre os 318 temas" aria-valuemin="1" aria-valuemax="318" aria-valuenow="1" id="bcProgress"><i id="bcProgressBar"></i></span></div>
               <span class="bc-counter" id="bcCounter" role="status" aria-live="polite"></span>
             </div>
           </div>
@@ -2335,7 +2308,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         if (bcProg && idx >= 0) bcProg.setAttribute('aria-valuenow', String(idx + 1));
         if (bcCounter){
           if (busca) bcCounter.textContent = 'Busca em todos os temas';
-          else if (temaAtivo === -1) bcCounter.textContent = 'Todas as 95 perguntas';
+          else if (temaAtivo === -1) bcCounter.textContent = 'Todas as 155 perguntas';
           else if (idx >= 0){
             var tSlide = temaDoSlide(idx);
             var nPerg = tSlide === 'dep' ? TEMAS[9].perguntas.length : (typeof tSlide === 'number' && TEMAS[tSlide] ? TEMAS[tSlide].perguntas.length : (typeof tSlide === 'string' && tSlide.indexOf('deep:') === 0 && window.__deepCount ? window.__deepCount(tSlide) : 0));
@@ -4608,7 +4581,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         if (!track) return;
         /* os 17 cartoes principais passam a contar de 317 */
         Array.prototype.forEach.call(track.querySelectorAll('.bc-slide .bc-kicker'), function(k){
-          k.textContent = k.textContent.replace('de 17', 'de 317');
+          k.textContent = k.textContent.replace('de 17', 'de 318');
         });
         TEMAS200.forEach(function(t, gi){
           var art = document.createElement('article');
@@ -4622,7 +4595,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           media.appendChild(img); art.appendChild(media);
           var body = document.createElement('div'); body.className = 'bc-body';
           var kick = document.createElement('span'); kick.className = 'bc-kicker';
-          kick.textContent = 'Tema ' + (18 + gi) + ' de 317 · Pilar ' + (t.pilarOrdem + 1) + ' · ' + t.pilarNome + ' · ' + t.perguntas.length + ' perguntas';
+          kick.textContent = 'Tema ' + (18 + gi) + ' de 318 · Pilar ' + (t.pilarOrdem + 1) + ' · ' + t.pilarNome + ' · ' + t.perguntas.length + ' perguntas';
           var h = document.createElement('h3'); h.textContent = t.titulo;
           var p = document.createElement('p'); p.textContent = t.dev;
           var ref = document.createElement('div'); ref.className = 'bc-ref'; ref.setAttribute('data-refdeep', t.id);
@@ -4735,9 +4708,98 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </script>
 
     <script>
+      /* ---------- blog: pilar Tendencias ----------
+         Pilar novo, criado em 06/12/2026, que reune os cards nascidos do que
+         esta em alta nas redes. O primeiro tema do pilar e o Spotify Wrapped
+         2026. Ele entra no fim do carrossel, como tema 318 de 318, no mesmo
+         padrao dos temas para ir a fundo: slide com imagem em aquarela, texto
+         curto proprio, 3 perguntas com o Olhar da Psi (a ultima e a mais
+         profunda), Ja refleti salvo no navegador pela mesma chave dos 300
+         temas e convite a terapia com a foto da Vitoria e o botao de
+         WhatsApp, montados por cartaoDeep. Os proximos cards de tendencias
+         entram neste mesmo pilar, com ids tendencias-1, tendencias-2... */
+      (function(){
+        var TEMA_TENDENCIA = {
+          id: 'tendencias-0',
+          pilar: 'tendencias',
+          pilarOrdem: 14,
+          pilarNome: 'Tendências',
+          titulo: 'Spotify Wrapped 2026: o que a sua retrospectiva diz sobre você',
+          img: 'assets/img-329-78eec89479ae.jpg',
+          dev: 'A retrospectiva anual do Spotify, o Wrapped 2026, foi lançada no dia 2 de dezembro e rapidamente virou o assunto das redes, com todo mundo postando minutos ouvidos, artistas mais tocados e rankings do ano. Junto com a diversão, ela costuma despertar uma comparação silenciosa: a sensação de que o ano dos outros rendeu mais, foi mais intenso e mais vivido, e a ansiedade de fechar o ano se sentindo atrás. Nas perguntas a fundo deste tema, você olha para o que os seus números contam, e principalmente para o que eles não contam, para fechar o ano com mais carinho pela sua própria história.',
+          perguntas: [
+            { q: 'Quando você viu a sua retrospectiva, o que sentiu primeiro: alegria pelo ano que viveu ou uma pontada de comparação com o que os outros postaram?',
+              o: 'Revela que a comparação costuma chegar antes da reflexão: a mente olha para o número do outro e transforma esse número em medida do próprio valor, como se minutos ouvidos ou artistas no topo dissessem quem viveu melhor. Perceber essa pontada sem se culpar já muda a sua relação com ela. Na terapia, a gente aprende a olhar para os seus números como parte da sua história, e não como uma nota para o seu ano.' },
+            { q: 'Quais momentos importantes do seu ano não aparecem em nenhum número da retrospectiva, mas foram os que mais te transformaram?',
+              o: 'Revela a distância entre o que pode ser contado e o que foi vivido de verdade: uma conversa difícil, um limite que você finalmente colocou, uma noite em que você cuidou de si mesma. Nada disso entra em ranking, e é justamente aí que mora o seu crescimento. Quando você nomeia esses momentos, o ano deixa de ser medido só pelo que rendeu post e volta a ser medido pelo que ele fez com você, e por você.' },
+            { q: 'Se você pudesse fechar este ano sem se comparar com ninguém, o que você agradeceria a si mesma por ter atravessado, mesmo achando que ficou atrás?',
+              o: 'Revela o ponto mais fundo dessa conversa: a sensação de estar atrás quase sempre nasce de olhar a própria vida com a régua dos outros. Agradecer a si mesma pelo que você atravessou devolve a régua para as suas mãos e reconhece o que só você sabe que custou. Essa é a pergunta para guardar e responder sem pressa. Na terapia, ela costuma abrir o caminho para começar o próximo ano se escolhendo mais, e se cobrando menos.' }
+          ]
+        };
+        if (typeof mapaDeep === 'undefined' || typeof TEMAS200 === 'undefined') return;
+        mapaDeep[TEMA_TENDENCIA.id] = TEMA_TENDENCIA;
+        TEMAS200.push(TEMA_TENDENCIA);
+        var track = document.getElementById('bcTrack');
+        if (!track) return;
+        var art = document.createElement('article');
+        art.className = 'bc-slide';
+        art.setAttribute('data-tema', 'deep:' + TEMA_TENDENCIA.id);
+        art.setAttribute('data-nome', TEMA_TENDENCIA.titulo);
+        var media = document.createElement('div'); media.className = 'bc-media';
+        var img = document.createElement('img');
+        img.src = TEMA_TENDENCIA.img; img.loading = 'lazy';
+        img.alt = 'Ilustração em aquarela de uma mulher jovem de cabelo cacheado castanho e blusa verde olhando o celular junto à janela, com notas musicais e redemoinhos lilás e verdes ao redor, como uma retrospectiva do ano em música';
+        media.appendChild(img); art.appendChild(media);
+        var body = document.createElement('div'); body.className = 'bc-body';
+        var kick = document.createElement('span'); kick.className = 'bc-kicker';
+        kick.textContent = 'Tema 318 de 318 · Pilar 15 · Tendências · ' + TEMA_TENDENCIA.perguntas.length + ' perguntas';
+        var h = document.createElement('h3'); h.textContent = TEMA_TENDENCIA.titulo;
+        var p = document.createElement('p'); p.textContent = TEMA_TENDENCIA.dev;
+        var ref = document.createElement('div'); ref.className = 'bc-ref'; ref.setAttribute('data-refdeep', TEMA_TENDENCIA.id);
+        ref.innerHTML = '<span class="bc-ref-txt"></span><span class="bc-ref-bar"><i></i></span>';
+        var cta = document.createElement('button');
+        cta.type = 'button'; cta.className = 'btn small bc-cta';
+        cta.innerHTML = 'Ir a fundo: ver as perguntas <span class="arr" aria-hidden="true">↓</span>';
+        body.appendChild(kick); body.appendChild(h); body.appendChild(p); body.appendChild(ref); body.appendChild(cta);
+        art.appendChild(body);
+        track.appendChild(art);
+        cta.addEventListener('click', function(){
+          var idx = (typeof indiceDoTema === 'function') ? indiceDoTema('deep:' + TEMA_TENDENCIA.id) : -1;
+          if (idx >= 0 && typeof irParaSlide === 'function') irParaSlide(idx, false);
+          var alvo = document.getElementById('qGrid');
+          if (alvo){
+            var red = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            window.setTimeout(function(){ alvo.scrollIntoView({ behavior: red ? 'auto' : 'smooth', block: 'start' }); }, 80);
+          }
+        });
+        if (typeof bcTrack !== 'undefined' && bcTrack){
+          bcSlides = Array.prototype.slice.call(bcTrack.querySelectorAll('.bc-slide'));
+        }
+        /* painel Temas: o pilar Tendencias entra na lista de pilares, com a
+           contagem dos temas dele, e leva o carrossel ao primeiro tema */
+        var tpDeepBox = document.getElementById('tpChipsDeep');
+        if (tpDeepBox){
+          var bTend = document.createElement('button');
+          bTend.type = 'button'; bTend.className = 'chip tp-chip';
+          bTend.appendChild(document.createTextNode('Tendências '));
+          var cntTend = document.createElement('span'); cntTend.className = 'cnt'; cntTend.textContent = '1';
+          bTend.appendChild(cntTend);
+          bTend.addEventListener('click', function(){
+            var idx = (typeof indiceDoTema === 'function') ? indiceDoTema('deep:' + TEMA_TENDENCIA.id) : -1;
+            if (idx >= 0 && typeof irAoTema === 'function') irAoTema(idx);
+          });
+          tpDeepBox.appendChild(bTend);
+          if (typeof tpChipsDeep !== 'undefined' && tpChipsDeep) tpChipsDeep.push({ el: bTend, pilar: 'tendencias' });
+        }
+        if (window.__atualizarRefsDeep) window.__atualizarRefsDeep();
+        if (typeof render === 'function') render();
+      })();
+    </script>
+
+    <script>
       /* ---------- blog: sugestoes da busca de temas ----------
          Ao digitar no campo de pesquisa, aparece uma lista com os temas dos
-         317 cards (os 17 principais e os 300 para ir a fundo) que combinam
+         318 cards (os 17 principais, os 300 para ir a fundo e o pilar Tendências) que combinam
          com o que foi digitado, combinando pelo titulo do tema, pelo pilar
          e pelo texto do cartao. Tocar ou clicar em um tema da lista limpa a
          busca e leva o carrossel direto para o card dele, com as perguntas
