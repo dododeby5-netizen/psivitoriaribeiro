@@ -1,0 +1,39 @@
+# Vitória Ribeiro, Psicóloga Online
+
+> Vitória Ribeiro (Maria Vitória Ribeiro Moura) é psicóloga clínica, CRP 11/22075, formada em Psicologia pela UNINASSAU, Fortaleza/CE, em dezembro de 2024. Atende exclusivamente online, com Terapia Cognitivo-Comportamental (TCC), para mulheres, com foco em dependência emocional, ansiedade, depressão, autoestima e TDAH. Atua como psicóloga clínica desde agosto de 2024, com mais de 2.000 atendimentos. O site reúne um blog com 317 temas de reflexão, cada um com perguntas e o olhar da Psi, uma seção Artigos com respostas diretas assinadas por ela, além da agenda para marcar a primeira conversa pelo WhatsApp.
+
+## Início
+
+- [Vitória Ribeiro, Psicóloga Online](https://psivitoriaribeiro.vercel.app/): terapia online para mulheres, com dependência emocional, ansiedade e depressão, acolhimento e sigilo.
+- [Blog: temas para ir a fundo](https://psivitoriaribeiro.vercel.app/#perguntas): 317 temas de reflexão, cada um com perguntas e o olhar da Psi.
+- [Artigos](https://psivitoriaribeiro.vercel.app/#artigos): respostas diretas assinadas por Maria Vitória Ribeiro Moura, CRP 11/22075, com fontes.
+- [Política de Privacidade](https://psivitoriaribeiro.vercel.app/privacidade/): quais dados o site coleta, como são usados e os direitos conforme a LGPD.
+
+## Artigos
+
+- [Como recuperar o amor próprio depois de um relacionamento abusivo](https://psivitoriaribeiro.vercel.app/artigos/como-recuperar-o-amor-proprio-depois-de-um-relacionamento-abusivo/): reconstrução depois de um relacionamento abusivo, com segurança e apoio.
+- [Como parar de vigiar as redes sociais dele](https://psivitoriaribeiro.vercel.app/artigos/como-parar-de-vigiar-as-redes-sociais-dele/): o que está por trás da vigilância e como soltar esse hábito.
+- [Ele diz que sou louca e exagerada quando reclamo](https://psivitoriaribeiro.vercel.app/artigos/ele-diz-que-sou-louca-e-exagerada/): quando a reclamação é tratada como defeito, o que isso significa.
+- [Como parar de mendigar atenção de homem](https://psivitoriaribeiro.vercel.app/artigos/como-parar-de-mendigar-atencao-de-homem/): o ciclo de buscar atenção e como sair dele.
+- [Ele some e depois volta, como agir](https://psivitoriaribeiro.vercel.app/artigos/ele-some-e-depois-volta-como-agir/): o ciclo de sumiço e retorno e como agir com clareza.
+- [Como superar a dependência financeira e emocional](https://psivitoriaribeiro.vercel.app/artigos/como-superar-a-dependencia-financeira-e-emocional/): quando as duas dependências se alimentam e por onde começar.
+- [Relacionamento frio e distante tem volta](https://psivitoriaribeiro.vercel.app/artigos/relacionamento-frio-e-distante-tem-volta/): o que esfriou o vínculo e quando ainda há caminho.
+- [Vale a pena lutar por um casamento desgastado](https://psivitoriaribeiro.vercel.app/artigos/vale-a-pena-lutar-por-um-casamento-desgastado/): como decidir com calma se vale lutar pelo casamento.
+- [Por que tenho tanto medo de ser abandonada](https://psivitoriaribeiro.vercel.app/artigos/por-que-tenho-tanto-medo-de-ser-abandonada/): de onde vem o medo de abandono e como construir segurança.
+- [Como colocar limites no casamento sem brigar](https://psivitoriaribeiro.vercel.app/artigos/como-colocar-limites-no-casamento-sem-brigar/): limites com clareza e respeito, sem briga.
+
+## Temas principais
+
+- [Reconhecer a dependência](https://psivitoriaribeiro.vercel.app/tema/reconhecer-a-dependencia/): dependência emocional no relacionamento, com perguntas para refletir e o olhar da Psi.
+- [Ansiedade no relacionamento](https://psivitoriaribeiro.vercel.app/tema/ansiedade-no-relacionamento/): ansiedade no relacionamento, com perguntas para refletir e o olhar da Psi.
+- [Depressão](https://psivitoriaribeiro.vercel.app/tema/depressao/): depressão, com perguntas para refletir e o olhar da Psi.
+- [Autoestima e valor próprio](https://psivitoriaribeiro.vercel.app/tema/autoestima-e-valor-proprio/): autoestima e valor próprio, com perguntas para refletir e o olhar da Psi.
+- [TDAH em mulheres](https://psivitoriaribeiro.vercel.app/tema/tdah-em-mulheres/): TDAH em mulheres, com perguntas para refletir e o olhar da Psi.
+- [Relacionamentos e conflitos afetivos](https://psivitoriaribeiro.vercel.app/tema/relacionamentos-e-conflitos-afetivos/): relacionamentos e conflitos afetivos, com perguntas para refletir e o olhar da Psi.
+
+## Sobre a psicóloga
+
+- [Instagram](https://www.instagram.com/psi.mariavitoriaribeiro): @psi.mariavitoriaribeiro
+- [LinkedIn](https://www.linkedin.com/in/psicologa-vitoria-ribeiro/): Psicóloga Clínica, CRP 11/22075
+- [Doctoralia](https://www.doctoralia.com.br/perfil/vitoria-ribeiro): perfil profissional com áreas tratadas e formação
+- [Mundo Psicólogos](https://br.mundopsicologos.com/procard/maria-vitoria-ribeiro-moura): perfil profissional com especialidades e atendimento online
