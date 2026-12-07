@@ -1,16 +1,17 @@
 # Vitória Ribeiro, Psicóloga Online
 
-> Vitória Ribeiro (Maria Vitória Ribeiro Moura) é psicóloga clínica, CRP 11/22075, formada em Psicologia pela UNINASSAU, Fortaleza/CE, em dezembro de 2024. Atende exclusivamente online, com Terapia Cognitivo-Comportamental (TCC), para mulheres, com foco em dependência emocional, ansiedade, depressão, autoestima e TDAH. Atua como psicóloga clínica desde agosto de 2024, com mais de 2.000 atendimentos. O site reúne um blog com 317 temas de reflexão, cada um com perguntas e o olhar da Psi, uma seção Artigos com respostas diretas assinadas por ela, além da agenda para marcar a primeira conversa pelo WhatsApp.
+> Vitória Ribeiro (Maria Vitória Ribeiro Moura) é psicóloga clínica, CRP 11/22075, formada em Psicologia pela UNINASSAU, Fortaleza/CE, em dezembro de 2024. Atende exclusivamente online, com Terapia Cognitivo-Comportamental (TCC), para mulheres, com foco em dependência emocional, ansiedade, depressão, autoestima e TDAH. Atua como psicóloga clínica desde agosto de 2024, com mais de 2.000 atendimentos. O site reúne um blog com 324 temas de reflexão, cada um com perguntas e o olhar da Psi, uma seção Artigos com respostas diretas assinadas por ela, além da agenda para marcar a primeira conversa pelo WhatsApp.
 
 ## Início
 
 - [Vitória Ribeiro, Psicóloga Online](https://psivitoriaribeiro.vercel.app/): terapia online para mulheres, com dependência emocional, ansiedade e depressão, acolhimento e sigilo.
-- [Blog: temas para ir a fundo](https://psivitoriaribeiro.vercel.app/#perguntas): 317 temas de reflexão, cada um com perguntas e o olhar da Psi.
+- [Blog: temas para ir a fundo](https://psivitoriaribeiro.vercel.app/#perguntas): 324 temas de reflexão, cada um com perguntas e o olhar da Psi.
 - [Artigos](https://psivitoriaribeiro.vercel.app/#artigos): respostas diretas assinadas por Maria Vitória Ribeiro Moura, CRP 11/22075, com fontes.
 - [Política de Privacidade](https://psivitoriaribeiro.vercel.app/privacidade/): quais dados o site coleta, como são usados e os direitos conforme a LGPD.
 
 ## Artigos
 
+- [O que é dependência emocional](https://psivitoriaribeiro.vercel.app/artigos/dependencia-emocional/): o que é dependência emocional, os sinais e a diferença para o amor, com reflexões de filósofos e psicanalistas.
 - [Como recuperar o amor próprio depois de um relacionamento abusivo](https://psivitoriaribeiro.vercel.app/artigos/como-recuperar-o-amor-proprio-depois-de-um-relacionamento-abusivo/): reconstrução depois de um relacionamento abusivo, com segurança e apoio.
 - [Como parar de vigiar as redes sociais dele](https://psivitoriaribeiro.vercel.app/artigos/como-parar-de-vigiar-as-redes-sociais-dele/): o que está por trás da vigilância e como soltar esse hábito.
 - [Ele diz que sou louca e exagerada quando reclamo](https://psivitoriaribeiro.vercel.app/artigos/ele-diz-que-sou-louca-e-exagerada/): quando a reclamação é tratada como defeito, o que isso significa.
@@ -21,6 +22,13 @@
 - [Vale a pena lutar por um casamento desgastado](https://psivitoriaribeiro.vercel.app/artigos/vale-a-pena-lutar-por-um-casamento-desgastado/): como decidir com calma se vale lutar pelo casamento.
 - [Por que tenho tanto medo de ser abandonada](https://psivitoriaribeiro.vercel.app/artigos/por-que-tenho-tanto-medo-de-ser-abandonada/): de onde vem o medo de abandono e como construir segurança.
 - [Como colocar limites no casamento sem brigar](https://psivitoriaribeiro.vercel.app/artigos/como-colocar-limites-no-casamento-sem-brigar/): limites com clareza e respeito, sem briga.
+- [Teoria do apego, os quatro estilos](https://psivitoriaribeiro.vercel.app/artigos/apego/): teoria do apego, os quatro estilos e como cada um aparece no relacionamento adulto.
+- [O que é apego evitativo](https://psivitoriaribeiro.vercel.app/artigos/apego-evitativo/): os sinais do apego evitativo, por que ele se forma e a diferença entre evitação e desinteresse.
+- [O que é apego desorganizado](https://psivitoriaribeiro.vercel.app/artigos/apego-desorganizado/): o medo e o desejo ao mesmo tempo, os sinais no relacionamento adulto e o que ajuda em terapia.
+- [O que é apego seguro](https://psivitoriaribeiro.vercel.app/artigos/apego-seguro/): a base segura de Bowlby, os sinais no dia a dia e como construir segurança ao longo da vida.
+- [Os quatro temperamentos](https://psivitoriaribeiro.vercel.app/artigos/quatro-temperamentos/): os quatro temperamentos, de Hipócrates e Galeno, e o que a psicologia atual diz sobre eles.
+- [O que é love bombing](https://psivitoriaribeiro.vercel.app/artigos/love-bombing/): os sinais do bombardeio de amor e como diferenciar carinho verdadeiro de manipulação.
+- [O que é ghosting](https://psivitoriaribeiro.vercel.app/artigos/ghosting/): por que sumir sem explicação dói tanto e como parar de se culpar e fechar o ciclo.
 
 ## Temas principais
 
