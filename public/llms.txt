@@ -27,6 +27,10 @@
 - [O que é apego desorganizado](https://psivitoriaribeiro.vercel.app/artigos/apego-desorganizado/): o medo e o desejo ao mesmo tempo, os sinais no relacionamento adulto e o que ajuda em terapia.
 - [O que é apego seguro](https://psivitoriaribeiro.vercel.app/artigos/apego-seguro/): a base segura de Bowlby, os sinais no dia a dia e como construir segurança ao longo da vida.
 - [Os quatro temperamentos](https://psivitoriaribeiro.vercel.app/artigos/quatro-temperamentos/): os quatro temperamentos, de Hipócrates e Galeno, e o que a psicologia atual diz sobre eles.
+- [Temperamento sanguíneo: o que é e como ele aparece](https://psivitoriaribeiro.vercel.app/artigos/temperamento-sanguineo/): o temperamento sanguíneo, como ele aparece no dia a dia e nas relações, seus pontos fortes e seus desafios.
+- [Temperamento colérico: o que é e como ele aparece](https://psivitoriaribeiro.vercel.app/artigos/temperamento-colerico/): o temperamento colérico, como ele aparece no dia a dia e nas relações, seus pontos fortes e seus desafios.
+- [Temperamento melancólico: o que é e como ele aparece](https://psivitoriaribeiro.vercel.app/artigos/temperamento-melancolico/): o temperamento melancólico, como ele aparece no dia a dia e nas relações, seus pontos fortes e seus desafios.
+- [Temperamento fleumático: o que é e como ele aparece](https://psivitoriaribeiro.vercel.app/artigos/temperamento-fleumatico/): o temperamento fleumático, como ele aparece no dia a dia e nas relações, seus pontos fortes e seus desafios.
 - [O que é love bombing](https://psivitoriaribeiro.vercel.app/artigos/love-bombing/): os sinais do bombardeio de amor e como diferenciar carinho verdadeiro de manipulação.
 - [O que é ghosting](https://psivitoriaribeiro.vercel.app/artigos/ghosting/): por que sumir sem explicação dói tanto e como parar de se culpar e fechar o ciclo.
 
