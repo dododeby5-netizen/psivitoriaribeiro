@@ -932,7 +932,7 @@ detail.appendChild(ansBox);
 var invite = document.createElement('div'); invite.className = 'invite';
 var invTop = document.createElement('div'); invTop.className = 'invite-top';
 var foto = document.createElement('img');
-foto.className = 'invite-photo'; foto.src = '/assets/vitoria.webp'; foto.loading = 'lazy';
+foto.className = 'invite-photo'; foto.loading = 'lazy'; foto.src = '/assets/vitoria.webp';
 foto.alt = 'Vitória Ribeiro, psicóloga';
 var invTxt = document.createElement('div');
 var invB = document.createElement('b'); invB.textContent = 'Essa pergunta tocou em você?';
@@ -3724,7 +3724,7 @@ detail.appendChild(ansBox);
 var invite = document.createElement('div'); invite.className = 'invite';
 var invTop = document.createElement('div'); invTop.className = 'invite-top';
 var foto = document.createElement('img');
-foto.className = 'invite-photo'; foto.src = '/assets/vitoria.webp'; foto.loading = 'lazy'; foto.alt = 'Vitória Ribeiro, psicóloga';
+foto.className = 'invite-photo'; foto.loading = 'lazy'; foto.src = '/assets/vitoria.webp'; foto.alt = 'Vitória Ribeiro, psicóloga';
 var invTxt = document.createElement('div');
 var invB = document.createElement('b'); invB.textContent = 'Essa pergunta tocou em você?';
 var invS = document.createElement('span'); invS.textContent = 'Na terapia, a gente olha para isso juntas, com calma e sem julgamentos. Sou a Vitória Ribeiro, psicóloga · CRP 11/22075.';
@@ -3789,7 +3789,7 @@ art.setAttribute('data-tema', 'deep:' + t.id);
 art.setAttribute('data-nome', t.titulo);
 var media = document.createElement('div'); media.className = 'bc-media';
 var img = document.createElement('img');
-img.src = t.img; img.loading = 'lazy'; img.decoding = 'async';
+img.loading = 'lazy'; img.decoding = 'async'; img.src = t.img;
 img.alt = 'Ilustração em aquarela em tons de lilás e verde para o tema ' + t.titulo;
 media.appendChild(img); art.appendChild(media);
 var body = document.createElement('div'); body.className = 'bc-body';
@@ -3953,7 +3953,7 @@ art.setAttribute('data-tema', 'deep:' + TEMA_TENDENCIA.id);
 art.setAttribute('data-nome', TEMA_TENDENCIA.titulo);
 var media = document.createElement('div'); media.className = 'bc-media';
 var img = document.createElement('img');
-img.src = TEMA_TENDENCIA.img; img.loading = 'lazy'; img.decoding = 'async';
+img.loading = 'lazy'; img.decoding = 'async'; img.src = TEMA_TENDENCIA.img;
 img.alt = 'Ilustração em aquarela de uma mulher jovem de cabelo cacheado castanho e blusa verde olhando o celular junto à janela, com notas musicais e redemoinhos lilás e verdes ao redor, como uma retrospectiva do ano em música';
 media.appendChild(img); art.appendChild(media);
 var body = document.createElement('div'); body.className = 'bc-body';
@@ -4120,8 +4120,11 @@ a.href = '/tema/' + (slugs[idx] || '');
 a.setAttribute('aria-label', 'Ver o tema ' + nome + ', ' + nPerg + ' perguntas');
 var media = document.createElement('span'); media.className = 'nf-card-media';
 var img = document.createElement('img');
-img.src = imgSlide ? imgSlide.getAttribute('src') : ''; if (imgSlide && imgSlide.getAttribute('srcset')) { img.srcset = imgSlide.getAttribute('srcset'); img.sizes = imgSlide.getAttribute('sizes') || ''; }
-img.alt = ''; img.setAttribute('aria-hidden', 'true'); img.loading = 'lazy'; img.decoding = 'async';
+img.loading = opcoes.eager ? 'eager' : 'lazy'; img.decoding = 'async';
+try { img.fetchPriority = opcoes.eager ? 'low' : 'auto'; } catch(e){}
+img.alt = ''; img.setAttribute('aria-hidden', 'true');
+if (imgSlide && imgSlide.getAttribute('srcset')) { img.srcset = imgSlide.getAttribute('srcset'); img.sizes = imgSlide.getAttribute('sizes') || ''; }
+img.src = imgSlide ? imgSlide.getAttribute('src') : '';
 media.appendChild(img);
 if (opcoes.badge){
 var badge = document.createElement('span');
@@ -4179,11 +4182,12 @@ txt.appendChild(p);
 head.appendChild(txt);
 var nav = document.createElement('div'); nav.className = 'nf-row-nav';
 var track = document.createElement('div'); track.className = 'nf-track';
-slides.forEach(function(idx){
+slides.forEach(function(idx, pos){
 track.appendChild(cartao(idx, {
 badge: valorDoSlide(idx) === 'deep:tendencias-0' ? 'Tendência' : null,
 badgeSage: true,
-metaCategoria: !!opcoes.metaCategoria
+metaCategoria: !!opcoes.metaCategoria,
+eager: pos < 4
 }));
 });
 if (!opcoes.semVerTodos && slides.length > 6){
@@ -5538,7 +5542,7 @@ card.className = 'artigo-card-item';
 var media = document.createElement('div');
 media.className = 'ac-media';
 var img = document.createElement('img');
-img.src = art.imagem; img.alt = art.titulo; img.loading = 'lazy'; img.decoding = 'async';
+img.loading = 'lazy'; img.decoding = 'async'; img.alt = art.titulo; img.src = art.imagem;
 media.appendChild(img);
 var body = document.createElement('div');
 body.className = 'ac-body';
@@ -6747,10 +6751,8 @@ if (arrastou){ e.preventDefault(); e.stopPropagation(); arrastou = false; }
 reiniciar();
 })();</script>
 <script>(function(){
-/* imagens: antecipacao vertical e horizontal nas fileiras do blog,
-   nova tentativa em erro e reserva, para nenhum card aparecer
-   quebrado enquanto baixa */
-function ativar(i){ if(i && i.loading==='lazy'){ i.loading='eager'; try{i.fetchPriority='auto';}catch(e){} } }
+/* imagens: erro ganha nova tentativa e reserva; o carregamento
+   em si e nativo (eager nos primeiros cards, lazy no resto) */
 document.addEventListener('error',function(e){
 var i=e.target;
 if(!i || i.tagName!=='IMG') return;
@@ -6758,29 +6760,4 @@ if(!i.dataset.retry){ i.dataset.retry='1'; var s=i.getAttribute('src')||'';
 if(s && s.indexOf('/assets/')===0){ i.src=s+(s.indexOf('?')>-1?'&':'?')+'r=1'; return; } }
 if(!i.dataset.fallback){ i.dataset.fallback='1'; i.removeAttribute('srcset'); i.src='/assets/blog-dependencia.webp'; }
 },true);
-if(!('IntersectionObserver' in window)) return;
-var io=new IntersectionObserver(function(es){es.forEach(function(e){
-if(e.isIntersecting){ ativar(e.target); io.unobserve(e.target); }});},{rootMargin:'700px 0px'});
-function anteciparFileira(track){
-if(!track) return;
-var limite=track.scrollLeft+track.clientWidth+1600;
-Array.prototype.forEach.call(track.querySelectorAll('.nf-card'),function(c){
-if(c.offsetLeft<limite){ ativar(c.querySelector('img')); }});
-}
-var ioRow=new IntersectionObserver(function(es){es.forEach(function(e){
-if(e.isIntersecting){ anteciparFileira(e.target.querySelector('.nf-track')); ioRow.unobserve(e.target); }});},{rootMargin:'700px 0px'});
-function watch(n){
-if(!n.querySelectorAll) return;
-Array.prototype.forEach.call(n.querySelectorAll('img[loading="lazy"]'),function(i){ io.observe(i); });
-Array.prototype.forEach.call(n.querySelectorAll('.nf-row'),function(r){ ioRow.observe(r); });
-if(n.classList && n.classList.contains('nf-row')) ioRow.observe(n);
-}
-watch(document);
-document.addEventListener('scroll',function(e){
-var t=e.target;
-if(t && t.classList && t.classList.contains('nf-track')) anteciparFileira(t);
-},true);
-new MutationObserver(function(ms){ms.forEach(function(m){
-Array.prototype.forEach.call(m.addedNodes,function(n){ if(n.nodeType===1) watch(n); });});})
-.observe(document.body,{childList:true,subtree:true});
 })();</script></body></html>
