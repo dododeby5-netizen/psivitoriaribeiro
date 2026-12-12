@@ -30,12 +30,12 @@ if (caminho.charAt(caminho.length - 1) !== '/') caminho += '/';
 window.__baseDoSite = caminho;
 window.__resolverAsset = function(p){
 p = String(p || '');
-return p.indexOf('/assets/') === 0 ? caminho + p : p;
+return p.indexOf('/assets/') === 0 ? caminho + p.slice(1) : p;
 };
 function corrigirImagem(img){
 if (!img || img.tagName !== 'IMG') return;
 var src = img.getAttribute('src') || '';
-if (src.indexOf('/assets/') === 0) img.setAttribute('src', caminho + src);
+if (src.indexOf('/assets/') === 0){ var resolvido = caminho + src.slice(1); if (resolvido !== src) img.setAttribute('src', resolvido); }
 }
 function corrigirArvore(no){
 if (!no || no.nodeType !== 1) return;
