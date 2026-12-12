@@ -66,6 +66,7 @@
     </script>
     <link rel="icon" type="image/png" href="/assets/logo-flor-de-lotus-512.png" />
     <link rel="apple-touch-icon" href="/assets/logo-flor-de-lotus-512.png" />
+    <link rel="preload" as="image" href="/assets/vitoria.webp" fetchpriority="high" />
     <title>Vitória Ribeiro — Psicóloga Online para Mulheres | TCC</title>
     <meta name="description" content="Terapia online para mulheres com dependência emocional, ansiedade e depressão. Acolhimento e sigilo, com a psicóloga Vitória Ribeiro, CRP 11/22075." />
     <meta name="google-site-verification" content="rJORBRLKivmjn2BCurrau6UIQAAYxVk_XidPfIkBz4E" />
@@ -292,7 +293,7 @@
         border-radius:999px 999px 18px 18px; overflow:hidden; border:1px solid var(--line);
         box-shadow:var(--shadow); aspect-ratio:4/4.6; background:var(--bg-soft); flex:none;
       }
-      .arch img{ width:100%; height:100%; object-fit:cover; }
+      .arch img{ width:100%; height:100%; object-fit:cover; opacity:1; }
       .hero-photo::before{
         content:""; position:absolute; inset:auto -26px -26px auto; width:150px; height:150px; border-radius:50%;
         border:1px solid var(--gold); opacity:.5; z-index:-0; pointer-events:none;
@@ -1405,7 +1406,7 @@
           </div>
           <div class="hero-photo">
             <div class="arch">
-              <img src="/assets/vitoria.webp" alt="Vitória Ribeiro, psicóloga, sorrindo para a câmera" style="object-position:center 20%" fetchpriority="high" />
+              <img src="/assets/vitoria.webp" alt="Vitória Ribeiro, psicóloga, sorrindo para a câmera" style="object-position:center 20%" width="800" height="1067" loading="eager" decoding="async" fetchpriority="high" />
             </div>
             <div class="photo-note">
               <b>Psi. Vitória Ribeiro</b>
@@ -1518,30 +1519,30 @@
             <div class="prog-carousel-wrap" id="pcWrap">
               <div class="prog-photo pc-frame" id="pcFrame">
                 <a class="pc-slide is-on" href="#perguntas" data-blog data-rotulo="Foto do programa de reflexão" aria-label="Ir para o blog com todas as perguntas">
-                  <img src="/assets/programa-dependencia.webp" alt="Arte de Vitória Ribeiro para o programa de reflexão: “Quantas das suas decisões de hoje foram tomadas pensando na reação de outra pessoa? Você merece ser prioridade. Conheça meu blog”, Psicóloga Vitória Ribeiro, CRP 11/22075" />
+                  <img decoding="async" loading="eager" src="/assets/programa-dependencia.webp" alt="Arte de Vitória Ribeiro para o programa de reflexão: “Quantas das suas decisões de hoje foram tomadas pensando na reação de outra pessoa? Você merece ser prioridade. Conheça meu blog”, Psicóloga Vitória Ribeiro, CRP 11/22075" />
                 </a>
                 <a class="pc-slide" href="#perguntas" data-tema="1" data-rotulo="Ansiedade no relacionamento" aria-label="Ver no blog o tema Ansiedade no relacionamento" tabindex="-1">
-                  <img src="/assets/blog-ansiedade.webp" alt="Ilustração em aquarela de uma mulher junto à janela olhando o celular, com redemoinhos lilás de pensamentos ao redor da cabeça" loading="lazy" decoding="async" />
+                  <img src="/assets/blog-ansiedade.webp" alt="Ilustração em aquarela de uma mulher junto à janela olhando o celular, com redemoinhos lilás de pensamentos ao redor da cabeça" loading="eager" decoding="async" />
                   <span class="pc-cap"><span class="pc-cap-t">Ansiedade no relacionamento</span><span class="pc-cap-h">Toque para ver no blog</span></span>
                 </a>
                 <a class="pc-slide" href="#perguntas" data-tema="deep:8-4" data-rotulo="Ghosting" aria-label="Ver no blog o tema Ghosting" tabindex="-1">
-                  <img src="/assets/tema-192-nova.webp" alt="Ilustração em aquarela de uma mulher bem jovem de blusa lilás olhando o celular sem resposta, com uma cadeira vazia ao lado, num jardim com flores lilases" loading="lazy" decoding="async" />
+                  <img src="/assets/tema-192-nova.webp" alt="Ilustração em aquarela de uma mulher bem jovem de blusa lilás olhando o celular sem resposta, com uma cadeira vazia ao lado, num jardim com flores lilases" loading="eager" decoding="async" />
                   <span class="pc-cap"><span class="pc-cap-t">Como superar um ghosting sem perder a cabeça</span><span class="pc-cap-h">Toque para ver no blog</span></span>
                 </a>
                 <a class="pc-slide" href="#perguntas" data-tema="deep:8-2" data-rotulo="Love bombing" aria-label="Ver no blog o tema Love bombing" tabindex="-1">
-                  <img src="/assets/tema-190-love-bombing.webp" alt="Ilustração em aquarela de uma mulher jovem segurando um coração rosa em formato de bomba, com pavio aceso, cercada por lavanda lilás" loading="lazy" decoding="async" />
+                  <img src="/assets/tema-190-love-bombing.webp" alt="Ilustração em aquarela de uma mulher jovem segurando um coração rosa em formato de bomba, com pavio aceso, cercada por lavanda lilás" loading="eager" decoding="async" />
                   <span class="pc-cap"><span class="pc-cap-t">O que é love bombing e como identificar rápido</span><span class="pc-cap-h">Toque para ver no blog</span></span>
                 </a>
                 <a class="pc-slide" href="#perguntas" data-tema="0" data-rotulo="Dependência emocional" aria-label="Ver no blog o tema Dependência emocional" tabindex="-1">
-                  <img src="/assets/blog-dependencia.webp" alt="Ilustração em aquarela de uma mulher olhando o celular com um fio lilás em forma de coração enrolado nas mãos" loading="lazy" decoding="async" />
+                  <img src="/assets/blog-dependencia.webp" alt="Ilustração em aquarela de uma mulher olhando o celular com um fio lilás em forma de coração enrolado nas mãos" loading="eager" decoding="async" />
                   <span class="pc-cap"><span class="pc-cap-t">Reconhecer a dependência</span><span class="pc-cap-h">Toque para ver no blog</span></span>
                 </a>
                 <a class="pc-slide" href="#perguntas" data-tema="deep:8-17" data-rotulo="Apego evitativo" aria-label="Ver no blog o tema O que significa apego evitativo em quem você gosta" tabindex="-1">
-                  <img src="/assets/tema-204-nova.webp" alt="Ilustração em aquarela de uma mulher de roupa lilás sentada em uma poltrona em um jardim, olhando para o lado, com um portão entreaberto e um coração lilás ao fundo" loading="lazy" decoding="async" />
+                  <img src="/assets/tema-204-nova.webp" alt="Ilustração em aquarela de uma mulher de roupa lilás sentada em uma poltrona em um jardim, olhando para o lado, com um portão entreaberto e um coração lilás ao fundo" loading="eager" decoding="async" />
                   <span class="pc-cap"><span class="pc-cap-t">O que significa apego evitativo em quem você gosta</span><span class="pc-cap-h">Toque para ver no blog</span></span>
                 </a>
                 <a class="pc-slide" href="#perguntas" data-tema="10" data-rotulo="Relacionamentos e conflitos afetivos" aria-label="Ver no blog o tema Relacionamentos e conflitos afetivos" tabindex="-1">
-                  <img src="/assets/blog-relacionamentos.webp" alt="Ilustração em aquarela de uma mulher e seu parceiro no sofá verde desenrolando juntos um fio lilás em forma de coração, com duas xícaras na mesa" loading="lazy" decoding="async" />
+                  <img src="/assets/blog-relacionamentos.webp" alt="Ilustração em aquarela de uma mulher e seu parceiro no sofá verde desenrolando juntos um fio lilás em forma de coração, com duas xícaras na mesa" loading="eager" decoding="async" />
                   <span class="pc-cap"><span class="pc-cap-t">Relacionamentos e conflitos afetivos</span><span class="pc-cap-h">Toque para ver no blog</span></span>
                 </a>
                 <a class="pc-slide" href="#perguntas" data-tema="4" data-rotulo="Autoestima e autoconhecimento" aria-label="Ver no blog o tema Autoestima e autoconhecimento" tabindex="-1">
@@ -1574,7 +1575,7 @@
           </div>
           <div>
             <div class="about-photo">
-              <img src="/assets/vitoria-sobre.webp" alt="Vitória Ribeiro, psicóloga, de blusa bege, com a mão no rosto, em frente a uma estante com livros e planta" />
+              <img decoding="async" loading="lazy" src="/assets/vitoria-sobre.webp" alt="Vitória Ribeiro, psicóloga, de blusa bege, com a mão no rosto, em frente a uma estante com livros e planta" />
             </div>
             <div class="about-facts">
               <div class="fact"><b>Psicóloga clínica</b><span>Abordagem TCC · CRP 11/22075</span></div>
@@ -1721,7 +1722,7 @@
           <!-- CATALOGO DO BLOG: destaque, categorias e fileiras de cards -->
           <div id="nfCatalog">
             <div class="nf-hero">
-              <img class="nf-hero-img" src="/assets/blog-dependencia.webp" alt="" loading="eager" decoding="async" />
+              <img class="nf-hero-img" src="/assets/blog-dependencia.webp" alt="" loading="lazy" decoding="async" />
               <div class="nf-hero-in">
                 <span class="label">Blog · O olhar da Psi</span>
                 <h1>O que você está <em>sentindo</em> hoje?</h1>
@@ -1765,7 +1766,7 @@
             </div>
             <div class="bc-track" id="bcTrack">
               <article class="bc-slide" data-tema="1" data-nome="Ansiedade no relacionamento">
-                <div class="bc-media"><img src="/assets/blog-ansiedade.webp" alt="Ilustração em aquarela de uma mulher junto à janela olhando o celular, com redemoinhos lilás de pensamentos ao redor da cabeça" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-ansiedade.webp" alt="Ilustração em aquarela de uma mulher junto à janela olhando o celular, com redemoinhos lilás de pensamentos ao redor da cabeça" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 11 perguntas</span>
                   <h3>Ansiedade no relacionamento</h3>
@@ -1775,7 +1776,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="dep" data-nome="Depressão">
-                <div class="bc-media"><img src="/assets/blog-depressao.webp" alt="Ilustração em aquarela de uma mulher descansando no sofá sob uma manta verde, ao lado de uma janela com a luz suave da manhã" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-depressao.webp" alt="Ilustração em aquarela de uma mulher descansando no sofá sob uma manta verde, ao lado de uma janela com a luz suave da manhã" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 9 perguntas</span>
                   <h3>Depressão</h3>
@@ -1785,7 +1786,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="0" data-nome="Reconhecer a dependência">
-                <div class="bc-media"><img src="/assets/blog-dependencia.webp" alt="Ilustração em aquarela de uma mulher olhando o celular com um fio lilás em forma de coração enrolado nas mãos" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-dependencia.webp" alt="Ilustração em aquarela de uma mulher olhando o celular com um fio lilás em forma de coração enrolado nas mãos" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 10 perguntas</span>
                   <h3>Reconhecer a dependência</h3>
@@ -1795,7 +1796,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="2" data-nome="Medo de ficar sozinha">
-                <div class="bc-media"><img src="/assets/blog-medo.webp" alt="Ilustração em aquarela de uma mulher enrolada em uma manta lilás no sofá, olhando a noite pela janela, com a lua crescente no céu roxo" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-medo.webp" alt="Ilustração em aquarela de uma mulher enrolada em uma manta lilás no sofá, olhando a noite pela janela, com a lua crescente no céu roxo" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 9 perguntas</span>
                   <h3>Medo de ficar sozinha</h3>
@@ -1805,7 +1806,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="3" data-nome="Limites e o medo de dizer não">
-                <div class="bc-media"><img src="/assets/blog-limites.webp" alt="Ilustração em aquarela de uma mulher de vestido lilás junto a um portão de jardim florido, com a mão levantada em um gesto calmo de limite" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-limites.webp" alt="Ilustração em aquarela de uma mulher de vestido lilás junto a um portão de jardim florido, com a mão levantada em um gesto calmo de limite" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 10 perguntas</span>
                   <h3>Limites e o medo de dizer não</h3>
@@ -1815,7 +1816,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="4" data-nome="Autoestima e valor próprio">
-                <div class="bc-media"><img src="/assets/blog-autoestima.webp" alt="Ilustração em aquarela de uma mulher sorrindo com carinho para o próprio reflexo em um espelho oval, com flores lilás ao lado" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-autoestima.webp" alt="Ilustração em aquarela de uma mulher sorrindo com carinho para o próprio reflexo em um espelho oval, com flores lilás ao lado" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 10 perguntas</span>
                   <h3>Autoestima e valor próprio</h3>
@@ -1825,7 +1826,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="5" data-nome="Busca por aprovação">
-                <div class="bc-media"><img src="/assets/blog-aprovacao.webp" alt="Ilustração em aquarela de uma mulher de blusa lilás com as mãos juntas, olhando para corações e sinais de aprovação em redemoinhos lilás ao redor" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-aprovacao.webp" alt="Ilustração em aquarela de uma mulher de blusa lilás com as mãos juntas, olhando para corações e sinais de aprovação em redemoinhos lilás ao redor" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 9 perguntas</span>
                   <h3>Busca por aprovação</h3>
@@ -1835,7 +1836,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="6" data-nome="Ciúme e insegurança">
-                <div class="bc-media"><img src="/assets/blog-ciume.webp" alt="Ilustração em aquarela de uma mulher em uma mesa de café olhando o celular com expressão preocupada, cercada por redemoinhos lilás" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-ciume.webp" alt="Ilustração em aquarela de uma mulher em uma mesa de café olhando o celular com expressão preocupada, cercada por redemoinhos lilás" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 9 perguntas</span>
                   <h3>Ciúme e insegurança</h3>
@@ -1845,7 +1846,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="7" data-nome="Comunicação sem medo">
-                <div class="bc-media"><img src="/assets/blog-comunicacao.webp" alt="Ilustração em aquarela de uma mulher de blusa verde conversando com calma à mesa, com balões de fala lilás com corações entre ela e o parceiro" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-comunicacao.webp" alt="Ilustração em aquarela de uma mulher de blusa verde conversando com calma à mesa, com balões de fala lilás com corações entre ela e o parceiro" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 9 perguntas</span>
                   <h3>Comunicação sem medo</h3>
@@ -1855,7 +1856,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="8" data-nome="Encerrar ciclos e o término">
-                <div class="bc-media"><img src="/assets/blog-encerrar.webp" alt="Ilustração em aquarela de uma mulher de vestido lilás fechando uma porta de madeira e olhando para um jardim florido de lilás ao pôr do sol, com uma borboleta" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-encerrar.webp" alt="Ilustração em aquarela de uma mulher de vestido lilás fechando uma porta de madeira e olhando para um jardim florido de lilás ao pôr do sol, com uma borboleta" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 9 perguntas</span>
                   <h3>Encerrar ciclos e o término</h3>
@@ -1865,7 +1866,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="9" data-nome="Escolher a si mesma">
-                <div class="bc-media"><img src="/assets/blog-escolher-si.webp" alt="Ilustração em aquarela de uma mulher em um jardim florido de lilás ao amanhecer, segurando uma xícara, com expressão calma e confiante" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-escolher-si.webp" alt="Ilustração em aquarela de uma mulher em um jardim florido de lilás ao amanhecer, segurando uma xícara, com expressão calma e confiante" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 9 perguntas</span>
                   <h3>Escolher a si mesma</h3>
@@ -1875,7 +1876,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="10" data-nome="Relacionamentos e conflitos afetivos">
-                <div class="bc-media"><img src="/assets/blog-relacionamentos.webp" alt="Ilustração em aquarela de uma mulher e seu parceiro no sofá verde desenrolando juntos um fio lilás em forma de coração, com duas xícaras na mesa" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-relacionamentos.webp" alt="Ilustração em aquarela de uma mulher e seu parceiro no sofá verde desenrolando juntos um fio lilás em forma de coração, com duas xícaras na mesa" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 10 perguntas</span>
                   <h3>Relacionamentos e conflitos afetivos</h3>
@@ -1885,7 +1886,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="11" data-nome="TDAH em mulheres">
-                <div class="bc-media"><img src="/assets/blog-tdah.webp" alt="Ilustração em aquarela de uma mulher à mesa com notebook, relógio e muitos papéis coloridos, com redemoinhos lilás de pensamentos ao redor da cabeça" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-tdah.webp" alt="Ilustração em aquarela de uma mulher à mesa com notebook, relógio e muitos papéis coloridos, com redemoinhos lilás de pensamentos ao redor da cabeça" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 10 perguntas</span>
                   <h3>TDAH em mulheres</h3>
@@ -1895,7 +1896,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="12" data-nome="Burnout e esgotamento emocional">
-                <div class="bc-media"><img src="/assets/blog-burnout.webp" alt="Ilustração em aquarela de uma mulher descansando no sofá verde sob uma manta lilás, com vela acesa e lua crescente na janela" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-burnout.webp" alt="Ilustração em aquarela de uma mulher descansando no sofá verde sob uma manta lilás, com vela acesa e lua crescente na janela" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 10 perguntas</span>
                   <h3>Burnout e esgotamento emocional</h3>
@@ -1905,7 +1906,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="13" data-nome="Insônia e qualidade do sono">
-                <div class="bc-media"><img src="/assets/blog-insonia.webp" alt="Ilustração em aquarela de uma mulher acordada na cama sob coberta lilás, olhando a lua crescente pela janela, com chá de camomila na mesinha" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-insonia.webp" alt="Ilustração em aquarela de uma mulher acordada na cama sob coberta lilás, olhando a lua crescente pela janela, com chá de camomila na mesinha" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 10 perguntas</span>
                   <h3>Insônia e qualidade do sono</h3>
@@ -1915,7 +1916,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="14" data-nome="Luto e recomeços">
-                <div class="bc-media"><img src="/assets/blog-luto.webp" alt="Ilustração em aquarela de uma mulher de vestido lilás caminhando por um caminho no campo ao nascer do sol, segurando uma pequena flor lilás" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-luto.webp" alt="Ilustração em aquarela de uma mulher de vestido lilás caminhando por um caminho no campo ao nascer do sol, segurando uma pequena flor lilás" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 10 perguntas</span>
                   <h3>Luto e recomeços</h3>
@@ -1925,7 +1926,7 @@
                 </div>
               </article>
               <article class="bc-slide" data-tema="15" data-nome="Sexualidade, menopausa e mudanças do corpo">
-                <div class="bc-media"><img src="/assets/blog-sexualidade.webp" alt="Ilustração em aquarela de uma mulher madura de blusa verde sorrindo em um jardim, tocando com carinho uma flor lilás, com borboletas ao redor" loading="lazy" decoding="async" /></div>
+                <div class="bc-media"><img src="/assets/blog-sexualidade.webp" alt="Ilustração em aquarela de uma mulher madura de blusa verde sorrindo em um jardim, tocando com carinho uma flor lilás, com borboletas ao redor" loading="eager" decoding="async" /></div>
                 <div class="bc-body">
                   <span class="bc-kicker">Tema principal · 10 perguntas</span>
                   <h3>Sexualidade, menopausa e mudanças do corpo</h3>
@@ -2028,7 +2029,7 @@
           <div class="artigos-viewport" id="artigosViewport">
           <div class="artigos-grid" id="artigosGrid">
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/blog-dependencia.webp" alt="O que é dependência emocional" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/blog-dependencia.webp" alt="O que é dependência emocional" loading="lazy"></div>
               <div class="ac-body">
                 <h2>O que é dependência emocional</h2>
                 <p>Dependência emocional é quando o bem-estar passa a girar em torno de uma relação. Entenda os sinais e a diferença para o amor, com reflexões de filósofos e psicanalistas.</p>
@@ -2036,7 +2037,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/tema-39-nova.webp" alt="Como recuperar o amor próprio depois de um relacionamento abusivo" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/tema-39-nova.webp" alt="Como recuperar o amor próprio depois de um relacionamento abusivo" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Como recuperar o amor próprio depois de um relacionamento abusivo</h2>
                 <p>Recuperar o amor próprio depois de um relacionamento abusivo é um processo possível. Entenda o que aconteceu e por onde começar a reconstrução, com segurança.</p>
@@ -2044,7 +2045,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/tema-41-nova.webp" alt="Como parar de vigiar as redes sociais dele" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/tema-41-nova.webp" alt="Como parar de vigiar as redes sociais dele" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Como parar de vigiar as redes sociais dele</h2>
                 <p>Vigiar as redes sociais dele alivia por minutos e alimenta a ansiedade depois. Entenda o ciclo da checagem e aprenda passos práticos para parar.</p>
@@ -2052,7 +2053,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/tema-43-nova.webp" alt="Ele diz que sou louca e exagerada quando reclamo" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/tema-43-nova.webp" alt="Ele diz que sou louca e exagerada quando reclamo" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Ele diz que sou louca e exagerada quando reclamo</h2>
                 <p>Quando ele diz que você é louca e exagerada a cada reclamação, isso pode ser gaslighting. Entenda o que é, como identificar e como recuperar sua confiança.</p>
@@ -2060,7 +2061,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/tema-32-nova.webp" alt="Como parar de mendigar atenção de homem" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/tema-32-nova.webp" alt="Como parar de mendigar atenção de homem" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Como parar de mendigar atenção de homem</h2>
                 <p>Mendigar atenção cansa e machuca. Entenda por que isso acontece, o que está por trás desse padrão e como começar a sair dele com passos práticos.</p>
@@ -2068,7 +2069,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/tema-33-nova.webp" alt="Ele some e depois volta, como agir" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/tema-33-nova.webp" alt="Ele some e depois volta, como agir" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Ele some e depois volta, como agir</h2>
                 <p>Ele some, volta como se nada tivesse acontecido e o ciclo recomeça. Entenda o que está por trás desse vai e vem e como agir sem se perder no meio.</p>
@@ -2076,7 +2077,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/tema-52-nova.webp" alt="Como superar a dependência financeira e emocional" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/tema-52-nova.webp" alt="Como superar a dependência financeira e emocional" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Como superar a dependência financeira e emocional</h2>
                 <p>Dependência financeira e emocional costumam andar juntas e se reforçam. Entenda como elas se ligam e como construir autonomia passo a passo.</p>
@@ -2084,7 +2085,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/tema-38-nova.webp" alt="Relacionamento frio e distante tem volta" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/tema-38-nova.webp" alt="Relacionamento frio e distante tem volta" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Relacionamento frio e distante tem volta</h2>
                 <p>Relacionamento frio e distante tem volta? Entenda o que esfriou, os sinais de afastamento e os primeiros passos para reconectar o casal com calma.</p>
@@ -2092,7 +2093,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/tema-45-nova.webp" alt="Vale a pena lutar por um casamento desgastado" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/tema-45-nova.webp" alt="Vale a pena lutar por um casamento desgastado" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Vale a pena lutar por um casamento desgastado</h2>
                 <p>Vale a pena lutar por um casamento desgastado? Veja os sinais de que ainda há vínculo, quando insistir faz mal e como decidir com calma e clareza.</p>
@@ -2100,7 +2101,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/tema-42-nova.webp" alt="Por que tenho tanto medo de ser abandonada" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/tema-42-nova.webp" alt="Por que tenho tanto medo de ser abandonada" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Por que tenho tanto medo de ser abandonada</h2>
                 <p>Por que tenho tanto medo de ser abandonada? Entenda o apego ansioso, de onde vem esse medo e como construir mais segurança nas relações.</p>
@@ -2108,7 +2109,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/tema-37-nova.webp" alt="Como colocar limites no casamento sem brigar" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/tema-37-nova.webp" alt="Como colocar limites no casamento sem brigar" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Como colocar limites no casamento sem brigar</h2>
                 <p>Como colocar limites no casamento sem brigar? Aprenda a falar com clareza e respeito, sem acusações, e a sustentar combinados no dia a dia.</p>
@@ -2116,7 +2117,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/tema-42-nova.webp" alt="Teoria do apego, os quatro estilos" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/tema-42-nova.webp" alt="Teoria do apego, os quatro estilos" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Teoria do apego, os quatro estilos</h2>
                 <p>Teoria do apego, os quatro estilos: entenda Bowlby e Ainsworth, as dimensões de ansiedade e evitação, e como cada estilo aparece no relacionamento adulto.</p>
@@ -2124,7 +2125,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/tema-204-nova.webp" alt="O que é apego evitativo" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/tema-204-nova.webp" alt="O que é apego evitativo" loading="lazy"></div>
               <div class="ac-body">
                 <h2>O que é apego evitativo</h2>
                 <p>O que é apego evitativo? Entenda os sinais, por que ele se forma, como é por dentro e para quem está do lado, e a diferença entre evitação e desinteresse.</p>
@@ -2132,7 +2133,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/card-apego-desorganizado.webp" alt="O que é apego desorganizado" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/card-apego-desorganizado.webp" alt="O que é apego desorganizado" loading="lazy"></div>
               <div class="ac-body">
                 <h2>O que é apego desorganizado</h2>
                 <p>O que é apego desorganizado? Entenda o medo e o desejo ao mesmo tempo, os sinais no relacionamento adulto e o que ajuda em terapia.</p>
@@ -2140,7 +2141,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/card-apego-seguro.webp" alt="O que é apego seguro" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/card-apego-seguro.webp" alt="O que é apego seguro" loading="lazy"></div>
               <div class="ac-body">
                 <h2>O que é apego seguro</h2>
                 <p>O que é apego seguro? Entenda a base segura de Bowlby, os sinais no dia a dia e como é possível construir segurança ao longo da vida.</p>
@@ -2148,7 +2149,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/card-temperamento-sanguineo.webp" alt="Os quatro temperamentos" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/card-temperamento-sanguineo.webp" alt="Os quatro temperamentos" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Os quatro temperamentos</h2>
                 <p>Os quatro temperamentos, sanguíneo, colérico, melancólico e fleumático, vêm de uma teoria antiga de Hipócrates e Galeno. Entenda a origem, o que cada um descreve e o que a psicologia atual diz sobre eles.</p>
@@ -2156,7 +2157,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/card-temperamento-sanguineo.webp" alt="Temperamento sanguíneo: o que é e como ele aparece" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/card-temperamento-sanguineo.webp" alt="Temperamento sanguíneo: o que é e como ele aparece" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Temperamento sanguíneo: o que é e como ele aparece</h2>
                 <p>Temperamento sanguíneo: o que é, como ele aparece no dia a dia e nas relações, seus pontos fortes, seus desafios e o que a psicologia atual diz sobre ele.</p>
@@ -2164,7 +2165,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/card-temperamento-colerico.webp" alt="Temperamento colérico: o que é e como ele aparece" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/card-temperamento-colerico.webp" alt="Temperamento colérico: o que é e como ele aparece" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Temperamento colérico: o que é e como ele aparece</h2>
                 <p>Temperamento colérico: o que é, como ele aparece no dia a dia e nas relações, seus pontos fortes, seus desafios e o que a psicologia atual diz sobre ele.</p>
@@ -2172,7 +2173,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/card-temperamento-melancolico.webp" alt="Temperamento melancólico: o que é e como ele aparece" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/card-temperamento-melancolico.webp" alt="Temperamento melancólico: o que é e como ele aparece" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Temperamento melancólico: o que é e como ele aparece</h2>
                 <p>Temperamento melancólico: o que é, como ele aparece no dia a dia e nas relações, seus pontos fortes, seus desafios e o que a psicologia atual diz sobre ele.</p>
@@ -2180,7 +2181,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/card-temperamento-fleumatico.webp" alt="Temperamento fleumático: o que é e como ele aparece" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/card-temperamento-fleumatico.webp" alt="Temperamento fleumático: o que é e como ele aparece" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Temperamento fleumático: o que é e como ele aparece</h2>
                 <p>Temperamento fleumático: o que é, como ele aparece no dia a dia e nas relações, seus pontos fortes, seus desafios e o que a psicologia atual diz sobre ele.</p>
@@ -2188,7 +2189,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/tema-190-love-bombing.webp" alt="O que é love bombing" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/tema-190-love-bombing.webp" alt="O que é love bombing" loading="lazy"></div>
               <div class="ac-body">
                 <h2>O que é love bombing</h2>
                 <p>O que é love bombing? Entenda os sinais do bombardeio de amor, por que a intensidade no começo prende e como diferenciar carinho verdadeiro de manipulação.</p>
@@ -2196,7 +2197,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/tema-192-nova.webp" alt="O que é ghosting" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/tema-192-nova.webp" alt="O que é ghosting" loading="lazy"></div>
               <div class="ac-body">
                 <h2>O que é ghosting</h2>
                 <p>O que é ghosting? Entenda por que sumir sem explicação dói tanto, por que as pessoas somem e como parar de se culpar e fechar o ciclo.</p>
@@ -2204,7 +2205,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/artigo-depressao.webp" alt="Depressão: sinais, o que ajuda e quando procurar terapia" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/artigo-depressao.webp" alt="Depressão: sinais, o que ajuda e quando procurar terapia" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Depressão: sinais, o que ajuda e quando procurar terapia</h2>
                 <p>Depressão não é tristeza comum. Entenda os sinais, o que ajuda agora, como é o tratamento e quando procurar terapia.</p>
@@ -2212,7 +2213,7 @@
               </div>
             </article>
             <article class="artigo-card-item">
-              <div class="ac-media"><img src="/assets/artigo-ansiedade.webp" alt="Ansiedade: sinais, o que ajuda e quando procurar terapia" loading="lazy"></div>
+              <div class="ac-media"><img decoding="async" src="/assets/artigo-ansiedade.webp" alt="Ansiedade: sinais, o que ajuda e quando procurar terapia" loading="lazy"></div>
               <div class="ac-body">
                 <h2>Ansiedade: sinais, o que ajuda e quando procurar terapia</h2>
                 <p>Ansiedade em excesso cansa o corpo e a mente. Entenda os sinais, o que ajuda agora, como é o tratamento e quando procurar terapia.</p>
@@ -2247,7 +2248,7 @@
           <button class="back-link" type="button" data-home>← Voltar para a página inicial</button>
           <article class="artigo-leitura">
             <div class="dep-hero">
-              <img class="dep-foto" src="/assets/vitoria.webp" alt="Vitória Ribeiro, psicóloga, sorrindo para a câmera" />
+              <img decoding="async" loading="lazy" class="dep-foto" src="/assets/vitoria.webp" alt="Vitória Ribeiro, psicóloga, sorrindo para a câmera" />
               <div class="dep-hero-text">
                 <h1>Psicóloga para dependência emocional</h1>
                 <p class="dep-lead">Terapia online para mulheres que vivem a dependência emocional, com Terapia Cognitivo-Comportamental (TCC) e atendimento exclusivamente online.</p>
@@ -2413,7 +2414,7 @@
     <div class="saiba-overlay" id="saibaModal" role="dialog" aria-modal="true" aria-labelledby="saibaTitle" hidden>
       <div class="saiba-dialog">
         <button class="saiba-close" type="button" id="saibaCloseBtn" aria-label="Fechar">&times;</button>
-        <img class="saiba-photo" src="/assets/vitoria.webp" alt="Vitória Ribeiro, psicóloga, sorrindo para a câmera" />
+        <img decoding="async" loading="lazy" class="saiba-photo" src="/assets/vitoria.webp" alt="Vitória Ribeiro, psicóloga, sorrindo para a câmera" />
         <span class="label center" id="saibaTemaLabel">Depressão</span>
         <h2 id="saibaTitle">Quer conversar com a Psicóloga Vitória?</h2>
         <p>Você pode falar comigo agora no WhatsApp, com acolhimento, sem julgamentos e sem compromisso, ou, se preferir, começar explorando o que está sentindo nas perguntas do blog, no seu tempo.</p>
@@ -7570,7 +7571,7 @@
         if (!art) return false;
         var fontes = montarFontes(art.fontes);
         document.getElementById('artigoContent').innerHTML =
-          '<img class="artigo-img" src="' + art.imagem + '" alt="' + art.titulo + '">' +
+          '<img decoding="async" loading="lazy" class="artigo-img" src="' + art.imagem + '" alt="' + art.titulo + '">' +
           '<h1>' + art.titulo + '</h1>' +
           '<p class="artigo-assinatura">Maria Vit\u00f3ria Ribeiro Moura, psic\u00f3loga cl\u00ednica, CRP 11/22075, TCC, atendimento exclusivamente online</p>' +
           '<div class="artigo-body">' + art.corpo + '</div>' +
