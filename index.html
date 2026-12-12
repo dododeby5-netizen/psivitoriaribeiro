@@ -6811,4 +6811,52 @@ if(!i.dataset.retry){ i.dataset.retry='1'; var s=i.getAttribute('src')||'';
 if(s && s.indexOf('/assets/')===0){ i.removeAttribute('srcset'); i.removeAttribute('sizes'); i.src=s+(s.indexOf('?')>-1?'&':'?')+'r=1'; return; } }
 if(!i.dataset.fallback){ i.dataset.fallback='1'; i.removeAttribute('srcset'); i.src='/assets/blog-dependencia.webp'; }
 },true);
-})();</script></body></html>
+})();</script><style>
+.borboleta-blog{position:fixed;left:0;top:0;width:42px;height:36px;z-index:45;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .9s ease,visibility .9s;will-change:transform;filter:drop-shadow(0 0 7px rgba(157,132,194,.8)) drop-shadow(0 2px 5px rgba(79,67,104,.35))}
+body.blog-view .borboleta-blog{opacity:.95;visibility:visible}
+body.modal-open .borboleta-blog{opacity:0;visibility:hidden}
+.borboleta-blog svg{display:block;width:100%;height:100%;overflow:visible}
+.borboleta-blog .asa-e{transform-box:fill-box;transform-origin:100% 55%;animation:borboleta-asa .34s ease-in-out infinite alternate}
+.borboleta-blog .asa-d{transform-box:fill-box;transform-origin:0% 55%;animation:borboleta-asa .34s ease-in-out infinite alternate}
+@keyframes borboleta-asa{from{transform:scaleX(1)}to{transform:scaleX(.42)}}
+.borboleta-blog .brilho{position:absolute;border-radius:50%;background:radial-gradient(circle,#fff 0%,rgba(196,171,232,.85) 45%,rgba(196,171,232,0) 72%);animation:borboleta-brilho 1.6s ease-in-out infinite}
+.borboleta-blog .brilho.b1{width:11px;height:11px;left:-7px;bottom:-3px}
+.borboleta-blog .brilho.b2{width:8px;height:8px;right:-6px;bottom:2px;animation-delay:.8s}
+@keyframes borboleta-brilho{0%,100%{opacity:.15;transform:scale(.6)}50%{opacity:.9;transform:scale(1.15)}}
+@media (max-width:900px){.borboleta-blog{width:36px;height:31px}}
+</style>
+<div class="borboleta-blog" id="borboletaBlog" aria-hidden="true"><span class="brilho b1"></span><span class="brilho b2"></span><svg viewBox="0 0 48 40" xmlns="http://www.w3.org/2000/svg"><g class="asa-e"><path d="M24 18C14 4 2 2 3 12c1 8 11 10 21 8Z" fill="#B79EDD" fill-opacity=".92" stroke="#6B5B8F" stroke-width=".8"/><path d="M24 21c-9-1-18 3-16 10 2 6 12 3 16-5Z" fill="#A9C2B0" fill-opacity=".92" stroke="#4E6B58" stroke-width=".8"/><circle cx="11" cy="12" r="2.1" fill="#fff" fill-opacity=".75"/><circle cx="14" cy="27" r="1.5" fill="#fff" fill-opacity=".6"/></g><g class="asa-d"><path d="M24 18C34 4 46 2 45 12c-1 8-11 10-21 8Z" fill="#B79EDD" fill-opacity=".92" stroke="#6B5B8F" stroke-width=".8"/><path d="M24 21c9-1 18 3 16 10-2 6-12 3-16-5Z" fill="#A9C2B0" fill-opacity=".92" stroke="#4E6B58" stroke-width=".8"/><circle cx="37" cy="12" r="2.1" fill="#fff" fill-opacity=".75"/><circle cx="34" cy="27" r="1.5" fill="#fff" fill-opacity=".6"/></g><path d="M23 10C20 5 16 3 13 3M25 10c3-5 7-7 10-7" fill="none" stroke="#4F4368" stroke-width="1.1" stroke-linecap="round"/><circle cx="13" cy="3" r="1.4" fill="#9D84C2"/><circle cx="35" cy="3" r="1.4" fill="#9D84C2"/><ellipse cx="24" cy="21" rx="2.3" ry="9" fill="#4F4368"/><circle cx="24" cy="11" r="3" fill="#372E4D"/></svg></div>
+<script>
+(function(){
+var el=document.getElementById('borboletaBlog');
+if(!el)return;
+var x=window.innerWidth-70,y=window.innerHeight*0.3,rodando=false;
+function quadro(t){
+  if(!document.body.classList.contains('blog-view')||document.body.classList.contains('modal-open')||document.hidden){rodando=false;return;}
+  var vw=window.innerWidth,vh=window.innerHeight;
+  var doc=document.documentElement;
+  var maximo=Math.max(1,doc.scrollHeight-vh);
+  var prog=Math.min(1,Math.max(0,(window.scrollY||doc.scrollTop||0)/maximo));
+  var s=Math.sin(prog*Math.PI*2*7+t*0.00012);
+  var forma=(s<0?-1:1)*Math.pow(Math.abs(s),0.55);
+  var alvoX=vw/2+forma*Math.max(40,vw/2-46);
+  var alvoY=vh*0.34+Math.sin(prog*Math.PI*2*3+t*0.00019)*vh*0.17+Math.sin(t*0.0022)*7;
+  var dx=alvoX-x;
+  x+=dx*0.045;
+  y+=(alvoY-y)*0.045;
+  var inclinacao=Math.max(-18,Math.min(18,dx*0.06));
+  el.style.transform='translate3d('+(x-21)+'px,'+(y-18)+'px,0) rotate('+inclinacao+'deg)';
+  requestAnimationFrame(quadro);
+}
+function acordar(){
+  if(rodando)return;
+  if(!document.body.classList.contains('blog-view'))return;
+  rodando=true;
+  requestAnimationFrame(quadro);
+}
+new MutationObserver(acordar).observe(document.body,{attributes:true,attributeFilter:['class']});
+document.addEventListener('visibilitychange',acordar);
+acordar();
+})();
+</script>
+</body></html>
