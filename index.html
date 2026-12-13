@@ -6799,4 +6799,77 @@ if(!i.dataset.retry){ i.dataset.retry='1'; var s=i.getAttribute('src')||'';
 if(s && s.indexOf('/assets/')===0){ i.removeAttribute('srcset'); i.removeAttribute('sizes'); i.src=s+(s.indexOf('?')>-1?'&':'?')+'r=1'; return; } }
 if(!i.dataset.fallback){ i.dataset.fallback='1'; i.removeAttribute('srcset'); i.src='/assets/blog-dependencia.webp'; }
 },true);
+})();</script><script>(function(){
+/* smooth scroll com inercia, leve, sem biblioteca.
+   So roda do mouse/trackpad em aparelho com ponteiro fino:
+   toque no celular, teclado e ancoras seguem nativos. */
+if (!window.requestAnimationFrame) return;
+var reduz = window.matchMedia('(prefers-reduced-motion: reduce)');
+var fino = window.matchMedia('(pointer: fine)');
+var alvo = window.scrollY || 0, atual = alvo, raf = null;
+function maximo(){
+  return Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+}
+function parar(){
+  if (raf !== null){ cancelAnimationFrame(raf); raf = null; }
+  document.documentElement.style.scrollBehavior = '';
+  alvo = atual = window.scrollY || 0;
+}
+function passo(){
+  var dif = alvo - atual;
+  if (Math.abs(dif) < 0.5){
+    atual = alvo;
+    window.scrollTo(0, atual);
+    raf = null;
+    document.documentElement.style.scrollBehavior = '';
+    return;
+  }
+  atual += dif * 0.09;
+  window.scrollTo(0, atual);
+  raf = requestAnimationFrame(passo);
+}
+function dentroDeRolavel(el, dy){
+  while (el && el !== document.body && el !== document.documentElement){
+    if (el.nodeType === 1){
+      var tag = el.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || el.isContentEditable) return true;
+      var st = window.getComputedStyle(el);
+      var oy = st.overflowY, ox = st.overflowX;
+      if ((oy === 'auto' || oy === 'scroll') && el.scrollHeight > el.clientHeight + 1){
+        if ((dy > 0 && el.scrollTop + el.clientHeight < el.scrollHeight - 1) ||
+            (dy < 0 && el.scrollTop > 0)) return true;
+      }
+      if ((ox === 'auto' || ox === 'scroll') && el.scrollWidth > el.clientWidth + 4) return true;
+    }
+    el = el.parentNode;
+  }
+  return false;
+}
+window.addEventListener('wheel', function(e){
+  if (reduz.matches || !fino.matches) return;
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+  if (dentroDeRolavel(e.target, e.deltaY)) return;
+  var d = e.deltaY;
+  if (e.deltaMode === 1) d *= 33;
+  else if (e.deltaMode === 2) d *= window.innerHeight;
+  d = Math.max(-300, Math.min(300, d));
+  e.preventDefault();
+  if (raf === null){ atual = alvo = window.scrollY || 0; }
+  alvo = Math.max(0, Math.min(maximo(), alvo + d));
+  if (raf === null){
+    document.documentElement.style.scrollBehavior = 'auto';
+    raf = requestAnimationFrame(passo);
+  }
+}, { passive: false });
+window.addEventListener('touchstart', parar, { passive: true });
+window.addEventListener('pointerdown', parar, { passive: true });
+window.addEventListener('resize', parar);
+document.addEventListener('visibilitychange', function(){ if (document.hidden) parar(); });
+window.addEventListener('keydown', function(e){
+  var k = e.key;
+  if (k === 'ArrowDown' || k === 'ArrowUp' || k === 'PageDown' || k === 'PageUp' ||
+      k === 'Home' || k === 'End' || k === ' ') parar();
+});
+if (reduz.addEventListener) reduz.addEventListener('change', parar);
 })();</script></body></html>
