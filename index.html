@@ -6714,7 +6714,8 @@ var timer = null;
 var retomarTimer = null;
 var suspenso = false;   /* mouse por cima ou foco dentro */
 var visivel = true;     /* carrossel aparecendo na tela */
-var reduz = false; /* autoplay tambem no desktop, pedido do Douglas em 12/12/2026 */
+var mqReduz = window.matchMedia('(prefers-reduced-motion: reduce)');
+var reduz = mqReduz.matches;
 var dots = [];
 slides.forEach(function(s, i){
 var b = document.createElement('button');
@@ -6753,7 +6754,7 @@ timer = setInterval(function(){ mostrar(atual + 1); }, 5000);
 function segurar(){
 parar();
 if (reduz) return;
-retomarTimer = setTimeout(reiniciar, 9000);
+retomarTimer = setTimeout(reiniciar, 6000);
 }
 wrap.addEventListener('mouseenter', function(){ suspenso = true; parar(); });
 wrap.addEventListener('mouseleave', function(){ suspenso = false; reiniciar(); });
@@ -6761,11 +6762,13 @@ wrap.addEventListener('focusin', function(){ suspenso = true; parar(); });
 wrap.addEventListener('focusout', function(){ suspenso = false; reiniciar(); });
 wrap.addEventListener('touchstart', function(){ segurar(); }, { passive: true });
 document.addEventListener('visibilitychange', reiniciar);
+window.addEventListener('pageshow', reiniciar);
+if (mqReduz.addEventListener) mqReduz.addEventListener('change', function(){ reduz = mqReduz.matches; reiniciar(); });
 if ('IntersectionObserver' in window){
 new IntersectionObserver(function(entries){
 visivel = entries[0].isIntersecting;
 reiniciar();
-}, { threshold: 0.2 }).observe(wrap);
+}, { threshold: 0.01 }).observe(wrap);
 }
 /* arrastar para o lado: voltar e avancar; o clique que vem depois do arrastar e ignorado */
 var x0 = null, y0 = null, arrastou = false;
