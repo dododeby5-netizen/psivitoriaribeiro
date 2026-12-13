@@ -64,7 +64,7 @@ gtag('config', 'G-XNDDZMSH27');</script>
   .btn-ghost{background:#fff;color:var(--sage-ink);border-color:var(--sage-deep);box-shadow:0 6px 0 var(--sage)}
   .btn-ghost:hover{background:#eef4ec}
   .btn-small{min-height:44px;padding:9px 18px;font-size:.92rem;box-shadow:0 4px 0 var(--purple-deep)}
-  @media(min-width:820px){nav.main{display:flex}}
+  @media(min-width:1024px){nav.main{display:flex}}
 
 
   /* ---------- hero ---------- */
@@ -79,9 +79,9 @@ gtag('config', 'G-XNDDZMSH27');</script>
   .hero-action{grid-area:action;min-width:0}
   .trust{grid-area:trust}
   .photo-col{grid-area:photo}
-  @media(min-width:900px){
+  @media(min-width:1100px){
     .hero{padding:52px 0 68px}
-    .hero-grid{grid-template-columns:1.05fr .95fr;column-gap:56px;row-gap:30px;
+    .hero-grid{grid-template-columns:1.1fr .9fr;column-gap:52px;row-gap:30px;
       grid-template-areas:"head photo" "action photo" "trust trust";}
     .photo-col{align-self:center}
   }
@@ -102,17 +102,17 @@ gtag('config', 'G-XNDDZMSH27');</script>
   @media(min-width:560px){.cta-row .btn{flex:0 1 auto}}
 
   .trust{display:grid;gap:14px}
-  @media(min-width:560px){.trust{grid-template-columns:1fr 1fr}}
+  @media(min-width:760px){.trust{grid-template-columns:1fr 1fr}}
   .trust-card{position:relative;background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:18px 18px 16px;box-shadow:4px 5px 0 var(--lilac)}
   .trust-card h3{margin:0 0 4px;font-size:1.02rem;display:flex;align-items:center;gap:9px}
   .trust-card p{margin:0;color:var(--muted);font-size:.95rem}
   .trust-card .tape{position:absolute;top:-11px;left:26px;width:74px;height:20px;background:rgba(169,198,169,.9);transform:rotate(-4deg);border-left:2px dashed rgba(255,255,255,.7);border-right:2px dashed rgba(255,255,255,.7)}
 
   /* foto scrapbook */
-  .photo-col{position:relative;justify-self:center;width:min(350px,100%)}
-  @media(min-width:900px){.photo-col{width:min(430px,100%)}}
+  .photo-col{position:relative;justify-self:center;width:min(360px,100%)}
+  @media(min-width:1100px){.photo-col{width:min(400px,100%)}}
   .polaroid{position:relative;background:#fff;padding:14px;border-radius:10px;transform:rotate(-1.2deg);box-shadow:0 18px 38px rgba(64,39,99,.18);border:1px solid #efe8fa}
-  .polaroid img{display:block;width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:center 22%;border-radius:6px}
+  .polaroid img{display:block;width:100%;aspect-ratio:4/4.1;object-fit:cover;object-position:center 14%;border-radius:6px}
   .washi{position:absolute;z-index:3;width:118px;height:30px;background:repeating-linear-gradient(45deg,rgba(201,178,235,.9) 0 10px,rgba(220,232,220,.9) 10px 20px);opacity:.92;border-left:2px dashed rgba(255,255,255,.8);border-right:2px dashed rgba(255,255,255,.8)}
   .washi.t1{top:-14px;left:50%;transform:translateX(-50%) rotate(-3deg)}
   .seal{position:absolute;z-index:4;font-weight:800;font-size:.82rem;padding:8px 15px;border-radius:999px;border:2px solid #fff;box-shadow:0 5px 14px rgba(64,39,99,.22)}
@@ -134,7 +134,7 @@ gtag('config', 'G-XNDDZMSH27');</script>
   h2{font-family:"Playfair Display",serif;font-weight:600;font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.18;margin:2px 0 10px}
   .sec-head p{color:var(--muted);margin:0}
   .themes{display:grid;gap:16px}
-  @media(min-width:820px){.themes{grid-template-columns:repeat(3,1fr)}}
+  @media(min-width:1024px){.themes{grid-template-columns:repeat(3,1fr)}}
   .theme{position:relative;border-radius:22px;padding:24px 22px 20px;background:#fff;border:1.5px solid var(--line);box-shadow:4px 5px 0 var(--lilac-soft)}
   .theme.dark{background:var(--purple-deep);color:#fff;border-color:var(--purple-deep);box-shadow:4px 5px 0 var(--lilac)}
   .theme .tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:5px 11px;border-radius:999px;background:var(--lilac-soft);color:var(--purple);margin-bottom:14px}
@@ -151,13 +151,13 @@ gtag('config', 'G-XNDDZMSH27');</script>
   /* TCC / como funciona */
   .invite{background:linear-gradient(120deg,#eef4ec,#f4effc 72%);border-top:1.5px dashed var(--sage-mid);border-bottom:1.5px dashed var(--sage-mid)}
   .tcc-steps{display:grid;gap:12px;margin:22px 0 26px}
-  @media(min-width:640px){.tcc-steps{grid-template-columns:repeat(3,1fr)}}
+  @media(min-width:900px){.tcc-steps{grid-template-columns:repeat(3,1fr)}}
   .tcc-step{background:#fff;border:1.5px solid var(--sage);border-radius:18px;padding:16px;box-shadow:4px 5px 0 var(--sage)}
   .tcc-step b{display:flex;align-items:center;gap:9px;color:var(--sage-ink);margin-bottom:5px}
   .tcc-step b i{font-style:normal;background:var(--sage-deep);color:#fff;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.85rem;flex:none}
   .tcc-step p{margin:0;color:var(--muted);font-size:.93rem}
   .invite-grid{display:grid;gap:26px;align-items:center}
-  @media(min-width:860px){.invite-grid{grid-template-columns:1.1fr .9fr}}
+  @media(min-width:1024px){.invite-grid{grid-template-columns:1.1fr .9fr}}
   .note{position:relative;background:#fff;border-radius:6px;padding:26px 26px 22px;box-shadow:0 12px 26px rgba(64,39,99,.13);
     background-image:repeating-linear-gradient(180deg,transparent 0 31px,#efe8fa 31px 32px)}
   .note .washi{top:-13px;left:34px;transform:rotate(-5deg);width:96px;height:26px}
@@ -166,7 +166,7 @@ gtag('config', 'G-XNDDZMSH27');</script>
 
   /* formatos de acompanhamento */
   .formats{display:grid;gap:16px}
-  @media(min-width:860px){.formats{grid-template-columns:repeat(3,1fr)}}
+  @media(min-width:1024px){.formats{grid-template-columns:repeat(3,1fr)}}
   .format{position:relative;border-radius:22px;padding:24px 22px 20px;background:#fff;border:1.5px solid var(--line);box-shadow:4px 5px 0 var(--lilac-soft);display:flex;flex-direction:column}
   .format.dark{background:var(--purple-deep);color:#fff;border-color:var(--purple-deep);box-shadow:4px 5px 0 var(--lilac)}
   .format .tag{display:inline-block;align-self:flex-start;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:5px 11px;border-radius:999px;background:var(--lilac-soft);color:var(--purple);margin-bottom:14px}
@@ -210,7 +210,7 @@ gtag('config', 'G-XNDDZMSH27');</script>
     bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 
   /* celular: foto aparece já na primeira tela */
-  @media(max-width:560px){
+  @media(max-width:700px){
     .bar{padding:9px 0}
     .hero{padding:20px 0 42px}
     .hero-grid{gap:24px}
@@ -219,8 +219,8 @@ gtag('config', 'G-XNDDZMSH27');</script>
     .lead{font-size:1rem;margin-bottom:20px}
     .cta-row{gap:10px;margin-bottom:0}
     .cta-row .btn{min-height:50px;padding:11px 18px}
-    .photo-col{width:min(322px,100%)}
-    .polaroid img{aspect-ratio:4/3.5;object-position:center 16%}
+    .photo-col{width:min(340px,100%)}
+    .polaroid img{aspect-ratio:4/3.8;object-position:center 12%}
   }
 </style>
 </head>
@@ -273,7 +273,7 @@ gtag('config', 'G-XNDDZMSH27');</script>
         </span>
 
         <figure class="polaroid" style="margin:0">
-          <img src="/assets/vitoria.webp" width="800" height="1067" loading="eager" fetchpriority="high" decoding="async" alt="Vitória Ribeiro sorrindo, de blusa bege, em frente a uma estante de livros">
+          <img src="/assets/vitoria-sobre.webp" srcset="/assets/vitoria-sobre.webp 800w, /assets/vitoria-sobre-900.webp 900w" sizes="(max-width:700px) 92vw, 400px" width="800" height="877" loading="eager" fetchpriority="high" decoding="async" alt="Vitória Ribeiro sorrindo, de blusa bege, em frente a uma estante de livros">
                   </figure>
       </div>
 
