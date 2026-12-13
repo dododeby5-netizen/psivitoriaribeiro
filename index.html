@@ -6875,4 +6875,68 @@ window.addEventListener('keydown', function(e){
       k === 'Home' || k === 'End' || k === ' ') parar();
 });
 if (reduz.addEventListener) reduz.addEventListener('change', parar);
+})();</script><style>
+/* efeitos suaves v125: entrada das secoes, zoom leve da foto,
+   cards levantando e transicao entre temas. */
+.fx-pendente{opacity:0;transform:translateY(22px)}
+.fx-pendente.fx-dentro{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.22,.8,.3,1)}
+.arch img{transition:transform 1.2s cubic-bezier(.22,.8,.3,1)}
+@media (hover:hover) and (pointer:fine){
+  .arch:hover img{transform:scale(1.035)}
+  .help-card:hover,.trust .tcard:hover,.q-card:hover,.artigo-card-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+}
+.help-card,.trust .tcard,.q-card,.artigo-card-item{transition:transform .3s ease,box-shadow .3s ease}
+.help-card:active,.trust .tcard:active,.q-card:active,.artigo-card-item:active,.nf-card:active,.slot-card:active{transform:translateY(-2px) scale(.995)}
+@keyframes fxTemaEntra{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+body.fx-tema-entrando #blogCarrossel,body.fx-tema-entrando #nfTemaBar,body.fx-tema-entrando #qGrid,body.fx-tema-entrando #temaArtigos,body.fx-tema-entrando #nfIrmaos{animation:fxTemaEntra .45s ease both}
+@media (prefers-reduced-motion:reduce){
+  .fx-pendente{opacity:1;transform:none}
+  .fx-pendente.fx-dentro,.arch img,.help-card,.trust .tcard,.q-card,.artigo-card-item{transition:none}
+  .arch:hover img,.help-card:hover,.trust .tcard:hover,.q-card:hover,.artigo-card-item:hover,.help-card:active,.trust .tcard:active,.q-card:active,.artigo-card-item:active,.nf-card:active,.slot-card:active{transform:none}
+  body.fx-tema-entrando #blogCarrossel,body.fx-tema-entrando #nfTemaBar,body.fx-tema-entrando #qGrid,body.fx-tema-entrando #temaArtigos,body.fx-tema-entrando #nfIrmaos{animation:none}
+}
+</style>
+<script>(function(){
+/* efeitos suaves v125 */
+var reduz = window.matchMedia('(prefers-reduced-motion: reduce)');
+if (reduz.matches || !('IntersectionObserver' in window)) return;
+var secoes = document.querySelectorAll('section.bloco, section.final');
+var obs = new IntersectionObserver(function(entradas){
+  entradas.forEach(function(en){
+    if (en.isIntersecting){
+      en.target.classList.add('fx-dentro');
+      obs.unobserve(en.target);
+      setTimeout(function(){ en.target.classList.remove('fx-pendente','fx-dentro'); }, 800);
+    }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
+secoes.forEach(function(s){
+  var r = s.getBoundingClientRect();
+  if (r.top > window.innerHeight * 0.92){
+    s.classList.add('fx-pendente');
+    obs.observe(s);
+  }
+});
+/* transicao suave ao entrar/trocar de tema */
+var timer = null;
+function animarTema(){
+  if (reduz.matches) return;
+  document.body.classList.remove('fx-tema-entrando');
+  void document.body.offsetWidth;
+  document.body.classList.add('fx-tema-entrando');
+  clearTimeout(timer);
+  timer = setTimeout(function(){ document.body.classList.remove('fx-tema-entrando'); }, 550);
+}
+new MutationObserver(function(muts){
+  muts.forEach(function(m){
+    if (m.attributeName === 'data-nf-modo' &&
+        document.body.getAttribute('data-nf-modo') === 'tema') animarTema();
+  });
+}).observe(document.body, { attributes: true, attributeFilter: ['data-nf-modo'] });
+document.addEventListener('click', function(e){
+  if (document.body.getAttribute('data-nf-modo') !== 'tema') return;
+  if (e.target.closest && e.target.closest('.nf-card, [data-nf-abrir]')){
+    setTimeout(animarTema, 60);
+  }
+}, true);
 })();</script></body></html>
