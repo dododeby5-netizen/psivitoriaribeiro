@@ -332,6 +332,20 @@ gtag('config', 'G-XNDDZMSH27');</script>
     .sobre-expand .sobre-acao{display:none}
     .sobre-expand summary{cursor:default;pointer-events:none}
   }
+
+  /* v141 desktop: Sobre mim bem distribuido e Duvidas centralizada */
+  @media (min-width:861px){
+    .sobre-expand summary{padding:28px 4px 16px}
+    .sobre-fechado{max-width:40ch;font-size:30px;line-height:1.25}
+    .sobre-corpo{max-width:none;columns:2;column-gap:64px;column-rule:1px solid var(--linha);padding:8px 4px 28px}
+    .sobre-corpo p{margin:0 0 16px;text-align:justify;hyphens:auto;-webkit-hyphens:auto;orphans:3;widows:3}
+    .sobre-corpo p + p{margin-top:0}
+    .sobre-corpo .assinatura{column-span:all;margin:6px 0 0;padding-top:18px;border-top:1px solid var(--linha);text-align:left}
+    #duvidas .secao-cabeca{max-width:860px;margin:0 auto 36px;text-align:center}
+    #duvidas .duvidas{max-width:860px;margin:0 auto}
+    #duvidas .duvidas summary{padding:24px 8px}
+    #duvidas .duvidas details p{max-width:none;padding:0 64px 24px 8px;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+  }
 </style>
 </head>
 <body>
