@@ -326,6 +326,12 @@ gtag('config', 'G-XNDDZMSH27');</script>
     .sobre-expand{grid-column:1/-1;margin-top:8px}
     .sobre-corpo{max-width:72ch}
   }
+
+  /* v140 desktop: Sobre mim aberto, sem botao */
+  @media (min-width:861px){
+    .sobre-expand .sobre-acao{display:none}
+    .sobre-expand summary{cursor:default;pointer-events:none}
+  }
 </style>
 </head>
 <body>
@@ -938,6 +944,22 @@ document.addEventListener('click', function (e) {
   var a = e.target.closest('a[href*="wa.me/"]');
   if (a) { window.dataLayer = window.dataLayer || []; window.dataLayer.push({event: 'clique_whatsapp', page_path: location.pathname}); }
 });
+</script>
+
+<script>
+  // v140: no desktop o Sobre mim ja nasce aberto, sem botao.
+  (function(){
+    var detalhes = document.querySelector('.sobre-expand');
+    if (!detalhes) return;
+    var desktop = window.matchMedia('(min-width:861px)');
+    function aplicar(){ if (desktop.matches) detalhes.open = true; }
+    aplicar();
+    if (desktop.addEventListener) desktop.addEventListener('change', aplicar);
+    var resumo = detalhes.querySelector('summary');
+    if (resumo) resumo.addEventListener('click', function(evento){
+      if (desktop.matches) evento.preventDefault();
+    }, true);
+  })();
 </script>
 </body>
 </html>
