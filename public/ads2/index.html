@@ -346,6 +346,13 @@ gtag('config', 'G-XNDDZMSH27');</script>
     #duvidas .duvidas summary{padding:24px 8px}
     #duvidas .duvidas details p{max-width:none;padding:0 64px 24px 8px;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
   }
+
+  /* v142 desktop: titulo do Sobre mim na largura toda, quebra de coluna limpa */
+  @media (min-width:861px){
+    .sobre-expand summary > span:first-child{width:100%}
+    .sobre-fechado{max-width:none;width:100%}
+    .sobre-corpo p{break-inside:avoid;-webkit-column-break-inside:avoid;page-break-inside:avoid}
+  }
 </style>
 </head>
 <body>
@@ -418,7 +425,8 @@ gtag('config', 'G-XNDDZMSH27');</script>
           </summary>
           <div class="sobre-corpo">
             <p>Formada em Psicologia pela UNINASSAU, em Fortaleza, atendo <strong>exclusivamente online</strong> desde 2024. Nos meus atendimentos, acompanho principalmente mulheres que vivem presas à <strong>dependência emocional</strong>: aquela sensação de que o dia, o humor e até o próprio valor dependem da resposta, da presença ou da aprovação de outra pessoa.</p>
-            <p>É um trabalho que também acolhe o que costuma vir junto: ansiedade no relacionamento, autoestima fragilizada, depressão e pressão emocional. Com a <strong>Terapia Cognitivo-Comportamental (TCC)</strong>, a gente olha com calma para os pensamentos e padrões que se repetem, entende de onde eles vêm e constrói, sessão a sessão, formas mais saudáveis de lidar com o que você sente.</p>
+            <p>É um trabalho que também acolhe o que costuma vir junto: ansiedade no relacionamento, autoestima fragilizada, depressão e pressão emocional.</p>
+            <p>Com a <strong>Terapia Cognitivo-Comportamental (TCC)</strong>, a gente olha com calma para os pensamentos e padrões que se repetem, entende de onde eles vêm e constrói, sessão a sessão, formas mais saudáveis de lidar com o que você sente.</p>
             <p>Aqui, você não precisa se explicar nem se encolher para ser aceita. É um espaço de escuta, sigilo e cuidado, para você voltar a se reconhecer, colocar limites sem culpa e se relacionar, primeiro, com você. Se esse momento pede ajuda, eu posso caminhar com você nesse processo.</p>
             <p class="assinatura">Vitória Ribeiro · Psicóloga clínica · CRP 11/22075</p>
           </div>
