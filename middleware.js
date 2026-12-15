@@ -1,0 +1,16 @@
+// Host antigo da Vercel -> dominio proprio (308, preserva caminho e query).
+// Middleware roda antes do filesystem; o redirect do vercel.json perdia
+// para os arquivos estaticos existentes (/, /blog/ etc.).
+export default function middleware(request) {
+  const url = new URL(request.url);
+  if (url.hostname === 'psivitoriaribeiro.vercel.app') {
+    url.protocol = 'https:';
+    url.hostname = 'psivitoriaribeiro.com.br';
+    url.port = '';
+    return Response.redirect(url, 308);
+  }
+}
+
+export const config = {
+  matcher: '/:path*',
+};
