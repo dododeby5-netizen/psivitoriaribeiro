@@ -39,9 +39,52 @@ h1{font-family:Georgia,'Times New Roman',serif;font-weight:600;font-size:1.9rem;
 .tp-btn{display:inline-block;background:#fff;color:#4F4368;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:999px}
 footer{max-width:760px;margin:0 auto;padding:0 20px 34px;font-size:.9rem;color:#6E6584;text-align:center}
 footer a{color:#4F4368}</style>
-</head>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+/* v148: tema claro da home nova */
+:root{--roxo:#4a256e;--roxo-escuro:#33184f;--lilas:#efe9f7;--lilas-fundo:#f8f5fc;
+--texto:#2c2434;--texto-suave:#5d5468;--linha:#e3dcee}
+body{background:var(--lilas-fundo)!important;color:var(--texto)!important;
+font-family:"Public Sans",system-ui,sans-serif!important}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif!important;color:var(--roxo-escuro)}
+a{color:var(--roxo)}
+.tp-q,.card,article .box{border-color:var(--linha)!important}
+footer{border-top:1px solid var(--linha);background:#fff;padding:44px 0 38px;
+font-size:14px;color:var(--texto-suave);margin-top:56px;text-align:left}
+footer .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.rodape-topo{display:flex;justify-content:space-between;align-items:flex-end;
+gap:24px 48px;flex-wrap:wrap;padding-top:14px}
+.rodape-topo h2{font-size:30px;margin:0 0 8px;line-height:1.18}
+.rodape-topo p{line-height:1.65;max-width:38em;margin:0}
+.rodape-menus{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+align-items:start;margin-top:30px}
+.rodape-menu{border:1px solid var(--linha);border-radius:3px;background:#fff}
+.rodape-menu summary{cursor:pointer;list-style:none;display:flex;
+justify-content:space-between;align-items:center;gap:16px;min-height:58px;
+padding:16px 20px;font-size:12.5px;font-weight:700;letter-spacing:.13em;
+text-transform:uppercase;color:var(--roxo-escuro)}
+.rodape-menu summary::-webkit-details-marker{display:none}
+.rodape-menu summary:focus-visible{outline:2px solid var(--roxo);outline-offset:3px}
+.rodape-menu summary .mais{flex:none;width:30px;height:30px;
+border:1px solid var(--linha);border-radius:50%;display:flex;align-items:center;
+justify-content:center;font-weight:400;font-size:19px;color:var(--roxo);
+transition:transform .15s ease}
+.rodape-menu[open] summary .mais{transform:rotate(45deg)}
+.rodape-menu-corpo{border-top:1px solid var(--linha);padding:14px 20px 18px}
+.rodape-menu-corpo p{font-size:14.5px;line-height:1.65;margin:0}
+.rodape-links{list-style:none;margin:0;padding:0}
+.rodape-links a{display:block;padding:8px 0;font-size:15px;font-weight:500;
+color:var(--texto-suave);text-decoration:none}
+.rodape-links a:hover{color:var(--roxo);text-decoration:underline}
+.rodape-base{border-top:1px solid var(--linha);margin-top:30px;padding-top:20px;
+display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.rodape-base p{margin:0}
+.rodape-base a{color:var(--roxo);font-weight:600;text-decoration:none}
+@media(max-width:760px){footer .wrap{padding:0 20px}
+.rodape-menus{grid-template-columns:1fr;gap:12px}
+.rodape-topo{align-items:flex-start}}
+</style></head>
 <body>
-<header class="tp-top"><a href="/">← Voltar para o site</a><a href="/#perguntas">Blog</a></header>
+<header class="tp-top"><a href="/">← Voltar para o site</a><a href="/blog/#perguntas">Blog</a></header>
 <main>
 <article>
 <p class="tp-kicker">Tema 218 de 324 · Pilar 9 · Redes sociais, comparação e estética · 3 perguntas</p>
@@ -56,8 +99,59 @@ footer a{color:#4F4368}</style>
 </section>
 </article>
 </main>
-<footer><p>Psi. Vitória Ribeiro · CRP 11/22075 · <a href="https://www.instagram.com/psi.mariavitoriaribeiro/">@psi.mariavitoriaribeiro</a></p>
-<p><a href="/">Voltar para o site</a> · <a href="/privacidade/">Política de Privacidade</a></p></footer>
+<footer>
+  <div class="wrap">
+    <div class="rodape-topo">
+      <div>
+        <h2>Vitória Ribeiro</h2>
+        <p>Psicóloga clínica · CRP 11/22075</p>
+      </div>
+      <p>Formação em Psicologia pela UNINASSAU, Fortaleza. Atendimento exclusivamente online, com foco em dependência emocional e ansiedade no relacionamento.</p>
+    </div>
+
+    <div class="rodape-menus">
+      <details class="rodape-menu">
+        <summary>Conteúdo<span class="mais" aria-hidden="true">+</span></summary>
+        <nav class="rodape-menu-corpo" aria-label="Conteúdo e atendimento">
+          <ul class="rodape-links">
+            <li><a href="/blog/#artigos">Artigos</a></li>
+            <li><a href="/blog/#perguntas">Blog: perguntas e reflexões</a></li>
+            <li><a href="https://www.linkedin.com/newsletters/7536148185770053635/" target="_blank" rel="noopener">Newsletter Olhar da Psi</a></li>
+            <li><a href="https://open.spotify.com/show/0TeaqKPXrajJYT0psE9LEm" target="_blank" rel="noopener">Podcast Olhar da Psi, no Spotify</a></li>
+            <li><a href="/#agenda">Agenda online</a></li>
+            <li><a href="/#duvidas">Dúvidas frequentes</a></li>
+          </ul>
+        </nav>
+      </details>
+
+      <details class="rodape-menu">
+        <summary>Onde me encontrar<span class="mais" aria-hidden="true">+</span></summary>
+        <nav class="rodape-menu-corpo" aria-label="Redes sociais e contato">
+          <ul class="rodape-links">
+            <li><a href="https://wa.me/5547996203867?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20como%20funciona%20sua%20terapia." target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="https://www.instagram.com/psi.mariavitoriaribeiro/" target="_blank" rel="noopener">Instagram · @psi.mariavitoriaribeiro</a></li>
+            <li><a href="https://www.linkedin.com/in/psicologa-vitoria-ribeiro/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://www.facebook.com/profile.php?id=61570895936193" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://x.com/SuaPsiVitoria" target="_blank" rel="noopener">X · @SuaPsiVitoria</a></li>
+            <li><a href="https://g.page/r/CRwCQxQz3Hi9ECE/review" target="_blank" rel="noopener">Avaliações no Google</a></li>
+          </ul>
+        </nav>
+      </details>
+
+      <details class="rodape-menu" id="privacidade">
+        <summary>Privacidade e sigilo<span class="mais" aria-hidden="true">+</span></summary>
+        <div class="rodape-menu-corpo">
+          <p>O contato pelo WhatsApp serve para tirar dúvidas e combinar o atendimento. O que você compartilha na sessão é protegido por sigilo profissional, conforme o código de ética da psicologia. Avaliações exibidas nesta página usam apenas iniciais, para preservar a identidade de cada pessoa.</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="rodape-base">
+      <p>© Vitória Ribeiro · Psicóloga clínica · CRP 11/22075</p>
+      <a href="#privacidade" data-abrir-privacidade>Privacidade</a>
+    </div>
+  </div>
+</footer>
 <script>
 (function(){
   function abrirApp(){
@@ -70,5 +164,5 @@ footer a{color:#4F4368}</style>
   else { abrirApp(); }
 })();
 </script>
-</body>
+<script>(function(){var p=document.getElementById('privacidade');if(!p)return;function abrir(){p.open=true;}if(window.location.hash==='#privacidade')abrir();document.querySelectorAll('[data-abrir-privacidade]').forEach(function(a){a.addEventListener('click',abrir);});})();</script></body>
 </html>
