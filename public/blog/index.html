@@ -23,10 +23,10 @@ caminho relativo a assets/ e reescrita para o endereco completo,
 inclusive as criadas depois (artigos relacionados, artigo aberto,
 temas para ir a fundo). */
 (function(){
-var caminho = String(window.location.pathname || '/');
-caminho = caminho.replace(/\/(tema\/[^/]+|psicologa-dependencia-emocional|artigos(\/[^/]+)?)\/?$/, '/');
-caminho = caminho.replace(/\/[^/]*\.html?$/, '/');
-if (caminho.charAt(caminho.length - 1) !== '/') caminho += '/';
+/* Assets moram sempre na raiz, mesmo com o blog em subpasta.
+Usar o pathname como base reescrevia os caminhos para dentro da
+subpasta do blog, onde eles nao existem, quebrando os cards. */
+var caminho = '/';
 window.__baseDoSite = caminho;
 window.__resolverAsset = function(p){
 p = String(p || '');
