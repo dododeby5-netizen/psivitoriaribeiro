@@ -5834,7 +5834,7 @@ registrarVisualizacao(window.location.hash.replace('#artigo/', ''));
 atualizarTodos();
 })();</script>
 
-<script>/* ---------- artigos: paginas de 6 cartoes no desktop e 2 no celular, com bolinhas e arrastar
+<script>/* ---------- artigos: paginas de 6 cartoes no desktop e 1 no celular, com bolinhas e arrastar
 para o lado. A pagina vizinha aparece um pouco na lateral, menor e
 mais apagada. Com texto na busca, a paginacao sai de cena e todos
 os resultados aparecem juntos; limpou a busca, a paginacao volta. */
@@ -5848,9 +5848,9 @@ if (!pager || !viewport || !track || !dotsBox) return;
 var GAP = 18;
 var cards = Array.prototype.slice.call(track.querySelectorAll('.artigo-card-item'));
 if (!cards.length) return;
-/* celular: 2 artigos por vez, deslizando; desktop: 6 (3x2) como antes */
+/* celular: 1 artigo por vez, deslizando; desktop: 6 (3x2) como antes */
 var mqCelular = window.matchMedia('(max-width: 620px)');
-function porPagina(){ return mqCelular.matches ? 2 : 6; }
+function porPagina(){ return mqCelular.matches ? 1 : 6; }
 var porPaginaAtual = porPagina();
 var pages = [];
 var dots = [];
