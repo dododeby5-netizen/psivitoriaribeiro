@@ -72,6 +72,7 @@ if (e.key === 'Escape' && modal.classList.contains('open')) closeModal(true);
 (function(){
 var btn = document.getElementById('menuBtn');
 var nav = document.getElementById('mainNav');
+if (!btn || !nav) return;
 btn.addEventListener('click', function(){
 var open = nav.classList.toggle('open');
 btn.setAttribute('aria-expanded', open ? 'true' : 'false');
