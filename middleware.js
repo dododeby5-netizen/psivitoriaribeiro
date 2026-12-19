@@ -23,7 +23,7 @@ export default function middleware(request) {
     return Response.redirect(url, 308);
   }
   if (caminho === '/ansiedade-no-relacionamento') {
-    url.pathname = '/artigos/ansiedade/';
+    url.pathname = '/artigos/ansiedade-no-relacionamento/';
     return Response.redirect(url, 308);
   }
 }
