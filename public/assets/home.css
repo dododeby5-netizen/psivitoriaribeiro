@@ -109,10 +109,10 @@
   .bandeirinha{flex:none;font-size:42px;line-height:1}
   .sinais{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;max-width:980px}
   .sinal{display:flex;gap:16px;align-items:flex-start;border-top:1px solid var(--linha);padding:26px 2px;background:transparent}
-  .sinal .caixinha{flex:none;width:26px;height:26px;margin-top:2px;border:2px solid #ddaebb;border-radius:7px;background:#fff;display:flex;align-items:center;justify-content:center;transition:background .95s ease-in-out .65s,border-color .95s ease-in-out .65s}
+  .sinal .caixinha{flex:none;width:26px;height:26px;margin-top:2px;border:2px solid #ddaebb;border-radius:7px;background:#fff;display:flex;align-items:center;justify-content:center;transition:background .55s ease-in-out .2s,border-color .55s ease-in-out .2s}
   .sinal .caixinha svg{width:16px;height:16px;stroke:#fff}
-  .sinal .caixinha svg path{stroke-dasharray:24;stroke-dashoffset:24;transition:stroke-dashoffset 1.05s ease-in-out .95s}
-  .sinal.marcado .caixinha{background:#d92b3a;border-color:#d92b3a;animation:caixinha-pop .95s ease-in-out .65s}
+  .sinal .caixinha svg path{stroke-dasharray:24;stroke-dashoffset:24;transition:stroke-dashoffset .6s ease-in-out .4s}
+  .sinal.marcado .caixinha{background:#d92b3a;border-color:#d92b3a;animation:caixinha-pop .55s ease-in-out .2s}
   .sinal.marcado .caixinha svg path{stroke-dashoffset:0}
   @keyframes caixinha-pop{
     0%{transform:scale(1)}
@@ -236,8 +236,8 @@
     .avaliacoes-link{text-align:left}
     .formatos{grid-template-columns:1fr}
     .formato .quantidade{font-size:34px}
-    body{padding-bottom:calc(72px + min(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)),20px))}
-    .barra-celular{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(255,255,255,.96);border-top:1px solid var(--linha);padding:8px 16px calc(8px + min(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)),20px))}
+    body{padding-bottom:calc(64px + min(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)),6px))}
+    .barra-celular{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(255,255,255,.96);border-top:1px solid var(--linha);padding:6px 16px calc(6px + min(max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)),6px))}
     .barra-celular .btn{flex:1}
     .fecho{padding:56px 0 64px}
     .fecho h2{font-size:29px;line-height:1.15;max-width:16em}
