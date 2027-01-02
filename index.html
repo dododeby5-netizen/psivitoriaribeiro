@@ -275,7 +275,7 @@ gtag('config', 'G-XNDDZMSH27');</script>
 #formatos .cartas-num{align-self:flex-start;font-size:14px;letter-spacing:.18em;background:rgba(255,255,255,.16);padding:6px 12px;border-radius:999px}
 #formatos .cartas-carta h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:52px;line-height:1.12;margin:auto 0 0;max-width:96%}
 #formatos .cartas-carta p{font-size:17px;line-height:1.55;margin:24px 0 0;max-width:96%}
-#formatos .cartas-flor{width:120px;height:auto;margin-top:30px;flex:none}
+#formatos .cartas-flor{width:150px;height:auto;margin-top:auto;padding-top:28px;flex:none;opacity:.96;filter:drop-shadow(0 2px 8px rgba(255,255,255,.25))}
 #formatos .cartas-escura{background:#33184f}
 #formatos .cartas-roxa{background:#4a256e}
 #formatos .cartas-lilas{background:#7a5fa8}
@@ -303,7 +303,7 @@ const cartas=[
 ["escura","Sentir culpa não quer dizer que você errou.","Às vezes a culpa só mostra um padrão antigo, e padrão a gente pode olhar com calma."],
 ["lilas","Você pode voltar para si.","Sem pressa e sem se cobrar perfeição: um passo de cada vez, com acolhimento."]
 ];
-const flor='<img class="cartas-flor" src="/assets/cartas-flor.svg" alt="" aria-hidden="true">';
+const flor='<img class="cartas-flor" src="/assets/cartas-flor.svg?v=190" alt="" aria-hidden="true">';
 const pilha=document.getElementById('cartas-pilha'),contador=document.getElementById('cartas-contador');
 let atual=0;
 cartas.forEach((c,i)=>{
