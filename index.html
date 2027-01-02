@@ -265,17 +265,17 @@ gtag('config', 'G-XNDDZMSH27');</script>
 
   <section id="formatos" aria-labelledby="formatos-titulo">
 <style>
-#formatos{padding:56px 20px 64px;background:#f8f5fc;--roxo:#4a256e;--escuro:#33184f;--lilas:#efe9f7;--sagef:#eef3ee}
+#formatos{padding:56px 20px 64px;background:#f8f5fc;overflow:hidden;overflow-x:clip;max-width:100%;box-sizing:border-box;--roxo:#4a256e;--escuro:#33184f;--lilas:#efe9f7;--sagef:#eef3ee}
 #formatos .cartas-cabeca{max-width:640px;margin:0 auto 8px;text-align:center}
 #formatos .cartas-rotulo{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#5f7d67}
 #formatos .cartas-cabeca h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:42px;line-height:1.15;color:var(--escuro);margin:10px 0}
 #formatos .cartas-cabeca p{color:#5d5468;margin:0}
-#formatos .cartas-pilha{position:relative;width:min(430px,92vw);height:540px;margin:34px auto 0}
-#formatos .cartas-carta{position:absolute;inset:0;border-radius:10px;padding:34px 32px;display:flex;flex-direction:column;box-shadow:0 24px 50px rgba(51,24,79,.22);cursor:grab;touch-action:pan-y;user-select:none;transition:transform .35s ease,opacity .35s ease}
+#formatos .cartas-pilha{position:relative;width:min(430px,100%);max-width:92vw;height:540px;margin:34px auto 0}
+#formatos .cartas-carta{position:absolute;inset:0;max-width:100%;overflow:hidden;box-sizing:border-box;border-radius:10px;padding:34px 32px;display:flex;flex-direction:column;box-shadow:0 24px 50px rgba(51,24,79,.22);cursor:grab;touch-action:pan-y;user-select:none;transition:transform .35s ease,opacity .35s ease}
 #formatos .cartas-num{font-size:14px;letter-spacing:.18em;opacity:.75}
 #formatos .cartas-carta h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:52px;line-height:1.12;margin:auto 0 0;max-width:85%}
 #formatos .cartas-carta p{font-size:17px;line-height:1.55;margin:28px 0 0;max-width:92%}
-#formatos .cartas-flor{position:absolute;right:-18px;top:38%;width:150px;height:150px;pointer-events:none}
+#formatos .cartas-flor{position:absolute;right:8px;top:38%;width:150px;height:150px;pointer-events:none}
 #formatos .cartas-escura{background:var(--escuro);color:#fff}#formatos .cartas-roxa{background:var(--roxo);color:#fff}
 #formatos .cartas-lilas{background:var(--lilas);color:var(--escuro)}#formatos .cartas-sage{background:var(--sagef);color:#2f4636}
 #formatos .cartas-branca{background:#fff;color:var(--escuro);border:1px solid #e3dcee}
@@ -283,7 +283,7 @@ gtag('config', 'G-XNDDZMSH27');</script>
 #formatos .cartas-controles button{width:56px;height:56px;border-radius:50%;border:1px solid #c9badd;background:#fff;color:var(--escuro);font-size:20px;cursor:pointer;min-height:0;min-width:0}
 #formatos .cartas-controles span{font-size:15px;color:#5d5468;min-width:64px;text-align:center}
 #formatos .cartas-nota{text-align:center;color:#5d5468;font-size:14px;margin-top:18px}
-@media(max-width:480px){#formatos .cartas-pilha{height:500px}#formatos .cartas-carta h3{font-size:44px}}
+@media(max-width:480px){#formatos{padding:48px 16px 56px}#formatos .cartas-cabeca h2{font-size:36px}#formatos .cartas-pilha{height:500px;width:100%;max-width:92vw}#formatos .cartas-carta{padding:30px 24px}#formatos .cartas-carta h3{font-size:42px;max-width:100%}#formatos .cartas-carta p{max-width:100%}}
 </style>
 <div class="cartas-cabeca"><span class="cartas-rotulo">Manual da terapia</span>
 <h2 id="formatos-titulo">Coisas que talvez ninguém tenha te dito.</h2>
@@ -329,7 +329,7 @@ function desenhar(){
   el.style.zIndex=100-Math.abs(d);
   el.style.opacity=(d<-1||d>2)?0:1;
   el.style.pointerEvents=d===0?'auto':'none';
-  el.style.transform=d===0?'translateX(0) rotate(0)':d>0?'translateX('+(d*14)+'px) rotate('+(d*2.2)+'deg) scale('+(1-d*.03)+')':'translateX(-110%) rotate(-8deg)';
+  el.style.transform=d===0?'translateX(0) rotate(0)':d>0?'translateX('+(d*8)+'px) rotate('+(d*1.4)+'deg) scale('+(1-d*.03)+')':'translateX(-110%) rotate(-8deg)';
  });
  contador.textContent=(atual+1)+' de 19';
 }
