@@ -230,18 +230,7 @@ display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </div>
   </div>
 </footer>
-<script>
-(function(){
-  function abrirApp(){
-    fetch('/', { credentials: 'same-origin' })
-      .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
-      .then(function(pagina){ document.open(); document.write(pagina); document.close(); })
-      .catch(function(){ /* sem conexão com o app: fica o conteúdo estático desta página */ });
-  }
-  if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', abrirApp); }
-  else { abrirApp(); }
-})();
-</script>
+
 <script>(function(){var p=document.getElementById('privacidade');if(!p)return;function abrir(){p.open=true;}if(window.location.hash==='#privacidade')abrir();document.querySelectorAll('[data-abrir-privacidade]').forEach(function(a){a.addEventListener('click',abrir);});})();</script><script>
 document.addEventListener('click', function (e) {
   var a = e.target.closest('a[href*="wa.me/"]');
